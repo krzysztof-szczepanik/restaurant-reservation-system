@@ -68,7 +68,7 @@
 
 				<!-- CAPACITY WARNING -->
 				<Grid x:Name="CapacityWarningContainer" Height="34">
-					<TextBlock x:Name="CapacityWarning" Text="The number of guests exceeds the total seating capacity of the selected tables." FontSize="12" Foreground="#D97706" TextWrapping="Wrap" VerticalAlignment="Center" Visibility="Hidden" />
+					<TextBlock x:Name="CapacityWarning" Text="The number of guests exceeds the total seating capacity of the selected tables." FontSize="12" Foreground="#D97706" TextWrapping="Wrap" VerticalAlignment="Center" Visibility="Collapsed" />
 				</Grid>
 
 			</StackPanel>
