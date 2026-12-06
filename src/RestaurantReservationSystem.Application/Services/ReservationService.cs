@@ -681,11 +681,11 @@ namespace RestaurantReservationSystem.Application.Services {
 
             var comparison = StringComparison.OrdinalIgnoreCase;
 
-            if (config.FirstNameVisible && reservation.FirstName?.Contains(phrase, comparison) == true) {
+            if (config.FirstNameVisible && reservation.FirstName?.StartsWith(phrase, comparison) == true) {
                 return true;
             }
 
-            if (config.LastNameVisible && reservation.LastName?.Contains(phrase, comparison) == true) {
+            if (config.LastNameVisible && reservation.LastName?.StartsWith(phrase, comparison) == true) {
                 return true;
             }
 
