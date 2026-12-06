@@ -441,7 +441,7 @@ namespace RestaurantReservationSystem.UI.Features.Reservations.Dialogs
 
 			if (!_isFilterMode && CapacityWarning != null)
 			{
-				CapacityWarning.Visibility = _guests > TotalSeats
+				CapacityWarning.Visibility = SelectedTablesCount > 0 && _guests > TotalSeats
 					? Visibility.Visible
 					: Visibility.Collapsed;
 			}
