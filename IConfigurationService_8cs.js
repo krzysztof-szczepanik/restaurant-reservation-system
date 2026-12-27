@@ -1,0 +1,4 @@
+var IConfigurationService_8cs =
+[
+    [ "RestaurantReservationSystem.Application.Interfaces.IConfigurationService", "interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IConfigurationService.html", "interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IConfigurationService" ]
+];

@@ -1,0 +1,4 @@
+var UnlockReservationDialog_8xaml_8cs =
+[
+    [ "RestaurantReservationSystem.UI.Features.Reservations.Dialogs.UnlockReservationDialog", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1UnlockReservationDialog.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1UnlockReservationDialog" ]
+];

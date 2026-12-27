@@ -1,0 +1,27 @@
+var classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService =
+[
+    [ "ReservationService", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#af64da52a41c3a0983415ad9f18151b9d", null ],
+    [ "AddAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a27d1b853a1ec51399d3e126f83f7cf3f", null ],
+    [ "ChangeStatusAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#ade6e56dcf4f8d13eccf82cf112d54b48", null ],
+    [ "CheckTableAvailabilityAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a3f6fa0815481ad4877679d85ed301313", null ],
+    [ "DeleteAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#ad9a70e77ed42f911e9c215760a9cff8a", null ],
+    [ "GetAssignedTablesAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a05a94cc4a09a9a922ec686a52ef05449", null ],
+    [ "GetByIdAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a349150d6e8fed00f8a73cc29856d0221", null ],
+    [ "GetCapacityWarnings", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a529159307e8f207fbaf4f6ac2edece51", null ],
+    [ "GetFilteredAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#abb032b641f694ea3820e2bc9e9b14c03", null ],
+    [ "GetTodayAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#af2a2fffe4b4a8fd0cd0123201c1de8bc", null ],
+    [ "IsValidLatinName", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a9cb05581419b4f2b77773deea5ef1c77", null ],
+    [ "MatchesSearch", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a5e477371287453df2cbc36dc894a75b1", null ],
+    [ "NormalizeReservation", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a3c7a931e25c9c16d957c0e2c310e2b57", null ],
+    [ "NormalizeText", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#aca2de0e5f74b96332d24fb81b31e8666", null ],
+    [ "NormalizeZone", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a4d493204051c8ca0f1d900367b338559", null ],
+    [ "RemovePastReservationsAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#aca8ab8d2dbfef77a91bea2d99a56233d", null ],
+    [ "SortReservations", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#ae6aa1bedfc9ea8d58491da581866f14b", null ],
+    [ "UpdateAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#acdec00a1f4aade6920581b1d71477b4a", null ],
+    [ "ValidateFilterCriteria", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#ac6f6342d371387f2a178889133947a9c", null ],
+    [ "ValidateFiltersAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a62ba714c27f688727c99d7b977130d91", null ],
+    [ "ValidateFilterSelectionsAsync", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a3b190d7536d2838ad9bb7b5ade2aa581", null ],
+    [ "ValidateReservationData", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#ad4b4a46c9e4afe0cc05317460b1a9eb2", null ],
+    [ "_configurationService", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a1d8cdeea1a909668d8b360d3184b06f6", null ],
+    [ "_contextFactory", "classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#aef897acc34dabe09ee1c2e63fbdaf494", null ]
+];

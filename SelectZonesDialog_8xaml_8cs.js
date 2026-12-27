@@ -1,0 +1,5 @@
+var SelectZonesDialog_8xaml_8cs =
+[
+    [ "RestaurantReservationSystem.UI.Features.Reservations.Dialogs.SelectZonesDialog", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectZonesDialog.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectZonesDialog" ],
+    [ "RestaurantReservationSystem.UI.Features.Reservations.Dialogs.SelectZonesDialog.ZoneItem", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectZonesDialog_1_1ZoneItem.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectZonesDialog_1_1ZoneItem" ]
+];

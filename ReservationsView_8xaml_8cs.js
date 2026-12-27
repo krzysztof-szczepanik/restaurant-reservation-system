@@ -1,0 +1,5 @@
+var ReservationsView_8xaml_8cs =
+[
+    [ "RestaurantReservationSystem.UI.Features.Reservations.ReservationsView", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1ReservationsView.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1ReservationsView" ],
+    [ "RestaurantReservationSystem.UI.Features.Reservations.ReservationsView.ReservationRowItem", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1ReservationsView_1_1ReservationRowItem.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1ReservationsView_1_1ReservationRowItem" ]
+];

@@ -1,0 +1,4 @@
+var namespaceRestaurantReservationSystem_1_1UI_1_1Features_1_1InitialSetup_1_1Dialogs =
+[
+    [ "ConfirmInitialSetupDialog", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1InitialSetup_1_1Dialogs_1_1ConfirmInitialSetupDialog.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1InitialSetup_1_1Dialogs_1_1ConfirmInitialSetupDialog" ]
+];

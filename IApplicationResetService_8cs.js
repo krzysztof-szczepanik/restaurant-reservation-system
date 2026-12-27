@@ -1,0 +1,4 @@
+var IApplicationResetService_8cs =
+[
+    [ "RestaurantReservationSystem.Application.Interfaces.IApplicationResetService", "interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IApplicationResetService.html", "interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IApplicationResetService" ]
+];

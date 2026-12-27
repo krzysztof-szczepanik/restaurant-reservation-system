@@ -1,0 +1,4 @@
+var DeleteReservationDialog_8xaml_8cs =
+[
+    [ "RestaurantReservationSystem.UI.Features.Reservations.Dialogs.DeleteReservationsDialog", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1DeleteReservationsDialog.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1DeleteReservationsDialog" ]
+];
