@@ -1,0 +1,546 @@
+<!-- HTML header for doxygen 1.16.1-->
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<script type="text/javascript" src="language-switcher.js"></script>
+<head>
+  <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=11" />
+  <meta name="generator" content="Doxygen 1.16.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Restaurant Reservation System: Plik źródłowy src/RestaurantReservationSystem.UI/Features/Tables/Dialogs/AddEditTableDialog.xaml.cs</title>
+  <link href="tabs.css" rel="stylesheet" type="text/css" />
+  <script type="text/javascript" src="jquery.js"></script>
+  <script type="text/javascript" src="dynsections.js"></script>
+  <script type="text/javascript" src="clipboard.js"></script>
+  <script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
+  <script type="text/javascript">
+    DoxygenAwesomeDarkModeToggle.init()
+  </script>
+  <link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+  <link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+  <link href="doxygen.css" rel="stylesheet" type="text/css" />
+  <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only-darkmode-toggle.css" rel="stylesheet" type="text/css"/>
+<link href="custom.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+    <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+      <div id="titlearea">
+        <table cellspacing="0" cellpadding="0">
+          <tbody>
+            <tr id="projectrow">
+              <td id="projectalign">
+                <div id="projectname">Restaurant Reservation System
+                </div>
+                <div id="projectbrief">Dokumentacja techniczna systemu zarządzania rezerwacjami restauracji</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- end header part -->
+<!-- Wygenerowano za pomocą Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Szukaj',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('AddEditTableDialog_8xaml_8cs_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Wczytywanie...</div>
+<div class="SRStatus" id="Searching">Szukanie...</div>
+<div class="SRStatus" id="NoMatches">Brak dopasowań</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">AddEditTableDialog.xaml.cs</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="AddEditTableDialog_8xaml_8cs.html">Idź do dokumentacji tego pliku.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">using </span><a class="code hl_namespace" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html">RestaurantReservationSystem.Core.Enums</a>;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="keyword">using </span><a class="code hl_namespace" href="namespaceRestaurantReservationSystem_1_1Core_1_1Models.html">RestaurantReservationSystem.Core.Models</a>;</div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">using </span>System.Globalization;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">using </span>System.Text.RegularExpressions;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">using </span>System.Windows;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">using </span>System.Windows.Controls;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">using </span>System.Windows.Input;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">using </span>System.Windows.Media;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">using </span><a class="code hl_typedef" href="AddEditReservationDialog_8xaml_8cs.html#a9ef94f3c3347ec30527809bd3a485dec">AppValidationError</a> = <a class="code hl_namespace" href="namespaceRestaurantReservationSystem.html">RestaurantReservationSystem</a>.<a class="code hl_namespace" href="namespaceRestaurantReservationSystem_1_1Application.html">Application</a>.<a class="code hl_namespace" href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html">OperationResults</a>.ValidationError;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="foldopen" id="foldopen00011" data-start="{" data-end="}">
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="namespaceRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables.html">   11</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs.html">RestaurantReservationSystem.UI.Features.Tables.Dialogs</a> {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span></div>
+<div class="foldopen" id="foldopen00016" data-start="{" data-end="};">
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html">   16</a></span>    <span class="keyword">public</span> <span class="keyword">partial class </span><a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#abfbf163cdafd74bf9958aeab394c1d32">AddEditTableDialog</a> : UserControl {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        <span class="comment">// REGEXES:</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a5a8ce3441a4be6da6886cd5a62367230">   19</a></span>        <span class="keyword">private</span> <span class="keyword">static</span> readonly Regex <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a5a8ce3441a4be6da6886cd5a62367230">LabelRegex</a> = <span class="keyword">new</span>(<span class="stringliteral">@&quot;^[A-Za-z]+$&quot;</span>, RegexOptions.Compiled);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="comment">// EVENTS:</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9c9c4d8ce5b885ded2e6ca0fe887d433">   23</a></span>        <span class="keyword">public</span> <span class="keyword">event</span> EventHandler? <a class="code hl_event" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9c9c4d8ce5b885ded2e6ca0fe887d433">SaveRequested</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aac56dafde56e60bbfb47fdeee6f2ef69">   24</a></span>        <span class="keyword">public</span> <span class="keyword">event</span> EventHandler? <a class="code hl_event" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aac56dafde56e60bbfb47fdeee6f2ef69">CancelRequested</a>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        <span class="comment">// FIELDS:</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">   28</a></span>        <span class="keyword">private</span> <a class="code hl_class" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html">InitialConfiguration</a> <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a> = <span class="keyword">new</span>();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ab6416da703c2a661e48dedcdee8dcf99">   29</a></span>        <span class="keyword">private</span> readonly <span class="keywordtype">int</span>? <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ab6416da703c2a661e48dedcdee8dcf99">_editingTableId</a>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a8fa66c26c9f6b4571f7485f504d8b905">   30</a></span>        <span class="keyword">private</span> readonly <span class="keywordtype">string</span>? <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a8fa66c26c9f6b4571f7485f504d8b905">_initialZone</a>;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="comment">// PROPERTIES:</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a80dbe4f08e7a54ee27e29e301799700b">   34</a></span>        <span class="keyword">public</span> <span class="keywordtype">bool</span> <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a80dbe4f08e7a54ee27e29e301799700b">IsEditMode</a> { <span class="keyword">get</span>; }</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#acfed32bd852d41f46b4e64b88e200651">   36</a></span>        <span class="keyword">public</span> <span class="keywordtype">string</span> <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#acfed32bd852d41f46b4e64b88e200651">TableNumber</a> =&gt; NumberBox.Text;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a46ce44855ac87b0da3ea16e47b5e10b1">   37</a></span>        <span class="keyword">public</span> <span class="keywordtype">string</span> <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a46ce44855ac87b0da3ea16e47b5e10b1">TableLabel</a> =&gt; LabelBox.Text;</div>
+<div class="foldopen" id="foldopen00038" data-start="{" data-end="};">
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a526f16660b1df0aba058d3bfb91e7b4a">   38</a></span>        <span class="keyword">public</span> <span class="keywordtype">string</span> <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a526f16660b1df0aba058d3bfb91e7b4a">TableZone</a> {</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            <span class="keyword">get</span> {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>                <span class="keywordflow">if</span> (!<span class="keywordtype">string</span>.IsNullOrWhiteSpace(ZoneBox.Text)) {</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>                    <span class="keywordflow">return</span> ZoneBox.Text.Trim();</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>                }</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>                <span class="keywordflow">return</span> (ZoneBox.SelectedItem as ComboBoxItem)?.Content?.ToString()?.Trim() ?? <span class="stringliteral">&quot;No zone&quot;</span>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>            }</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        }</div>
+</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a227b48097dfbd4a74cbeaa94203cd61c">   47</a></span>        <span class="keyword">public</span> <span class="keywordtype">string</span> <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a227b48097dfbd4a74cbeaa94203cd61c">TableSeats</a> =&gt; SeatsBox.Text;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="comment">// CONSTRUCTORS:</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span></div>
+<div class="foldopen" id="foldopen00055" data-start="{" data-end="}">
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#abfbf163cdafd74bf9958aeab394c1d32">   55</a></span>        <span class="keyword">public</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#abfbf163cdafd74bf9958aeab394c1d32">AddEditTableDialog</a>() {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>            InitializeComponent();</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a80dbe4f08e7a54ee27e29e301799700b">IsEditMode</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aaf566b804ebac159c2010016eebea613">ConfigureDialog</a>();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>            Loaded += <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a6e31c32d6cda613ff420908170abf350">AddEditTableDialog_Loaded</a>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        }</div>
+</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
+<div class="foldopen" id="foldopen00070" data-start="{" data-end="}">
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#af8f3ff4de3f9fe9270f16146b36ed69e">   70</a></span>        <span class="keyword">public</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#af8f3ff4de3f9fe9270f16146b36ed69e">AddEditTableDialog</a>(<span class="keywordtype">int</span> tableId, <span class="keywordtype">string</span> number, <span class="keywordtype">string</span> label, <span class="keywordtype">string</span> zone, <span class="keywordtype">string</span> seats) {</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>            InitializeComponent();</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>            <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a80dbe4f08e7a54ee27e29e301799700b">IsEditMode</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>            <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ab6416da703c2a661e48dedcdee8dcf99">_editingTableId</a> = tableId;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a8fa66c26c9f6b4571f7485f504d8b905">_initialZone</a> = zone;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>            NumberBox.Text = number;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>            LabelBox.Text = label;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>            ZoneBox.Text = zone;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            SeatsBox.Text = seats;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aaf566b804ebac159c2010016eebea613">ConfigureDialog</a>();</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>            Loaded += <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a6e31c32d6cda613ff420908170abf350">AddEditTableDialog_Loaded</a>;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        }</div>
+</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        <span class="comment">// METHODS:</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span></div>
+<div class="foldopen" id="foldopen00091" data-start="{" data-end="}">
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aaf566b804ebac159c2010016eebea613">   91</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aaf566b804ebac159c2010016eebea613">ConfigureDialog</a>() {</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>            TableDialog.Header = <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a80dbe4f08e7a54ee27e29e301799700b">IsEditMode</a> ? <span class="stringliteral">&quot;Edit Table&quot;</span> : <span class="stringliteral">&quot;Add Table&quot;</span>;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>            SaveButton.Content = <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a80dbe4f08e7a54ee27e29e301799700b">IsEditMode</a> ? <span class="stringliteral">&quot;Save&quot;</span> : <span class="stringliteral">&quot;Add&quot;</span>;</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>        }</div>
+</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span></div>
+<div class="foldopen" id="foldopen00102" data-start="{" data-end="}">
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a1de2ceccfcddb68c4491c10919894914">  102</a></span>        <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a1de2ceccfcddb68c4491c10919894914">ApplyConfiguration</a>(<a class="code hl_class" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html">InitialConfiguration</a> configuration, IEnumerable&lt;string&gt; existingZones) {</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>            <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a> = configuration;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>            NumberPanel.Visibility = configuration.TableNumberVisible ? Visibility.Visible : Visibility.Collapsed;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>            LabelPanel.Visibility = configuration.TableLabelVisible ? Visibility.Visible : Visibility.Collapsed;</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>            ZonePanel.Visibility = configuration.TableZoneVisible ? Visibility.Visible : Visibility.Collapsed;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>            NumberLabel.Text = configuration.TableNumberRequired ? <span class="stringliteral">&quot;Number *&quot;</span> : <span class="stringliteral">&quot;Number&quot;</span>;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>            LabelFieldLabel.Text = configuration.TableLabelRequired ? <span class="stringliteral">&quot;Label *&quot;</span> : <span class="stringliteral">&quot;Label&quot;</span>;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>            ZoneLabel.Text = configuration.TableZoneRequired ? <span class="stringliteral">&quot;Zone *&quot;</span> : <span class="stringliteral">&quot;Zone&quot;</span>;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span> </div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>            <span class="comment">// Reorder Number and Label panels according to TableIdentifierOrder:</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>            FieldsContainer.Children.Remove(NumberPanel);</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>            FieldsContainer.Children.Remove(LabelPanel);</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span> </div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>            <span class="keywordflow">if</span> (configuration.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html#ae12dcaf354efdf2550da58c4b8fee03c">TableIdentifierOrder</a> == <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#aca758831a677e56dd280c9017aba2434">TableIdentifierOrder</a>.LabelThenNumber) {</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>                FieldsContainer.Children.Insert(0, LabelPanel);</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>                FieldsContainer.Children.Insert(1, NumberPanel);</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>            } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>                FieldsContainer.Children.Insert(0, NumberPanel);</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>                FieldsContainer.Children.Insert(1, LabelPanel);</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>            }</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span> </div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>            <span class="comment">// Populate ZoneBox items:</span></div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>            ZoneBox.Items.Clear();</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>            <span class="keywordflow">foreach</span> (var zone <span class="keywordflow">in</span> existingZones) {</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>                ZoneBox.Items.Add(<span class="keyword">new</span> ComboBoxItem { Content = zone });</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>            }</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>            ZoneBox.Items.Add(<span class="keyword">new</span> ComboBoxItem { Content = <span class="stringliteral">&quot;No zone&quot;</span> });</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>            <span class="keywordflow">if</span> (!<span class="keywordtype">string</span>.IsNullOrWhiteSpace(<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a8fa66c26c9f6b4571f7485f504d8b905">_initialZone</a>)) {</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>                ZoneBox.Text = <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a8fa66c26c9f6b4571f7485f504d8b905">_initialZone</a>;</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>            }</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        }</div>
+</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span></div>
+<div class="foldopen" id="foldopen00145" data-start="{" data-end="}">
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ae5f1e819e73a8314fe8d16bea9ebe677">  145</a></span>        <span class="keyword">public</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ae5f1e819e73a8314fe8d16bea9ebe677">ValidateForm</a>(out <a class="code hl_class" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a>? table) {</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>            table = <span class="keyword">null</span>;</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a680c117cd391cf3cc288a815cdc76daa">ClearAllErrors</a>();</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span> </div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>            Control? firstInvalidControl = <span class="keyword">null</span>;</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span> </div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>            <span class="keywordtype">void</span> RegisterError(Control focusTarget, FrameworkElement borderElement, TextBlock errorText, <span class="keywordtype">string</span> message) {</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>                <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">SetFieldError</a>(borderElement, errorText, message);</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>                firstInvalidControl ??= focusTarget;</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>            }</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span> </div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>            <span class="keywordtype">int</span>? parsedNumber = <span class="keyword">null</span>;</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableNumberVisible) {</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>                <span class="keywordtype">string</span> rawNumber = NumberBox.Text.Trim();</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>                <span class="keywordflow">if</span> (<span class="keywordtype">string</span>.IsNullOrEmpty(rawNumber)) {</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>                    <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableNumberRequired) {</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>                        RegisterError(NumberBox, NumberBorder, NumberErrorText, <span class="stringliteral">&quot;This field is required.&quot;</span>);</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>                    }</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>                } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!<span class="keywordtype">int</span>.TryParse(rawNumber, NumberStyles.None, CultureInfo.InvariantCulture, out <span class="keywordtype">int</span> numVal) || numVal &lt;= 0) {</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>                    RegisterError(NumberBox, NumberBorder, NumberErrorText, <span class="stringliteral">&quot;Enter a number greater than 0.&quot;</span>);</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>                } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>                    parsedNumber = numVal;</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>                }</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>            }</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span> </div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>            <span class="keywordtype">string</span>? normalizedLabel = <span class="keyword">null</span>;</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableLabelVisible) {</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>                <span class="keywordtype">string</span> rawLabel = LabelBox.Text.Trim();</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>                <span class="keywordflow">if</span> (<span class="keywordtype">string</span>.IsNullOrEmpty(rawLabel)) {</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>                    <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableLabelRequired) {</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>                        RegisterError(LabelBox, LabelBox, LabelErrorText, <span class="stringliteral">&quot;This field is required.&quot;</span>);</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>                    }</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>                } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a5a8ce3441a4be6da6886cd5a62367230">LabelRegex</a>.IsMatch(rawLabel)) {</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>                    RegisterError(LabelBox, LabelBox, LabelErrorText, <span class="stringliteral">&quot;Use letters A-Z only.&quot;</span>);</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>                } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>                    normalizedLabel = rawLabel.ToUpperInvariant();</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>                }</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>            }</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span> </div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>            <span class="keywordtype">string</span>? normalizedZone = <span class="keyword">null</span>;</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableZoneVisible) {</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>                <span class="keywordtype">string</span> rawZone = <a class="code hl_property" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a526f16660b1df0aba058d3bfb91e7b4a">TableZone</a>.Trim();</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>                <span class="keywordtype">bool</span> isEmptyOrNoZone = <span class="keywordtype">string</span>.IsNullOrEmpty(rawZone) ||</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>                                       rawZone.Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase);</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span> </div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>                <span class="keywordflow">if</span> (isEmptyOrNoZone) {</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>                    <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableZoneRequired &amp;&amp; <span class="keywordtype">string</span>.IsNullOrEmpty(rawZone)) {</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>                        RegisterError(ZoneBox, ZoneBox, ZoneErrorText, <span class="stringliteral">&quot;This field is required.&quot;</span>);</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>                    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>                        normalizedZone = <span class="keyword">null</span>;</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>                    }</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>                } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>                    normalizedZone = rawZone;</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>                }</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>            }</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span> </div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>            <span class="keywordtype">string</span> rawSeats = SeatsBox.Text.Trim();</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>            <span class="keywordtype">int</span> parsedSeats = 0;</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>            <span class="keywordflow">if</span> (<span class="keywordtype">string</span>.IsNullOrEmpty(rawSeats)) {</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>                RegisterError(SeatsBox, SeatsBorder, SeatsErrorText, <span class="stringliteral">&quot;This field is required.&quot;</span>);</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>            } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!<span class="keywordtype">int</span>.TryParse(rawSeats, NumberStyles.None, CultureInfo.InvariantCulture, out parsedSeats) || parsedSeats &lt;= 0) {</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>                RegisterError(SeatsBox, SeatsBorder, SeatsErrorText, <span class="stringliteral">&quot;Enter a number greater than 0.&quot;</span>);</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>            }</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span> </div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>            <span class="keywordflow">if</span> (firstInvalidControl is not <span class="keyword">null</span>) {</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>                firstInvalidControl.Focus();</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>            }</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span> </div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>            table = <span class="keyword">new</span> <a class="code hl_class" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> {</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>                Id = <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ab6416da703c2a661e48dedcdee8dcf99">_editingTableId</a> ?? 0,</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>                Number = parsedNumber,</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>                Label = normalizedLabel,</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>                Zone = normalizedZone,</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>                Seats = parsedSeats</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>            };</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span> </div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>        }</div>
+</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span></div>
+<div class="foldopen" id="foldopen00230" data-start="{" data-end="}">
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a7fee05d21429cdb0471ff7eb642fa90b">  230</a></span>        <span class="keyword">public</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a7fee05d21429cdb0471ff7eb642fa90b">ApplyValidationErrors</a>(IReadOnlyList&lt;AppValidationError&gt; errors) {</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a680c117cd391cf3cc288a815cdc76daa">ClearAllErrors</a>();</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>            Control? firstInvalidControl = <span class="keyword">null</span>;</div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span> </div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>            <span class="keywordflow">foreach</span> (var error <span class="keywordflow">in</span> errors) {</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>                <span class="keywordflow">switch</span> (error.FieldName) {</div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>                    <span class="keywordflow">case</span> nameof(<a class="code hl_class" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a6813b8da62ec9914a4474454fec082d4">Number</a>):</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>                        <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">SetFieldError</a>(NumberBorder, NumberErrorText, error.Message);</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>                        firstInvalidControl ??= NumberBox;</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>                        <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>                    <span class="keywordflow">case</span> nameof(<a class="code hl_class" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a1d51f2092fc1c3ef73a57aba261a294c">Label</a>):</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>                        <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">SetFieldError</a>(LabelBox, LabelErrorText, error.Message);</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>                        firstInvalidControl ??= LabelBox;</div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>                        <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>                    <span class="keywordflow">case</span> nameof(<a class="code hl_class" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a2a8dcb25b8fdbe573b4322217d011e42">Zone</a>):</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>                        <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">SetFieldError</a>(ZoneBox, ZoneErrorText, error.Message);</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>                        firstInvalidControl ??= ZoneBox;</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>                        <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>                    <span class="keywordflow">case</span> nameof(<a class="code hl_class" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#ad37cf0b27a0125112a3cd6eaf8d88bd6">Seats</a>):</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>                        <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">SetFieldError</a>(SeatsBorder, SeatsErrorText, error.Message);</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>                        firstInvalidControl ??= SeatsBox;</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>                        <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>                    <span class="keywordflow">default</span>:</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>                        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableIdentifierOrder == <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#aca758831a677e56dd280c9017aba2434">TableIdentifierOrder</a>.LabelThenNumber &amp;&amp; <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableLabelVisible) {</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>                            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">SetFieldError</a>(LabelBox, LabelErrorText, error.Message);</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>                            firstInvalidControl ??= LabelBox;</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>                        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableNumberVisible) {</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>                            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">SetFieldError</a>(NumberBorder, NumberErrorText, error.Message);</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>                            firstInvalidControl ??= NumberBox;</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>                        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableLabelVisible) {</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>                            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">SetFieldError</a>(LabelBox, LabelErrorText, error.Message);</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>                            firstInvalidControl ??= LabelBox;</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>                        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>                            MessageBox.Show(error.Message, <span class="stringliteral">&quot;Validation Error&quot;</span>, MessageBoxButton.OK, MessageBoxImage.Warning);</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>                        }</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>                        <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>                }</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>            }</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span> </div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>            firstInvalidControl?.Focus();</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>        }</div>
+</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span> </div>
+<div class="foldopen" id="foldopen00272" data-start="{" data-end="}">
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">  272</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">SetFieldError</a>(FrameworkElement borderElement, TextBlock errorText, <span class="keywordtype">string</span> message) {</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>            var dangerBrush = (Brush)FindResource(<span class="stringliteral">&quot;Danger&quot;</span>);</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>            <span class="keywordflow">if</span> (borderElement is Control control) {</div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>                control.BorderBrush = dangerBrush;</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>            } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (borderElement is Border border) {</div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>                border.BorderBrush = dangerBrush;</div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>            }</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span> </div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>            errorText.Text = message;</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>            errorText.Visibility = Visibility.Visible;</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>        }</div>
+</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span> </div>
+<div class="foldopen" id="foldopen00284" data-start="{" data-end="}">
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">  284</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">ClearFieldError</a>(FrameworkElement borderElement, TextBlock errorText) {</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>            var defaultBorderBrush = (Brush)FindResource(<span class="stringliteral">&quot;Border&quot;</span>);</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>            <span class="keywordflow">if</span> (borderElement is Control control) {</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>                control.BorderBrush = defaultBorderBrush;</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>            } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (borderElement is Border border) {</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>                border.BorderBrush = defaultBorderBrush;</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>            }</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span> </div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>            errorText.Text = <span class="keywordtype">string</span>.Empty;</div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>            errorText.Visibility = Visibility.Collapsed;</div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>        }</div>
+</div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span> </div>
+<div class="foldopen" id="foldopen00296" data-start="{" data-end="}">
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a680c117cd391cf3cc288a815cdc76daa">  296</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a680c117cd391cf3cc288a815cdc76daa">ClearAllErrors</a>() {</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">ClearFieldError</a>(NumberBorder, NumberErrorText);</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">ClearFieldError</a>(LabelBox, LabelErrorText);</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">ClearFieldError</a>(ZoneBox, ZoneErrorText);</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">ClearFieldError</a>(SeatsBorder, SeatsErrorText);</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>        }</div>
+</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span> </div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span> </div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>        <span class="comment">// EVENT HANDLERS:</span></div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span></div>
+<div class="foldopen" id="foldopen00311" data-start="{" data-end="}">
+<div class="line"><a id="l00311" name="l00311"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a6e31c32d6cda613ff420908170abf350">  311</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a6e31c32d6cda613ff420908170abf350">AddEditTableDialog_Loaded</a>(<span class="keywordtype">object</span> sender, RoutedEventArgs e) {</div>
+<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>            Loaded -= <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a6e31c32d6cda613ff420908170abf350">AddEditTableDialog_Loaded</a>;</div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span> </div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableIdentifierOrder == <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#aca758831a677e56dd280c9017aba2434">TableIdentifierOrder</a>.LabelThenNumber &amp;&amp; <a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableLabelVisible) {</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>                LabelBox.Focus();</div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>            } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableNumberVisible) {</div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>                NumberBox.Focus();</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>            } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableLabelVisible) {</div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>                LabelBox.Focus();</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>            } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">_configuration</a>.TableZoneVisible) {</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>                ZoneBox.Focus();</div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>            } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>                SeatsBox.Focus();</div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>            }</div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>        }</div>
+</div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span> </div>
+<div class="foldopen" id="foldopen00327" data-start="{" data-end="}">
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ae3f0280cb1df8b24d071e7033a236778">  327</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ae3f0280cb1df8b24d071e7033a236778">UserControl_PreviewKeyDown</a>(<span class="keywordtype">object</span> sender, KeyEventArgs e) {</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>            <span class="keywordflow">if</span> (e.Key == Key.Enter) {</div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>                e.Handled = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>                <a class="code hl_event" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9c9c4d8ce5b885ded2e6ca0fe887d433">SaveRequested</a>?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>            }</div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>        }</div>
+</div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span> </div>
+<div class="foldopen" id="foldopen00334" data-start="{" data-end="}">
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#af644f00e5ee85eb3c145ccdc32cbbf61">  334</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#af644f00e5ee85eb3c145ccdc32cbbf61">Field_TextChanged</a>(<span class="keywordtype">object</span> sender, TextChangedEventArgs e) {</div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>            <span class="keywordflow">if</span> (sender == NumberBox) {</div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>                <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">ClearFieldError</a>(NumberBorder, NumberErrorText);</div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>            } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (sender == LabelBox) {</div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>                <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">ClearFieldError</a>(LabelBox, LabelErrorText);</div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>            } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (sender == ZoneBox || e.OriginalSource is TextBox { TemplatedParent: ComboBox }) {</div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>                <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">ClearFieldError</a>(ZoneBox, ZoneErrorText);</div>
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>            } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (sender == SeatsBox) {</div>
+<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>                <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">ClearFieldError</a>(SeatsBorder, SeatsErrorText);</div>
+<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>            }</div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>        }</div>
+</div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span> </div>
+<div class="foldopen" id="foldopen00346" data-start="{" data-end="}">
+<div class="line"><a id="l00346" name="l00346"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a21484eedf60319dc448c956d98e90be4">  346</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a21484eedf60319dc448c956d98e90be4">Cancel_Click</a>(<span class="keywordtype">object</span> sender, RoutedEventArgs e) {</div>
+<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>            <a class="code hl_event" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aac56dafde56e60bbfb47fdeee6f2ef69">CancelRequested</a>?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>        }</div>
+</div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span> </div>
+<div class="foldopen" id="foldopen00350" data-start="{" data-end="}">
+<div class="line"><a id="l00350" name="l00350"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a832334276ec130167868d8f88c4fd497">  350</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a832334276ec130167868d8f88c4fd497">Save_Click</a>(<span class="keywordtype">object</span> sender, RoutedEventArgs e) {</div>
+<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>            <a class="code hl_event" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9c9c4d8ce5b885ded2e6ca0fe887d433">SaveRequested</a>?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>        }</div>
+</div>
+<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span> </div>
+<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span> </div>
+<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>        <span class="comment">// SPINNER METHODS:</span></div>
+<div class="foldopen" id="foldopen00356" data-start="{" data-end="}">
+<div class="line"><a id="l00356" name="l00356"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a81e0f82ada594ead11c87fcdd9bfb57b">  356</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a81e0f82ada594ead11c87fcdd9bfb57b">ChangeSpinnerValue</a>(TextBox textBox, <span class="keywordtype">int</span> change) {</div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>            <span class="keywordtype">int</span> value = <span class="keywordtype">int</span>.TryParse(textBox.Text.Trim(), out <span class="keywordtype">int</span> parsed) ? parsed : 0;</div>
+<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>            textBox.Text = Math.Max(1, (<span class="keywordtype">long</span>)value + change).ToString(CultureInfo.InvariantCulture);</div>
+<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>        }</div>
+</div>
+<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span> </div>
+<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span> </div>
+<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>        <span class="comment">// NUMBER EVENT HANDLERS:</span></div>
+<div class="foldopen" id="foldopen00363" data-start="{" data-end="}">
+<div class="line"><a id="l00363" name="l00363"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ae8ae4b337e68e19ae0ad0c21098bfbb2">  363</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ae8ae4b337e68e19ae0ad0c21098bfbb2">NumberUp_Click</a>(<span class="keywordtype">object</span> sender, RoutedEventArgs e) {</div>
+<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a81e0f82ada594ead11c87fcdd9bfb57b">ChangeSpinnerValue</a>(NumberBox, 1);</div>
+<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>        }</div>
+</div>
+<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span> </div>
+<div class="foldopen" id="foldopen00367" data-start="{" data-end="}">
+<div class="line"><a id="l00367" name="l00367"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a105c6d76efe8d6798bec83bb158b8cde">  367</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a105c6d76efe8d6798bec83bb158b8cde">NumberDown_Click</a>(<span class="keywordtype">object</span> sender, RoutedEventArgs e) {</div>
+<div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a81e0f82ada594ead11c87fcdd9bfb57b">ChangeSpinnerValue</a>(NumberBox, -1);</div>
+<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span>        }</div>
+</div>
+<div class="line"><a id="l00370" name="l00370"></a><span class="lineno">  370</span> </div>
+<div class="line"><a id="l00371" name="l00371"></a><span class="lineno">  371</span> </div>
+<div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span>        <span class="comment">// SEATS EVENT HANDLERS:</span></div>
+<div class="foldopen" id="foldopen00373" data-start="{" data-end="}">
+<div class="line"><a id="l00373" name="l00373"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aa62c770dc31f3e2ae713b5ecdfd1809a">  373</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aa62c770dc31f3e2ae713b5ecdfd1809a">SeatsUp_Click</a>(<span class="keywordtype">object</span> sender, RoutedEventArgs e) {</div>
+<div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a81e0f82ada594ead11c87fcdd9bfb57b">ChangeSpinnerValue</a>(SeatsBox, 1);</div>
+<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>        }</div>
+</div>
+<div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span> </div>
+<div class="foldopen" id="foldopen00377" data-start="{" data-end="}">
+<div class="line"><a id="l00377" name="l00377"></a><span class="lineno"><a class="line" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9fe87e040901b9d733d3205431cac792">  377</a></span>        <span class="keyword">private</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9fe87e040901b9d733d3205431cac792">SeatsDown_Click</a>(<span class="keywordtype">object</span> sender, RoutedEventArgs e) {</div>
+<div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>            <a class="code hl_function" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a81e0f82ada594ead11c87fcdd9bfb57b">ChangeSpinnerValue</a>(SeatsBox, -1);</div>
+<div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span>        }</div>
+</div>
+<div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>    }</div>
+</div>
+<div class="line"><a id="l00381" name="l00381"></a><span class="lineno">  381</span>}</div>
+</div>
+<div class="ttc" id="aAddEditReservationDialog_8xaml_8cs_html_a9ef94f3c3347ec30527809bd3a485dec"><div class="ttname"><a href="AddEditReservationDialog_8xaml_8cs.html#a9ef94f3c3347ec30527809bd3a485dec">AppValidationError</a></div><div class="ttdeci">RestaurantReservationSystem.Application.OperationResults.ValidationError AppValidationError</div><div class="ttdef"><b>Definicja</b> <a href="AddEditReservationDialog_8xaml_8cs_source.html#l00008">AddEditReservationDialog.xaml.cs:8</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration_html"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html">RestaurantReservationSystem.Core.Models.InitialConfiguration</a></div><div class="ttdoc">Stores settings that control which reservation and table fields are visible or required,...</div><div class="ttdef"><b>Definicja</b> <a href="InitialConfiguration_8cs_source.html#l00009">InitialConfiguration.cs:9</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration_html_ae12dcaf354efdf2550da58c4b8fee03c"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html#ae12dcaf354efdf2550da58c4b8fee03c">RestaurantReservationSystem.Core.Models.InitialConfiguration.TableIdentifierOrder</a></div><div class="ttdeci">TableIdentifierOrder TableIdentifierOrder</div><div class="ttdef"><b>Definicja</b> <a href="InitialConfiguration_8cs_source.html#l00026">InitialConfiguration.cs:26</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Table_html"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">RestaurantReservationSystem.Core.Models.Table</a></div><div class="ttdoc">Represents a reservable restaurant table with a seating capacity and optional number,...</div><div class="ttdef"><b>Definicja</b> <a href="Table_8cs_source.html#l00006">Table.cs:6</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Table_html_a1d51f2092fc1c3ef73a57aba261a294c"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a1d51f2092fc1c3ef73a57aba261a294c">RestaurantReservationSystem.Core.Models.Table.Label</a></div><div class="ttdeci">string? Label</div><div class="ttdef"><b>Definicja</b> <a href="Table_8cs_source.html#l00011">Table.cs:11</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Table_html_a2a8dcb25b8fdbe573b4322217d011e42"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a2a8dcb25b8fdbe573b4322217d011e42">RestaurantReservationSystem.Core.Models.Table.Zone</a></div><div class="ttdeci">string? Zone</div><div class="ttdef"><b>Definicja</b> <a href="Table_8cs_source.html#l00012">Table.cs:12</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Table_html_a6813b8da62ec9914a4474454fec082d4"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a6813b8da62ec9914a4474454fec082d4">RestaurantReservationSystem.Core.Models.Table.Number</a></div><div class="ttdeci">int? Number</div><div class="ttdef"><b>Definicja</b> <a href="Table_8cs_source.html#l00010">Table.cs:10</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Table_html_ad37cf0b27a0125112a3cd6eaf8d88bd6"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#ad37cf0b27a0125112a3cd6eaf8d88bd6">RestaurantReservationSystem.Core.Models.Table.Seats</a></div><div class="ttdeci">int Seats</div><div class="ttdef"><b>Definicja</b> <a href="Table_8cs_source.html#l00013">Table.cs:13</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a105c6d76efe8d6798bec83bb158b8cde"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a105c6d76efe8d6798bec83bb158b8cde">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.NumberDown_Click</a></div><div class="ttdeci">void NumberDown_Click(object sender, RoutedEventArgs e)</div><div class="ttdef"><b>Definicja</b> <a href="#l00367">AddEditTableDialog.xaml.cs:367</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a1de2ceccfcddb68c4491c10919894914"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a1de2ceccfcddb68c4491c10919894914">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.ApplyConfiguration</a></div><div class="ttdeci">void ApplyConfiguration(InitialConfiguration configuration, IEnumerable&lt; string &gt; existingZones)</div><div class="ttdoc">Applies field visibility and required markers, reorders the identifier inputs, and populates the zone...</div><div class="ttdef"><b>Definicja</b> <a href="#l00102">AddEditTableDialog.xaml.cs:102</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a21484eedf60319dc448c956d98e90be4"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a21484eedf60319dc448c956d98e90be4">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.Cancel_Click</a></div><div class="ttdeci">void Cancel_Click(object sender, RoutedEventArgs e)</div><div class="ttdef"><b>Definicja</b> <a href="#l00346">AddEditTableDialog.xaml.cs:346</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a227b48097dfbd4a74cbeaa94203cd61c"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a227b48097dfbd4a74cbeaa94203cd61c">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.TableSeats</a></div><div class="ttdeci">string TableSeats</div><div class="ttdef"><b>Definicja</b> <a href="#l00047">AddEditTableDialog.xaml.cs:47</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a46ce44855ac87b0da3ea16e47b5e10b1"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a46ce44855ac87b0da3ea16e47b5e10b1">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.TableLabel</a></div><div class="ttdeci">string TableLabel</div><div class="ttdef"><b>Definicja</b> <a href="#l00037">AddEditTableDialog.xaml.cs:37</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a526f16660b1df0aba058d3bfb91e7b4a"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a526f16660b1df0aba058d3bfb91e7b4a">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.TableZone</a></div><div class="ttdeci">string TableZone</div><div class="ttdef"><b>Definicja</b> <a href="#l00038">AddEditTableDialog.xaml.cs:38</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a56735615de7117a6d49a665b5770bdbf"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a56735615de7117a6d49a665b5770bdbf">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.SetFieldError</a></div><div class="ttdeci">void SetFieldError(FrameworkElement borderElement, TextBlock errorText, string message)</div><div class="ttdef"><b>Definicja</b> <a href="#l00272">AddEditTableDialog.xaml.cs:272</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a5a8ce3441a4be6da6886cd5a62367230"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a5a8ce3441a4be6da6886cd5a62367230">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.LabelRegex</a></div><div class="ttdeci">static readonly Regex LabelRegex</div><div class="ttdef"><b>Definicja</b> <a href="#l00019">AddEditTableDialog.xaml.cs:19</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a680c117cd391cf3cc288a815cdc76daa"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a680c117cd391cf3cc288a815cdc76daa">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.ClearAllErrors</a></div><div class="ttdeci">void ClearAllErrors()</div><div class="ttdef"><b>Definicja</b> <a href="#l00296">AddEditTableDialog.xaml.cs:296</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a6e31c32d6cda613ff420908170abf350"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a6e31c32d6cda613ff420908170abf350">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.AddEditTableDialog_Loaded</a></div><div class="ttdeci">void AddEditTableDialog_Loaded(object sender, RoutedEventArgs e)</div><div class="ttdoc">Focuses the first visible identifier input in the configured order, falling back to the zone or seati...</div><div class="ttdef"><b>Definicja</b> <a href="#l00311">AddEditTableDialog.xaml.cs:311</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a7fee05d21429cdb0471ff7eb642fa90b"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a7fee05d21429cdb0471ff7eb642fa90b">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.ApplyValidationErrors</a></div><div class="ttdeci">void ApplyValidationErrors(IReadOnlyList&lt; AppValidationError &gt; errors)</div><div class="ttdoc">Maps application validation errors to controls and focuses the first mapped control....</div><div class="ttdef"><b>Definicja</b> <a href="#l00230">AddEditTableDialog.xaml.cs:230</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a80dbe4f08e7a54ee27e29e301799700b"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a80dbe4f08e7a54ee27e29e301799700b">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.IsEditMode</a></div><div class="ttdeci">bool IsEditMode</div><div class="ttdef"><b>Definicja</b> <a href="#l00034">AddEditTableDialog.xaml.cs:34</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a81e0f82ada594ead11c87fcdd9bfb57b"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a81e0f82ada594ead11c87fcdd9bfb57b">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.ChangeSpinnerValue</a></div><div class="ttdeci">void ChangeSpinnerValue(TextBox textBox, int change)</div><div class="ttdef"><b>Definicja</b> <a href="#l00356">AddEditTableDialog.xaml.cs:356</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a832334276ec130167868d8f88c4fd497"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a832334276ec130167868d8f88c4fd497">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.Save_Click</a></div><div class="ttdeci">void Save_Click(object sender, RoutedEventArgs e)</div><div class="ttdef"><b>Definicja</b> <a href="#l00350">AddEditTableDialog.xaml.cs:350</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a83b2952a8ef1db426a811d87bf887fc5"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a83b2952a8ef1db426a811d87bf887fc5">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog._configuration</a></div><div class="ttdeci">InitialConfiguration _configuration</div><div class="ttdef"><b>Definicja</b> <a href="#l00028">AddEditTableDialog.xaml.cs:28</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a8fa66c26c9f6b4571f7485f504d8b905"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a8fa66c26c9f6b4571f7485f504d8b905">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog._initialZone</a></div><div class="ttdeci">readonly? string _initialZone</div><div class="ttdef"><b>Definicja</b> <a href="#l00030">AddEditTableDialog.xaml.cs:30</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a9c9c4d8ce5b885ded2e6ca0fe887d433"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9c9c4d8ce5b885ded2e6ca0fe887d433">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.SaveRequested</a></div><div class="ttdeci">EventHandler? SaveRequested</div><div class="ttdef"><b>Definicja</b> <a href="#l00023">AddEditTableDialog.xaml.cs:23</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a9cfe60fae54e7de29535af69c4e53df3"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.ClearFieldError</a></div><div class="ttdeci">void ClearFieldError(FrameworkElement borderElement, TextBlock errorText)</div><div class="ttdef"><b>Definicja</b> <a href="#l00284">AddEditTableDialog.xaml.cs:284</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_a9fe87e040901b9d733d3205431cac792"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9fe87e040901b9d733d3205431cac792">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.SeatsDown_Click</a></div><div class="ttdeci">void SeatsDown_Click(object sender, RoutedEventArgs e)</div><div class="ttdef"><b>Definicja</b> <a href="#l00377">AddEditTableDialog.xaml.cs:377</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_aa62c770dc31f3e2ae713b5ecdfd1809a"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aa62c770dc31f3e2ae713b5ecdfd1809a">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.SeatsUp_Click</a></div><div class="ttdeci">void SeatsUp_Click(object sender, RoutedEventArgs e)</div><div class="ttdef"><b>Definicja</b> <a href="#l00373">AddEditTableDialog.xaml.cs:373</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_aac56dafde56e60bbfb47fdeee6f2ef69"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aac56dafde56e60bbfb47fdeee6f2ef69">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.CancelRequested</a></div><div class="ttdeci">EventHandler? CancelRequested</div><div class="ttdef"><b>Definicja</b> <a href="#l00024">AddEditTableDialog.xaml.cs:24</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_aaf566b804ebac159c2010016eebea613"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#aaf566b804ebac159c2010016eebea613">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.ConfigureDialog</a></div><div class="ttdeci">void ConfigureDialog()</div><div class="ttdoc">Sets the dialog heading and submit button text to reflect add or edit mode.</div><div class="ttdef"><b>Definicja</b> <a href="#l00091">AddEditTableDialog.xaml.cs:91</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_ab6416da703c2a661e48dedcdee8dcf99"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ab6416da703c2a661e48dedcdee8dcf99">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog._editingTableId</a></div><div class="ttdeci">readonly? int _editingTableId</div><div class="ttdef"><b>Definicja</b> <a href="#l00029">AddEditTableDialog.xaml.cs:29</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_abfbf163cdafd74bf9958aeab394c1d32"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#abfbf163cdafd74bf9958aeab394c1d32">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.AddEditTableDialog</a></div><div class="ttdeci">AddEditTableDialog()</div><div class="ttdoc">Opens the form in add mode and schedules initial focus.</div><div class="ttdef"><b>Definicja</b> <a href="#l00055">AddEditTableDialog.xaml.cs:55</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_acfed32bd852d41f46b4e64b88e200651"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#acfed32bd852d41f46b4e64b88e200651">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.TableNumber</a></div><div class="ttdeci">string TableNumber</div><div class="ttdef"><b>Definicja</b> <a href="#l00036">AddEditTableDialog.xaml.cs:36</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_ae3f0280cb1df8b24d071e7033a236778"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ae3f0280cb1df8b24d071e7033a236778">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.UserControl_PreviewKeyDown</a></div><div class="ttdeci">void UserControl_PreviewKeyDown(object sender, KeyEventArgs e)</div><div class="ttdef"><b>Definicja</b> <a href="#l00327">AddEditTableDialog.xaml.cs:327</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_ae5f1e819e73a8314fe8d16bea9ebe677"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ae5f1e819e73a8314fe8d16bea9ebe677">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.ValidateForm</a></div><div class="ttdeci">bool ValidateForm(out Table? table)</div><div class="ttdoc">Validates visible identifier fields and positive seating capacity, uppercases the label,...</div><div class="ttdef"><b>Definicja</b> <a href="#l00145">AddEditTableDialog.xaml.cs:145</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_ae8ae4b337e68e19ae0ad0c21098bfbb2"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#ae8ae4b337e68e19ae0ad0c21098bfbb2">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.NumberUp_Click</a></div><div class="ttdeci">void NumberUp_Click(object sender, RoutedEventArgs e)</div><div class="ttdef"><b>Definicja</b> <a href="#l00363">AddEditTableDialog.xaml.cs:363</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_af644f00e5ee85eb3c145ccdc32cbbf61"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#af644f00e5ee85eb3c145ccdc32cbbf61">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.Field_TextChanged</a></div><div class="ttdeci">void Field_TextChanged(object sender, TextChangedEventArgs e)</div><div class="ttdef"><b>Definicja</b> <a href="#l00334">AddEditTableDialog.xaml.cs:334</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog_html_af8f3ff4de3f9fe9270f16146b36ed69e"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#af8f3ff4de3f9fe9270f16146b36ed69e">RestaurantReservationSystem.UI.Features.Tables.Dialogs.AddEditTableDialog.AddEditTableDialog</a></div><div class="ttdeci">AddEditTableDialog(int tableId, string number, string label, string zone, string seats)</div><div class="ttdoc">Opens the form in edit mode, prepopulates the fields, and retains the table identifier and initial zo...</div><div class="ttdef"><b>Definicja</b> <a href="#l00070">AddEditTableDialog.xaml.cs:70</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Application_1_1OperationResults_html"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html">RestaurantReservationSystem.Application.OperationResults</a></div><div class="ttdef"><b>Definicja</b> <a href="OperationErrorCode_8cs_source.html#l00001">OperationErrorCode.cs:1</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Application_html"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Application.html">RestaurantReservationSystem.Application</a></div><div class="ttdef"><b>Definicja</b> <a href="ReservationFilterCriteria_8cs_source.html#l00001">ReservationFilterCriteria.cs:1</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html">RestaurantReservationSystem.Core.Enums</a></div><div class="ttdef"><b>Definicja</b> <a href="ReservationStatus_8cs_source.html#l00001">ReservationStatus.cs:1</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html_aca758831a677e56dd280c9017aba2434"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#aca758831a677e56dd280c9017aba2434">RestaurantReservationSystem.Core.Enums.TableIdentifierOrder</a></div><div class="ttdeci">TableIdentifierOrder</div><div class="ttdoc">Defines whether the number or the label appears first in a table identifier.</div><div class="ttdef"><b>Definicja</b> <a href="TableIdentifierOrder_8cs_source.html#l00006">TableIdentifierOrder.cs:6</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Models_html"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Models.html">RestaurantReservationSystem.Core.Models</a></div><div class="ttdef"><b>Definicja</b> <a href="InitialConfiguration_8cs_source.html#l00003">InitialConfiguration.cs:3</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_html"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs.html">RestaurantReservationSystem.UI.Features.Tables.Dialogs</a></div><div class="ttdef"><b>Definicja</b> <a href="#l00011">AddEditTableDialog.xaml.cs:11</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_html"><div class="ttname"><a href="namespaceRestaurantReservationSystem.html">RestaurantReservationSystem</a></div><div class="ttdef"><b>Definicja</b> <a href="ReservationFilterCriteria_8cs_source.html#l00001">ReservationFilterCriteria.cs:1</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_7fabccef5c9a408c89cb487a4e95a3e9.html">RestaurantReservationSystem.UI</a></li><li class="navelem"><a href="dir_4c682188bb7d72220aac95b0402ef099.html">Features</a></li><li class="navelem"><a href="dir_30581fde14ae406ba0ed228b5909aa02.html">Tables</a></li><li class="navelem"><a href="dir_08dea686112177cab5882b52a3fbd64e.html">Dialogs</a></li><li class="navelem"><a href="AddEditTableDialog_8xaml_8cs.html">AddEditTableDialog.xaml.cs</a></li>
+    <li class="footer">Wygenerowano za pomocą <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -31,3 +31,36 @@
         --top-height: 160px;
     }
 }
+
+/* Language switcher */
+#language-switcher {
+    position: fixed;
+    bottom: 12px;
+    left: 24px;
+    z-index: 100;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+#language-switcher a {
+    color: var(--page-secondary-foreground-color);
+    text-decoration: none;
+    font-weight: normal;
+    transition: color 0.2s ease;
+}
+
+#language-switcher a.active {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+#language-switcher a:hover {
+    color: var(--primary-color);
+}
+
+#language-switcher span {
+    color: var(--separator-color);
+}

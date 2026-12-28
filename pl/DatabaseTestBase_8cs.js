@@ -1,0 +1,5 @@
+var DatabaseTestBase_8cs =
+[
+    [ "RestaurantReservationSystem.Tests.Fixtures.DatabaseTestBase", "classRestaurantReservationSystem_1_1Tests_1_1Fixtures_1_1DatabaseTestBase.html", "classRestaurantReservationSystem_1_1Tests_1_1Fixtures_1_1DatabaseTestBase" ],
+    [ "RestaurantReservationSystem.Tests.Fixtures.DatabaseTestBase.TestDbContextFactory", "classRestaurantReservationSystem_1_1Tests_1_1Fixtures_1_1DatabaseTestBase_1_1TestDbContextFactory.html", "classRestaurantReservationSystem_1_1Tests_1_1Fixtures_1_1DatabaseTestBase_1_1TestDbContextFactory" ]
+];

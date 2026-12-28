@@ -1,0 +1,66 @@
+
+#projectname {
+    margin-top: 0.3em;
+    white-space: normal !important;
+    overflow-wrap: break-word;
+    word-break: keep-all;
+    line-height: 1.2em;
+}
+
+#projectbrief {
+    margin-top: 0.5em;
+    line-height: 1.3em;
+}
+
+#nav-tree-contents {
+    margin-top: 0.9em !important;
+}
+
+#side-nav #nav-tree-contents::before {
+    content: "";
+    display: block;
+    height: 1px;
+    background-color: var(--separator-color);
+
+    width: 90%;
+    margin: 0px auto 0.8em auto;
+}
+
+@media screen and (min-width: 768px) {
+    html {
+        --top-height: 160px;
+    }
+}
+
+/* Language switcher */
+#language-switcher {
+    position: fixed;
+    bottom: 12px;
+    left: 24px;
+    z-index: 100;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+#language-switcher a {
+    color: var(--page-secondary-foreground-color);
+    text-decoration: none;
+    font-weight: normal;
+    transition: color 0.2s ease;
+}
+
+#language-switcher a.active {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+#language-switcher a:hover {
+    color: var(--primary-color);
+}
+
+#language-switcher span {
+    color: var(--separator-color);
+}

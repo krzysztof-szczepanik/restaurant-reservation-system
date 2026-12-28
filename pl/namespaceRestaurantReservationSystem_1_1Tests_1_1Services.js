@@ -1,0 +1,6 @@
+var namespaceRestaurantReservationSystem_1_1Tests_1_1Services =
+[
+    [ "ApplicationResetServiceTests", "classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ApplicationResetServiceTests.html", "classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ApplicationResetServiceTests" ],
+    [ "ConfigurationServiceTests", "classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ConfigurationServiceTests.html", "classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ConfigurationServiceTests" ],
+    [ "ReservationServiceTests", "classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ReservationServiceTests.html", "classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ReservationServiceTests" ]
+];

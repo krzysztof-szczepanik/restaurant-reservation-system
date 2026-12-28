@@ -1,0 +1,6 @@
+var namespaceRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs =
+[
+    [ "AddEditTableDialog", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog" ],
+    [ "CannotDeleteTableDialog", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1CannotDeleteTableDialog.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1CannotDeleteTableDialog" ],
+    [ "DeleteTablesDialog", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1DeleteTablesDialog.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1DeleteTablesDialog" ]
+];

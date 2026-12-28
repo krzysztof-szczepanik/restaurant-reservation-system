@@ -1,0 +1,10 @@
+var searchData=
+[
+  ['firstname_0',['FirstName',['../classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html#a0bd7ae2b82032f4da84fd844f127f20e',1,'RestaurantReservationSystem.Core.Models.Reservation.FirstName'],['../classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1ReservationsView_1_1ReservationRowItem.html#ab3f2790fd853d802d452f65239a144aa',1,'RestaurantReservationSystem.UI.Features.Reservations.ReservationsView.ReservationRowItem.FirstName'],['../classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1TodayReservationRow.html#ab3eba2a2bb315ab7b7b7af9726236ac9',1,'RestaurantReservationSystem.UI.Features.Today.TodayView.TodayReservationRow.FirstName']]],
+  ['firstnamerequired_1',['FirstNameRequired',['../classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html#a76ef757b8075759094c2711e66845c6e',1,'RestaurantReservationSystem::Core::Models::InitialConfiguration']]],
+  ['firstnamevisible_2',['FirstNameVisible',['../classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html#af035bc81ca33662947c7340713cfa0b6',1,'RestaurantReservationSystem::Core::Models::InitialConfiguration']]],
+  ['footerleft_3',['FooterLeft',['../classRestaurantReservationSystem_1_1UI_1_1Controls_1_1Dialog.html#a703c8af12d084eb934995fcfd1c65414',1,'RestaurantReservationSystem::UI::Controls::Dialog']]],
+  ['footerright_4',['FooterRight',['../classRestaurantReservationSystem_1_1UI_1_1Controls_1_1Dialog.html#af0c7ef62656861eaf32dca1b10e39ba4',1,'RestaurantReservationSystem::UI::Controls::Dialog']]],
+  ['foreground_5',['Foreground',['../classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem.html#a161fdbfc07568d30b93dc2d07cda2cdd',1,'RestaurantReservationSystem::UI::Features::Today::TodayView::StatusOptionItem']]],
+  ['from_6',['From',['../classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g.html#ae18ef8075d0b8c9357c98b91a6d5cc1e',1,'RestaurantReservationSystem::Application::DTOs::ValueFilter-1-g']]]
+];

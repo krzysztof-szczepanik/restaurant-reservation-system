@@ -1,0 +1,28 @@
+var classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog =
+[
+    [ "TableItem", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog_1_1TableItem.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog_1_1TableItem" ],
+    [ "SelectTablesDialog", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a082426b6b47d3d8b4f8bd5d3bf1e5330", null ],
+    [ "Cancel_Click", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a8a3834cd29015aa93f78342a136d4f1b", null ],
+    [ "Confirm_Click", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a5df1ee83bbe9f3b97611a7e9a8f72755", null ],
+    [ "CreateTableRow", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a7f7a848b6a0604eab83991bb6ecbe650", null ],
+    [ "FormatIdentifier", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a1e20d857be8313cb1971a66675c74834", null ],
+    [ "FormatZoneName", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a371dadeec4985d4bfc3a3abfa73ebb55", null ],
+    [ "GetTableLabel", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a37dec934543f5fb95ea4535ac14f15a6", null ],
+    [ "LoadTablesAsync", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a3038f2dcfbf9b2a59943842bf3acf449", null ],
+    [ "RenderTables", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a18c89ea037ee5aac7190bf70d7a3c92d", null ],
+    [ "SearchBox_TextChanged", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#aa346b2f9566469e905c96e846a933252", null ],
+    [ "SetReservationDetails", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a194c4a3b87eecc2233b3522496c9f194", null ],
+    [ "UpdateSummary", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#aa629f0609290c7d51cb1c87adb2ffc3d", null ],
+    [ "ZoneSortOrder", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#abf8c5c977355cdeaff183e82c7ff1dc7", null ],
+    [ "_collapsedZones", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a8796af629ca76441adbe31ac3152b95a", null ],
+    [ "_configuration", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a7558dacafbf5b74e112b794e9b8b0c16", null ],
+    [ "_guests", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a02e553db06a0b5968c5a303c935e8355", null ],
+    [ "_isFilterMode", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a7a3f44b8103043fdd53f6acb5956431b", null ],
+    [ "_tables", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#afa62627661788956ed71199fb40dd00d", null ],
+    [ "SelectedTableIds", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#afc039d0e7478cf9e185b654703bf020d", null ],
+    [ "SelectedTables", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#af42f9e19ffda73dcaa470022e29e8cdd", null ],
+    [ "SelectedTablesCount", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#a8ca5d5f794b81f9b8f5e7abe528c3e3d", null ],
+    [ "TotalSeats", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#acd19855212bc538711c56c3bc0dcda1d", null ],
+    [ "CancelRequested", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#ac070e781b92d600f3e688d6732882dcf", null ],
+    [ "ConfirmRequested", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog.html#ab24f2c9c7d599096911304ea5d545459", null ]
+];

@@ -1,0 +1,4 @@
+var ApplicationResetDialog_8xaml_8cs =
+[
+    [ "RestaurantReservationSystem.UI.Features.Settings.Dialogs.ApplicationResetDialog", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Settings_1_1Dialogs_1_1ApplicationResetDialog.html", "classRestaurantReservationSystem_1_1UI_1_1Features_1_1Settings_1_1Dialogs_1_1ApplicationResetDialog" ]
+];

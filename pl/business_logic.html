@@ -1,0 +1,192 @@
+<!-- HTML header for doxygen 1.16.1-->
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<script type="text/javascript" src="language-switcher.js"></script>
+<head>
+  <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=11" />
+  <meta name="generator" content="Doxygen 1.16.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Restaurant Reservation System: Logika biznesowa</title>
+  <link href="tabs.css" rel="stylesheet" type="text/css" />
+  <script type="text/javascript" src="jquery.js"></script>
+  <script type="text/javascript" src="dynsections.js"></script>
+  <script type="text/javascript" src="clipboard.js"></script>
+  <script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
+  <script type="text/javascript">
+    DoxygenAwesomeDarkModeToggle.init()
+  </script>
+  <link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+  <link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+  <link href="doxygen.css" rel="stylesheet" type="text/css" />
+  <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only-darkmode-toggle.css" rel="stylesheet" type="text/css"/>
+<link href="custom.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+    <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+      <div id="titlearea">
+        <table cellspacing="0" cellpadding="0">
+          <tbody>
+            <tr id="projectrow">
+              <td id="projectalign">
+                <div id="projectname">Restaurant Reservation System
+                </div>
+                <div id="projectbrief">Dokumentacja techniczna systemu zarządzania rezerwacjami restauracji</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- end header part -->
+<!-- Wygenerowano za pomocą Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Szukaj',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('business_logic.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Wczytywanie...</div>
+<div class="SRStatus" id="Searching">Szukanie...</div>
+<div class="SRStatus" id="NoMatches">Brak dopasowań</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Logika biznesowa </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md_docs_2technical_2pages_2pl_2business-logic"></a></p>
+<p>Projekt Application egzekwuje reguły biznesowe niezależnie od interfejsu użytkownika. UI informuje o błędach walidacji, natomiast ostateczna decyzja o poprawności operacji należy do serwisów aplikacyjnych.</p>
+<p><br  />
+</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Konfiguracja początkowa</h1>
+<ul>
+<li>Co najmniej jedno pole danych klienta (imię, nazwisko lub numer telefonu) musi być widoczne i wymagane.</li>
+<li>Co najmniej jedno pole identyfikujące stolik (numer lub oznaczenie) musi być widoczne i wymagane.</li>
+<li>Należy wybrać prawidłową kolejność identyfikatorów stolika.</li>
+</ul>
+<p>Konfiguracja jest zapisywana jednokrotnie. Ukryte pola nie podlegają walidacji wymagalności.</p>
+<p><br  />
+</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Stoliki</h1>
+<ul>
+<li>Liczba miejsc musi być dodatnia. Jeżeli podano numer stolika i jego pole jest widoczne, numer również musi być dodatni.</li>
+<li>Widoczne oznaczenia zawierają litery ASCII i są zamieniane na wielkie litery. Nazwy stref są normalizowane, a puste wartości i oznaczenie „No zone” traktuje się jako brak strefy.</li>
+<li>Kombinacja widocznego numeru, oznaczenia i strefy musi być unikatowa. Porównywanie tekstu nie uwzględnia wielkości liter.</li>
+<li>Nie można usunąć stolika przypisanego do dowolnej rezerwacji, niezależnie od jej daty i statusu.</li>
+</ul>
+<p><br  />
+</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Rezerwacje</h1>
+<p>Rezerwacja musi mieć datę i godzinę nie wcześniejszą niż bieżąca minuta czasu lokalnego, dodatnią liczbę gości oraz co najmniej jeden prawidłowy stolik, bez powtórzeń. Widoczne pola danych klienta podlegają wymaganiom konfiguracji. Imiona i nazwiska mogą zawierać litery alfabetu łacińskiego, a nazwiska również pojedyncze łączniki wewnątrz wyrazu. Numer telefonu musi zawierać dziewięć cyfr po usunięciu spacji.</p>
+<p><br  />
+</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Dostępność stolików</h2>
+<p>Stolik jest niedostępny, jeśli inna rezerwacja <b>w tym samym dniu</b>:</p>
+<ul>
+<li>obejmuje ten stolik;</li>
+<li>rozpoczyna się wcześniej lub o tej samej godzinie co planowana rezerwacja;</li>
+<li>ma status Expected, Late lub Arrived.</li>
+</ul>
+<p>Edytowana rezerwacja jest pomijana. Rezerwacje o statusie Cancelled lub NoShow nie blokują dostępności stolików.</p>
+<dl class="section note"><dt>Nota</dt><dd>Dostępność zależy od godzin rozpoczęcia, a nie od czasu trwania rezerwacji. Późniejsza rezerwacja tego samego dnia nie blokuje wcześniejszej godziny rozpoczęcia.</dd></dl>
+<p>Przekroczenie łącznej liczby miejsc przy wybranych stolikach powoduje wyświetlenie ostrzeżenia, a nie odrzucenie rezerwacji.</p>
+<p><br  />
+</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Zmiany statusu</h2>
+<div class="image">
+<object type="image/svg+xml" data="reservation-status.svg" style="pointer-events: none;"></object>
+<div class="caption">
+Dozwolone przejścia między statusami rezerwacji.</div></div>
+<p>Nowe rezerwacje otrzymują status Expected. Status aktywnej rezerwacji można zmienić na dowolny zdefiniowany status. W przypadku zablokowanych rezerwacji o statusie Cancelled lub NoShow bezpośrednia zmiana jest możliwa tylko pomiędzy tymi dwoma statusami.</p>
+<p>Ponowna aktywacja wymaga jawnego odblokowania i pomyślnego zapisania zmian, z uwzględnieniem dostępności stolików oraz walidacji pól. Status powraca wówczas do Expected.</p>
+<p><br  />
+</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Wyszukiwanie i filtrowanie</h1>
+<ul>
+<li>Wyszukiwanie dopasowuje początki wartości widocznych pól danych klienta, bez uwzględniania wielkości liter. Wszystkie frazy oddzielone średnikami muszą zostać dopasowane.</li>
+<li>Filtry daty, godziny i liczby gości obsługują dokładne wartości oraz zakresy domknięte.</li>
+<li>Strefy i stoliki obsługują niezależne tryby dopasowania OR (dowolny) oraz AND (wszystkie).</li>
+<li>Grupy filtrów są łączone operatorem AND; ukryte strefy są pomijane.</li>
+</ul>
+<p>Widok Today wyświetla rezerwacje z bieżącego dnia, uporządkowane według statusu i godziny. Rejestr rezerwacji jest sortowany przede wszystkim według daty i godziny.</p>
+<p><br  />
+</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Usuwanie danych</h1>
+<p>Rezerwacje z przeszłości można usunąć za pomocą operacji serwisu, jednak obecna wersja aplikacji nie wywołuje jej automatycznie.</p>
+<p>Reset aplikacji usuwa rezerwacje, stoliki oraz konfigurację w ramach jednej transakcji. Po pomyślnym wykonaniu operacji UI powraca do konfiguracji początkowej. </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="index.html">Restaurant Reservation System</a></li>
+    <li class="footer">Wygenerowano za pomocą <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

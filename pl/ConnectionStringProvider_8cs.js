@@ -1,0 +1,4 @@
+var ConnectionStringProvider_8cs =
+[
+    [ "RestaurantReservationSystem.Infrastructure.Persistence.ConnectionStringProvider", "classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1ConnectionStringProvider.html", "classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1ConnectionStringProvider" ]
+];

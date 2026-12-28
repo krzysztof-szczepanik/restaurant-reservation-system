@@ -1,0 +1,446 @@
+<!-- HTML header for doxygen 1.16.1-->
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<script type="text/javascript" src="language-switcher.js"></script>
+<head>
+  <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=11" />
+  <meta name="generator" content="Doxygen 1.16.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Restaurant Reservation System: Dokumentacja interfejsu RestaurantReservationSystem.Application.Interfaces.IReservationService</title>
+  <link href="tabs.css" rel="stylesheet" type="text/css" />
+  <script type="text/javascript" src="jquery.js"></script>
+  <script type="text/javascript" src="dynsections.js"></script>
+  <script type="text/javascript" src="clipboard.js"></script>
+  <script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
+  <script type="text/javascript">
+    DoxygenAwesomeDarkModeToggle.init()
+  </script>
+  <link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+  <link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+  <link href="doxygen.css" rel="stylesheet" type="text/css" />
+  <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only-darkmode-toggle.css" rel="stylesheet" type="text/css"/>
+<link href="custom.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+    <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+      <div id="titlearea">
+        <table cellspacing="0" cellpadding="0">
+          <tbody>
+            <tr id="projectrow">
+              <td id="projectalign">
+                <div id="projectname">Restaurant Reservation System
+                </div>
+                <div id="projectbrief">Dokumentacja techniczna systemu zarządzania rezerwacjami restauracji</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- end header part -->
+<!-- Wygenerowano za pomocą Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Szukaj',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IReservationService.html','','interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IReservationService-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Wczytywanie...</div>
+<div class="SRStatus" id="Searching">Szukanie...</div>
+<div class="SRStatus" id="NoMatches">Brak dopasowań</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Dokumentacja interfejsu RestaurantReservationSystem.Application.Interfaces.IReservationService</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Defines operations for querying, validating, and managing restaurant reservations.  
+ <a href="#details">Więcej...</a></p>
+<div class="dynheader">
+Diagram dziedziczenia dla RestaurantReservationSystem.Application.Interfaces.IReservationService</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IReservationService.png" usemap="#RestaurantReservationSystem_2EApplication_2EInterfaces_2EIReservationService_map" alt=""/>
+  <map id="RestaurantReservationSystem_2EApplication_2EInterfaces_2EIReservationService_map" name="RestaurantReservationSystem_2EApplication_2EInterfaces_2EIReservationService_map">
+<area href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html" title="Manages reservation queries, validation, table assignment, and status changes." alt="RestaurantReservationSystem.Application.Services.ReservationService" shape="rect" coords="0,56,424,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Metody publiczne</h2></td></tr>
+<tr class="memitem:a2fefcb9817ec81fbe7aaeff69a347cc3" id="r_a2fefcb9817ec81fbe7aaeff69a347cc3"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a>?&gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2fefcb9817ec81fbe7aaeff69a347cc3">GetByIdAsync</a> (int reservationId)</td></tr>
+<tr class="memdesc:a2fefcb9817ec81fbe7aaeff69a347cc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves a reservation with its assigned tables.  <br /></td></tr>
+<tr class="memitem:a10306530873b6995a32e5fee455dccfd" id="r_a10306530873b6995a32e5fee455dccfd"><td class="memItemLeft">Task&lt; IReadOnlyList&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a10306530873b6995a32e5fee455dccfd">GetTodayAsync</a> ()</td></tr>
+<tr class="memdesc:a10306530873b6995a32e5fee455dccfd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves all reservations for the current local date, including assigned tables.  <br /></td></tr>
+<tr class="memitem:aa02ed6041232d71f9a201d433d8db622" id="r_aa02ed6041232d71f9a201d433d8db622"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa02ed6041232d71f9a201d433d8db622">ValidateFiltersAsync</a> (<a class="el" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html">ReservationFilterCriteria</a> criteria)</td></tr>
+<tr class="memdesc:aa02ed6041232d71f9a201d433d8db622"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validates reservation filters for selection, including checks against the current local date.  <br /></td></tr>
+<tr class="memitem:a67e50ad76b639edb3ad2df581ecbc806" id="r_a67e50ad76b639edb3ad2df581ecbc806"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a>&lt; IReadOnlyList&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> &gt; &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a67e50ad76b639edb3ad2df581ecbc806">GetFilteredAsync</a> (<a class="el" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html">ReservationFilterCriteria</a> criteria)</td></tr>
+<tr class="memdesc:a67e50ad76b639edb3ad2df581ecbc806"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves matching reservations with assigned tables, ordered by date and time.  <br /></td></tr>
+<tr class="memitem:a23db046d65f5c313155a85198d03f21f" id="r_a23db046d65f5c313155a85198d03f21f"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a>&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a23db046d65f5c313155a85198d03f21f">AddAsync</a> (<a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> reservation)</td></tr>
+<tr class="memdesc:a23db046d65f5c313155a85198d03f21f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validates and saves a new reservation with Expected status.  <br /></td></tr>
+<tr class="memitem:ac19b8246b529e6de9a93757863419de0" id="r_ac19b8246b529e6de9a93757863419de0"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a>&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac19b8246b529e6de9a93757863419de0">UpdateAsync</a> (<a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> reservation, bool unlockCancelledOrNoShow=false)</td></tr>
+<tr class="memdesc:ac19b8246b529e6de9a93757863419de0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validates and updates an existing reservation, optionally reopening a Cancelled or NoShow reservation.  <br /></td></tr>
+<tr class="memitem:a02534881ffa9d8a9dec057a5d9bb190f" id="r_a02534881ffa9d8a9dec057a5d9bb190f"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a02534881ffa9d8a9dec057a5d9bb190f">DeleteAsync</a> (int reservationId)</td></tr>
+<tr class="memdesc:a02534881ffa9d8a9dec057a5d9bb190f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes an existing reservation regardless of its status.  <br /></td></tr>
+<tr class="memitem:a6a17e5879d6a941b22674bdd9d427679" id="r_a6a17e5879d6a941b22674bdd9d427679"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6a17e5879d6a941b22674bdd9d427679">ChangeStatusAsync</a> (int reservationId, <a class="el" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a> status)</td></tr>
+<tr class="memdesc:a6a17e5879d6a941b22674bdd9d427679"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes a reservation's status if the transition is allowed.  <br /></td></tr>
+<tr class="memitem:ad5ee363d1c63c369725f19f9e2e23c2e" id="r_ad5ee363d1c63c369725f19f9e2e23c2e"><td class="memItemLeft">Task&#160;</td><td class="memItemRight"><a class="el" href="#ad5ee363d1c63c369725f19f9e2e23c2e">RemovePastReservationsAsync</a> ()</td></tr>
+<tr class="memdesc:ad5ee363d1c63c369725f19f9e2e23c2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes reservations dated before the current local date, regardless of status.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Opis szczegółowy</h2>
+<div class="textblock"><p>Defines operations for querying, validating, and managing restaurant reservations. </p>
+
+<p class="definition">Definicja w linii <a class="el" href="IReservationService_8cs_source.html#l00011">11</a> pliku <a class="el" href="IReservationService_8cs_source.html">IReservationService.cs</a>.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Dokumentacja funkcji składowych</h2>
+<a id="a23db046d65f5c313155a85198d03f21f" name="a23db046d65f5c313155a85198d03f21f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23db046d65f5c313155a85198d03f21f">&#9670;&#160;</a></span>AddAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a>&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> &gt; &gt; RestaurantReservationSystem.Application.Interfaces.IReservationService.AddAsync </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a></td>          <td class="paramname"><span class="paramname"><em>reservation</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Validates and saves a new reservation with Expected status. </p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">reservation</td><td>The reservation details and requested tables to normalize and save.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>A task containing the saved reservation with any capacity warning, validation errors, or a failure if configuration is unavailable.</dd></dl>
+<p>A table is unavailable if an Expected, Late, or Arrived reservation uses it on the same date at or before the requested time. Exceeding the combined seating capacity produces a warning and still allows the reservation to be saved. </p>
+<dl class="exception"><dt>Wyjątki</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentNullException</td><td>The reservation is <code>null</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implementowany w <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a27d1b853a1ec51399d3e126f83f7cf3f">RestaurantReservationSystem.Application.Services.ReservationService</a>.</p>
+
+</div>
+</div>
+<a id="a6a17e5879d6a941b22674bdd9d427679" name="a6a17e5879d6a941b22674bdd9d427679"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a17e5879d6a941b22674bdd9d427679">&#9670;&#160;</a></span>ChangeStatusAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a> &gt; RestaurantReservationSystem.Application.Interfaces.IReservationService.ChangeStatusAsync </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>reservationId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a></td>          <td class="paramname"><span class="paramname"><em>status</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Changes a reservation's status if the transition is allowed. </p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">reservationId</td><td>The identifier of the reservation to change.</td></tr>
+    <tr><td class="paramname">status</td><td>The requested reservation status.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>A task containing success or a failure if the reservation is missing or the transition is invalid.</dd></dl>
+<p>Requesting the current status succeeds without changing it. Expected, Late, and Arrived may change to any defined status. Cancelled and NoShow may only change to each other through this operation. This operation skips availability checks. </p>
+
+<p>Implementowany w <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#ade6e56dcf4f8d13eccf82cf112d54b48">RestaurantReservationSystem.Application.Services.ReservationService</a>.</p>
+
+</div>
+</div>
+<a id="a02534881ffa9d8a9dec057a5d9bb190f" name="a02534881ffa9d8a9dec057a5d9bb190f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02534881ffa9d8a9dec057a5d9bb190f">&#9670;&#160;</a></span>DeleteAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a> &gt; RestaurantReservationSystem.Application.Interfaces.IReservationService.DeleteAsync </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>reservationId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Deletes an existing reservation regardless of its status. </p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">reservationId</td><td>The identifier of the reservation to delete.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>A task containing success or a failure if the reservation does not exist.</dd></dl>
+
+<p>Implementowany w <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#ad9a70e77ed42f911e9c215760a9cff8a">RestaurantReservationSystem.Application.Services.ReservationService</a>.</p>
+
+</div>
+</div>
+<a id="a2fefcb9817ec81fbe7aaeff69a347cc3" name="a2fefcb9817ec81fbe7aaeff69a347cc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fefcb9817ec81fbe7aaeff69a347cc3">&#9670;&#160;</a></span>GetByIdAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a>?&gt; RestaurantReservationSystem.Application.Interfaces.IReservationService.GetByIdAsync </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>reservationId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Retrieves a reservation with its assigned tables. </p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">reservationId</td><td>The identifier of the reservation to retrieve.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>A task containing the reservation, or <code>null</code> if it does not exist.</dd></dl>
+
+<p>Implementowany w <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a349150d6e8fed00f8a73cc29856d0221">RestaurantReservationSystem.Application.Services.ReservationService</a>.</p>
+
+</div>
+</div>
+<a id="a67e50ad76b639edb3ad2df581ecbc806" name="a67e50ad76b639edb3ad2df581ecbc806"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67e50ad76b639edb3ad2df581ecbc806">&#9670;&#160;</a></span>GetFilteredAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a>&lt; IReadOnlyList&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> &gt; &gt; &gt; RestaurantReservationSystem.Application.Interfaces.IReservationService.GetFilteredAsync </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html">ReservationFilterCriteria</a></td>          <td class="paramname"><span class="paramname"><em>criteria</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Retrieves matching reservations with assigned tables, ordered by date and time. </p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">criteria</td><td>The date, time, guest count, search, zone, and table criteria to apply.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>A task containing the matching reservations, validation errors, or a failure if configuration is unavailable.</dd></dl>
+<p>Specified range bounds are inclusive, and past dates are allowed. Each nonempty semicolon-separated search phrase must match visible customer information. Each zone or table selection uses its own any-or-all match mode. Hidden zones are ignored. Search uses case-insensitive prefixes of visible first names, last names, and phone numbers. When both names are visible, two letter-only tokens can match first and last name prefixes in that order. </p>
+<dl class="exception"><dt>Wyjątki</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentNullException</td><td>The filter criteria argument is <code>null</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implementowany w <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#abb032b641f694ea3820e2bc9e9b14c03">RestaurantReservationSystem.Application.Services.ReservationService</a>.</p>
+
+</div>
+</div>
+<a id="a10306530873b6995a32e5fee455dccfd" name="a10306530873b6995a32e5fee455dccfd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10306530873b6995a32e5fee455dccfd">&#9670;&#160;</a></span>GetTodayAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Task&lt; IReadOnlyList&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> &gt; &gt; RestaurantReservationSystem.Application.Interfaces.IReservationService.GetTodayAsync </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Retrieves all reservations for the current local date, including assigned tables. </p>
+<dl class="section return"><dt>Zwraca</dt><dd>A task containing the reservations ordered by status group and then by date and time.</dd></dl>
+<p>Expected and Late reservations are grouped first, followed by Arrived, Cancelled and NoShow, and any unrecognized statuses. </p>
+
+<p>Implementowany w <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#af2a2fffe4b4a8fd0cd0123201c1de8bc">RestaurantReservationSystem.Application.Services.ReservationService</a>.</p>
+
+</div>
+</div>
+<a id="ad5ee363d1c63c369725f19f9e2e23c2e" name="ad5ee363d1c63c369725f19f9e2e23c2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5ee363d1c63c369725f19f9e2e23c2e">&#9670;&#160;</a></span>RemovePastReservationsAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Task RestaurantReservationSystem.Application.Interfaces.IReservationService.RemovePastReservationsAsync </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Deletes reservations dated before the current local date, regardless of status. </p>
+<dl class="section return"><dt>Zwraca</dt><dd>A task that completes when the deletion is saved or there are no past reservations.</dd></dl>
+
+<p>Implementowany w <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#aca8ab8d2dbfef77a91bea2d99a56233d">RestaurantReservationSystem.Application.Services.ReservationService</a>.</p>
+
+</div>
+</div>
+<a id="ac19b8246b529e6de9a93757863419de0" name="ac19b8246b529e6de9a93757863419de0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac19b8246b529e6de9a93757863419de0">&#9670;&#160;</a></span>UpdateAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a>&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> &gt; &gt; RestaurantReservationSystem.Application.Interfaces.IReservationService.UpdateAsync </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a></td>          <td class="paramname"><span class="paramname"><em>reservation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>unlockCancelledOrNoShow</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Validates and updates an existing reservation, optionally reopening a Cancelled or NoShow reservation. </p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">reservation</td><td>The reservation identifier, replacement details, and requested tables.</td></tr>
+    <tr><td class="paramname">unlockCancelledOrNoShow</td><td>Whether to allow editing a Cancelled or NoShow reservation and reset its status to Expected on save.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>A task containing the updated reservation with any capacity warning, validation errors, or an operation failure.</dd></dl>
+<p>The reservation being edited is excluded from availability checks. A table is unavailable if an Expected, Late, or Arrived reservation uses it on the same date at or before the requested time. Hidden customer fields remain as stored. Exceeding seating capacity produces a warning. A missing reservation, missing configuration, or a locked reservation without permission to reopen it produces a failure. </p>
+<dl class="exception"><dt>Wyjątki</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentNullException</td><td>The reservation is <code>null</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implementowany w <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#acdec00a1f4aade6920581b1d71477b4a">RestaurantReservationSystem.Application.Services.ReservationService</a>.</p>
+
+</div>
+</div>
+<a id="aa02ed6041232d71f9a201d433d8db622" name="aa02ed6041232d71f9a201d433d8db622"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa02ed6041232d71f9a201d433d8db622">&#9670;&#160;</a></span>ValidateFiltersAsync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a> &gt; RestaurantReservationSystem.Application.Interfaces.IReservationService.ValidateFiltersAsync </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html">ReservationFilterCriteria</a></td>          <td class="paramname"><span class="paramname"><em>criteria</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Validates reservation filters for selection, including checks against the current local date. </p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">criteria</td><td>The filter criteria to validate.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>A task containing success, validation errors, or a failure if configuration is unavailable.</dd></dl>
+<p>Specified dates before today are rejected. <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html" title="Represents a reservable restaurant table with a seating capacity and optional number,...">Table</a> selections and visible zone selections must refer to existing tables and zones. <a class="el" href="#a67e50ad76b639edb3ad2df581ecbc806" title="Retrieves matching reservations with assigned tables, ordered by date and time.">GetFilteredAsync</a> also validates criteria but permits past dates. </p>
+<dl class="exception"><dt>Wyjątki</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentNullException</td><td>The filter criteria argument is <code>null</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implementowany w <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#a62ba714c27f688727c99d7b977130d91">RestaurantReservationSystem.Application.Services.ReservationService</a>.</p>
+
+</div>
+</div>
+<hr/>Dokumentacja dla tego interfejsu została wygenerowana z pliku:<ul>
+<li>src/RestaurantReservationSystem.Application/Interfaces/<a class="el" href="IReservationService_8cs_source.html">IReservationService.cs</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceRestaurantReservationSystem.html">RestaurantReservationSystem</a></li><li class="navelem"><a href="namespaceRestaurantReservationSystem_1_1Application.html">Application</a></li><li class="navelem"><a href="namespaceRestaurantReservationSystem_1_1Application_1_1Interfaces.html">Interfaces</a></li><li class="navelem"><a href="interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IReservationService.html">IReservationService</a></li>
+    <li class="footer">Wygenerowano za pomocą <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>
