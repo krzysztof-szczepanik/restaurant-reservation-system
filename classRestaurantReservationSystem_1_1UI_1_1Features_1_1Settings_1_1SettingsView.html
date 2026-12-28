@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Features_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Features.Settings.SettingsView Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Hosts the application reset action and coordinates the return to initial setup.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Features.Settings.SettingsView:</div>
 <div class="dyncontent">
@@ -116,10 +119,12 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:a73a0da3227bca4c1a9a7423f07a4f87e" id="r_a73a0da3227bca4c1a9a7423f07a4f87e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a73a0da3227bca4c1a9a7423f07a4f87e">Reset_Click</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:a73a0da3227bca4c1a9a7423f07a4f87e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows a confirmation dialog and invokes the reset service only after confirmation. Closes the dialog and reopens initial setup on success, or displays an error on failure.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="SettingsView_8xaml_8cs_source.html#l00009">9</a> of file <a class="el" href="SettingsView_8xaml_8cs_source.html">SettingsView.xaml.cs</a>.</p>
+<div class="textblock"><p>Hosts the application reset action and coordinates the return to initial setup. </p>
+
+<p class="definition">Definition at line <a class="el" href="SettingsView_8xaml_8cs_source.html#l00012">12</a> of file <a class="el" href="SettingsView_8xaml_8cs_source.html">SettingsView.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aa38e6f21d4fb1a039d24f42b019ab3ec" name="aa38e6f21d4fb1a039d24f42b019ab3ec"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa38e6f21d4fb1a039d24f42b019ab3ec">&#9670;&#160;</a></span>SettingsView()</h2>
@@ -144,10 +149,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SettingsView_8xaml_8cs_source.html#l00013">13</a> of file <a class="el" href="SettingsView_8xaml_8cs_source.html">SettingsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   14</span>        {</div>
-<div class="line"><span class="lineno">   15</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   16</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="SettingsView_8xaml_8cs_source.html#l00015">15</a> of file <a class="el" href="SettingsView_8xaml_8cs_source.html">SettingsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   15</span>                              {</div>
+<div class="line"><span class="lineno">   16</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   17</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -179,43 +184,47 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SettingsView_8xaml_8cs_source.html#l00020">20</a> of file <a class="el" href="SettingsView_8xaml_8cs_source.html">SettingsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   21</span>        {</div>
-<div class="line"><span class="lineno">   22</span>            var mainWindow = Window.GetWindow(<span class="keyword">this</span>) as MainWindow;</div>
-<div class="line"><span class="lineno">   23</span> </div>
-<div class="line"><span class="lineno">   24</span>            <span class="keywordflow">if</span> (mainWindow == <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">   25</span>            {</div>
-<div class="line"><span class="lineno">   26</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   27</span>            }</div>
-<div class="line"><span class="lineno">   28</span> </div>
-<div class="line"><span class="lineno">   29</span>            var dialog = <span class="keyword">new</span> ApplicationResetDialog();</div>
+<p>Shows a confirmation dialog and invokes the reset service only after confirmation. Closes the dialog and reopens initial setup on success, or displays an error on failure. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The control that raised the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The routed click event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="SettingsView_8xaml_8cs_source.html#l00028">28</a> of file <a class="el" href="SettingsView_8xaml_8cs_source.html">SettingsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   28</span>                                                                   {</div>
+<div class="line"><span class="lineno">   29</span>            var mainWindow = Window.GetWindow(<span class="keyword">this</span>) as MainWindow;</div>
 <div class="line"><span class="lineno">   30</span> </div>
-<div class="line"><span class="lineno">   31</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">   32</span> </div>
-<div class="line"><span class="lineno">   33</span>            dialog.ResetRequested += async (_, _) =&gt;</div>
-<div class="line"><span class="lineno">   34</span>            {</div>
-<div class="line"><span class="lineno">   35</span>                <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">   36</span>                {</div>
-<div class="line"><span class="lineno">   37</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">   38</span>                    var resetService = scope.ServiceProvider.GetRequiredService&lt;IApplicationResetService&gt;();</div>
-<div class="line"><span class="lineno">   39</span> </div>
-<div class="line"><span class="lineno">   40</span>                    await resetService.ResetAsync();</div>
-<div class="line"><span class="lineno">   41</span> </div>
-<div class="line"><span class="lineno">   42</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">   43</span>                    mainWindow.ShowInitialSetup();</div>
-<div class="line"><span class="lineno">   44</span>                }</div>
-<div class="line"><span class="lineno">   45</span>                <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">   46</span>                {</div>
-<div class="line"><span class="lineno">   47</span>                    MessageBox.Show(</div>
-<div class="line"><span class="lineno">   48</span>                        $<span class="stringliteral">&quot;Failed to reset application.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">   49</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">   50</span>                        MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">   51</span>                        MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">   52</span>                }</div>
-<div class="line"><span class="lineno">   53</span>            };</div>
-<div class="line"><span class="lineno">   54</span> </div>
-<div class="line"><span class="lineno">   55</span>            mainWindow.DialogHost.Show(dialog);</div>
-<div class="line"><span class="lineno">   56</span>        }</div>
+<div class="line"><span class="lineno">   31</span>            <span class="keywordflow">if</span> (mainWindow == <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">   32</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   33</span>            }</div>
+<div class="line"><span class="lineno">   34</span> </div>
+<div class="line"><span class="lineno">   35</span>            var dialog = <span class="keyword">new</span> ApplicationResetDialog();</div>
+<div class="line"><span class="lineno">   36</span> </div>
+<div class="line"><span class="lineno">   37</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">   38</span> </div>
+<div class="line"><span class="lineno">   39</span>            dialog.ResetRequested += async (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">   40</span>                <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">   41</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">   42</span>                    var resetService = scope.ServiceProvider.GetRequiredService&lt;IApplicationResetService&gt;();</div>
+<div class="line"><span class="lineno">   43</span> </div>
+<div class="line"><span class="lineno">   44</span>                    await resetService.ResetAsync();</div>
+<div class="line"><span class="lineno">   45</span> </div>
+<div class="line"><span class="lineno">   46</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">   47</span>                    mainWindow.ShowInitialSetup();</div>
+<div class="line"><span class="lineno">   48</span>                } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">   49</span>                    MessageBox.Show(</div>
+<div class="line"><span class="lineno">   50</span>                        $<span class="stringliteral">&quot;Failed to reset application.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">   51</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">   52</span>                        MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">   53</span>                        MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">   54</span>                }</div>
+<div class="line"><span class="lineno">   55</span>            };</div>
+<div class="line"><span class="lineno">   56</span> </div>
+<div class="line"><span class="lineno">   57</span>            mainWindow.DialogHost.Show(dialog);</div>
+<div class="line"><span class="lineno">   58</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>

@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Controls_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Controls.DialogHost Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Hosts a stack of overlay dialogs and associates each layer with its optional close callback.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Controls.DialogHost:</div>
 <div class="dyncontent">
@@ -113,17 +116,22 @@ Inheritance diagram for RestaurantReservationSystem.UI.Controls.DialogHost:</div
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ab410396ff75d9613ed1116332b7c745e" id="r_ab410396ff75d9613ed1116332b7c745e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab410396ff75d9613ed1116332b7c745e">DialogHost</a> ()</td></tr>
 <tr class="memitem:a1a0fa4b568d17e316dd0d2c217fe2e83" id="r_a1a0fa4b568d17e316dd0d2c217fe2e83"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1a0fa4b568d17e316dd0d2c217fe2e83">Show</a> (UIElement content, Action&lt; bool?&gt;? onClosed=null)</td></tr>
+<tr class="memdesc:a1a0fa4b568d17e316dd0d2c217fe2e83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pushes a centered dialog layer, disables the previous layer, and attempts to focus the new content's first focusable element.  <br /></td></tr>
 <tr class="memitem:a3bda8b9cc460352b90334724e31d9093" id="r_a3bda8b9cc460352b90334724e31d9093"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3bda8b9cc460352b90334724e31d9093">Close</a> (UIElement content, bool? result)</td></tr>
+<tr class="memdesc:a3bda8b9cc460352b90334724e31d9093"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes the top layer only if it hosts the specified content instance.  <br /></td></tr>
 <tr class="memitem:a6de43cd42dabe5549fe119d33c0f08ac" id="r_a6de43cd42dabe5549fe119d33c0f08ac"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6de43cd42dabe5549fe119d33c0f08ac">Close</a> (bool? result=null)</td></tr>
+<tr class="memdesc:a6de43cd42dabe5549fe119d33c0f08ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pops the top layer or does nothing when the stack is empty.  <br /></td></tr>
 <tr class="memitem:a369096817089a58869e54eaaddce116e" id="r_a369096817089a58869e54eaaddce116e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a369096817089a58869e54eaaddce116e">CloseAll</a> ()</td></tr>
+<tr class="memdesc:a369096817089a58869e54eaaddce116e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears all dialog layers, discards their callbacks without invoking them, and collapses the host.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a1a4e01d5a5e7787741493db31eab1747" id="r_a1a4e01d5a5e7787741493db31eab1747"><td class="memItemLeft">readonly Stack&lt; Action&lt; bool?&gt;?&gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1a4e01d5a5e7787741493db31eab1747">closeCallbacks</a> = new()</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00007">7</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
+<div class="textblock"><p>Hosts a stack of overlay dialogs and associates each layer with its optional close callback. </p>
+
+<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00011">11</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ab410396ff75d9613ed1116332b7c745e" name="ab410396ff75d9613ed1116332b7c745e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab410396ff75d9613ed1116332b7c745e">&#9670;&#160;</a></span>DialogHost()</h2>
@@ -148,10 +156,10 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00014">14</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   14</span>                            {</div>
-<div class="line"><span class="lineno">   15</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   16</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00018">18</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   18</span>                            {</div>
+<div class="line"><span class="lineno">   19</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   20</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -179,33 +187,42 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00064">64</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   64</span>                                             {</div>
-<div class="line"><span class="lineno">   65</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count == 0) {</div>
-<div class="line"><span class="lineno">   66</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   67</span>            }</div>
-<div class="line"><span class="lineno">   68</span> </div>
-<div class="line"><span class="lineno">   69</span>            <span class="comment">// Remove current layer</span></div>
-<div class="line"><span class="lineno">   70</span>            DialogLayers.Children.RemoveAt(DialogLayers.Children.Count - 1);</div>
-<div class="line"><span class="lineno">   71</span> </div>
-<div class="line"><span class="lineno">   72</span>            Action&lt;bool?&gt;? callback = closeCallbacks.Pop();</div>
-<div class="line"><span class="lineno">   73</span> </div>
-<div class="line"><span class="lineno">   74</span>            <span class="comment">// Hide host if empty</span></div>
-<div class="line"><span class="lineno">   75</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count == 0) {</div>
-<div class="line"><span class="lineno">   76</span>                Visibility = Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   77</span>            }</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>            <span class="comment">// Restore previous layer</span></div>
-<div class="line"><span class="lineno">   80</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count &gt; 0) {</div>
-<div class="line"><span class="lineno">   81</span>                var topLayer = (Grid)DialogLayers.Children[DialogLayers.Children.Count - 1];</div>
-<div class="line"><span class="lineno">   82</span> </div>
-<div class="line"><span class="lineno">   83</span>                topLayer.IsEnabled = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   84</span>                topLayer.MoveFocus(<span class="keyword">new</span> TraversalRequest(FocusNavigationDirection.First));</div>
-<div class="line"><span class="lineno">   85</span>            }</div>
-<div class="line"><span class="lineno">   86</span> </div>
-<div class="line"><span class="lineno">   87</span>            <span class="comment">// Invoke close callback</span></div>
-<div class="line"><span class="lineno">   88</span>            callback?.Invoke(result);</div>
-<div class="line"><span class="lineno">   89</span>        }</div>
+<p>Pops the top layer or does nothing when the stack is empty. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">result</td><td>The nullable result to pass to the popped layer's close callback.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Reenables the previous layer and attempts to move focus to its first focusable element, or collapses the host when empty. Invokes the popped callback after updating the host. </p>
+
+<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00090">90</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   90</span>                                             {</div>
+<div class="line"><span class="lineno">   91</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count == 0) {</div>
+<div class="line"><span class="lineno">   92</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   93</span>            }</div>
+<div class="line"><span class="lineno">   94</span> </div>
+<div class="line"><span class="lineno">   95</span>            <span class="comment">// Remove current layer</span></div>
+<div class="line"><span class="lineno">   96</span>            DialogLayers.Children.RemoveAt(DialogLayers.Children.Count - 1);</div>
+<div class="line"><span class="lineno">   97</span> </div>
+<div class="line"><span class="lineno">   98</span>            Action&lt;bool?&gt;? callback = closeCallbacks.Pop();</div>
+<div class="line"><span class="lineno">   99</span> </div>
+<div class="line"><span class="lineno">  100</span>            <span class="comment">// Hide host if empty</span></div>
+<div class="line"><span class="lineno">  101</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count == 0) {</div>
+<div class="line"><span class="lineno">  102</span>                Visibility = Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">  103</span>            }</div>
+<div class="line"><span class="lineno">  104</span> </div>
+<div class="line"><span class="lineno">  105</span>            <span class="comment">// Restore previous layer</span></div>
+<div class="line"><span class="lineno">  106</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count &gt; 0) {</div>
+<div class="line"><span class="lineno">  107</span>                var topLayer = (Grid)DialogLayers.Children[DialogLayers.Children.Count - 1];</div>
+<div class="line"><span class="lineno">  108</span> </div>
+<div class="line"><span class="lineno">  109</span>                topLayer.IsEnabled = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  110</span>                topLayer.MoveFocus(<span class="keyword">new</span> TraversalRequest(FocusNavigationDirection.First));</div>
+<div class="line"><span class="lineno">  111</span>            }</div>
+<div class="line"><span class="lineno">  112</span> </div>
+<div class="line"><span class="lineno">  113</span>            <span class="comment">// Invoke close callback</span></div>
+<div class="line"><span class="lineno">  114</span>            callback?.Invoke(result);</div>
+<div class="line"><span class="lineno">  115</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -236,17 +253,26 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00053">53</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   53</span>                                                           {</div>
-<div class="line"><span class="lineno">   54</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count == 0) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><span class="lineno">   55</span> </div>
-<div class="line"><span class="lineno">   56</span>            var layer = (Grid)DialogLayers.Children[DialogLayers.Children.Count - 1];</div>
-<div class="line"><span class="lineno">   57</span>            var container = (ContentControl)layer.Children[0];</div>
-<div class="line"><span class="lineno">   58</span> </div>
-<div class="line"><span class="lineno">   59</span>            <span class="keywordflow">if</span> (!ReferenceEquals(container.Content, content)) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><span class="lineno">   60</span> </div>
-<div class="line"><span class="lineno">   61</span>            Close(result);</div>
-<div class="line"><span class="lineno">   62</span>        }</div>
+<p>Closes the top layer only if it hosts the specified content instance. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">content</td><td>The content instance that must match the top layer.</td></tr>
+    <tr><td class="paramname">result</td><td>The nullable result to pass to the layer's close callback.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00071">71</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   71</span>                                                           {</div>
+<div class="line"><span class="lineno">   72</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count == 0) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><span class="lineno">   73</span> </div>
+<div class="line"><span class="lineno">   74</span>            var layer = (Grid)DialogLayers.Children[DialogLayers.Children.Count - 1];</div>
+<div class="line"><span class="lineno">   75</span>            var container = (ContentControl)layer.Children[0];</div>
+<div class="line"><span class="lineno">   76</span> </div>
+<div class="line"><span class="lineno">   77</span>            <span class="keywordflow">if</span> (!ReferenceEquals(container.Content, content)) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>            Close(result);</div>
+<div class="line"><span class="lineno">   80</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -273,13 +299,15 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00091">91</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   91</span>                               {</div>
-<div class="line"><span class="lineno">   92</span>            DialogLayers.Children.Clear();</div>
-<div class="line"><span class="lineno">   93</span>            closeCallbacks.Clear();</div>
-<div class="line"><span class="lineno">   94</span> </div>
-<div class="line"><span class="lineno">   95</span>            Visibility = Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   96</span>        }</div>
+<p>Clears all dialog layers, discards their callbacks without invoking them, and collapses the host. </p>
+
+<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00120">120</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  120</span>                               {</div>
+<div class="line"><span class="lineno">  121</span>            DialogLayers.Children.Clear();</div>
+<div class="line"><span class="lineno">  122</span>            closeCallbacks.Clear();</div>
+<div class="line"><span class="lineno">  123</span> </div>
+<div class="line"><span class="lineno">  124</span>            Visibility = Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">  125</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -310,39 +338,49 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00020">20</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   20</span>                                                                          {</div>
-<div class="line"><span class="lineno">   21</span>            var layer = <span class="keyword">new</span> Grid {</div>
-<div class="line"><span class="lineno">   22</span>                Background = (Brush)FindResource(<span class="stringliteral">&quot;DialogOverlay&quot;</span>)</div>
-<div class="line"><span class="lineno">   23</span>            };</div>
-<div class="line"><span class="lineno">   24</span> </div>
-<div class="line"><span class="lineno">   25</span>            var dialogContainer = <span class="keyword">new</span> ContentControl {</div>
-<div class="line"><span class="lineno">   26</span>                Content = content,</div>
-<div class="line"><span class="lineno">   27</span>                HorizontalAlignment = HorizontalAlignment.Center,</div>
-<div class="line"><span class="lineno">   28</span>                VerticalAlignment = VerticalAlignment.Center,</div>
-<div class="line"><span class="lineno">   29</span>                Margin = <span class="keyword">new</span> Thickness(24),</div>
-<div class="line"><span class="lineno">   30</span>                Focusable = <span class="keyword">false</span></div>
-<div class="line"><span class="lineno">   31</span>            };</div>
-<div class="line"><span class="lineno">   32</span> </div>
-<div class="line"><span class="lineno">   33</span>            <span class="comment">// Add dialog to layer</span></div>
-<div class="line"><span class="lineno">   34</span>            layer.Children.Add(dialogContainer);</div>
-<div class="line"><span class="lineno">   35</span> </div>
-<div class="line"><span class="lineno">   36</span>            <span class="comment">// Disable previous layer</span></div>
-<div class="line"><span class="lineno">   37</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count &gt; 0) {</div>
-<div class="line"><span class="lineno">   38</span>                DialogLayers.Children[DialogLayers.Children.Count - 1].IsEnabled = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   39</span>            }</div>
-<div class="line"><span class="lineno">   40</span> </div>
-<div class="line"><span class="lineno">   41</span>            <span class="comment">// Configure keyboard navigation</span></div>
-<div class="line"><span class="lineno">   42</span>            KeyboardNavigation.SetTabNavigation(layer, KeyboardNavigationMode.Cycle);</div>
-<div class="line"><span class="lineno">   43</span> </div>
-<div class="line"><span class="lineno">   44</span>            <span class="comment">// Show new layer</span></div>
-<div class="line"><span class="lineno">   45</span>            DialogLayers.Children.Add(layer);</div>
-<div class="line"><span class="lineno">   46</span>            closeCallbacks.Push(onClosed);</div>
-<div class="line"><span class="lineno">   47</span> </div>
-<div class="line"><span class="lineno">   48</span>            Visibility = Visibility.Visible;</div>
-<div class="line"><span class="lineno">   49</span> </div>
-<div class="line"><span class="lineno">   50</span>            content.MoveFocus(<span class="keyword">new</span> TraversalRequest(FocusNavigationDirection.First));</div>
-<div class="line"><span class="lineno">   51</span>        }</div>
+<p>Pushes a centered dialog layer, disables the previous layer, and attempts to focus the new content's first focusable element. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">content</td><td>The <a class="el" href="namespaceRestaurantReservationSystem_1_1UI.html">UI</a> element to host in the new layer.</td></tr>
+    <tr><td class="paramname">onClosed</td><td>The optional callback that receives the result when this layer is closed.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Tab navigation cycles within the new layer. </p>
+
+<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00033">33</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>                                                                          {</div>
+<div class="line"><span class="lineno">   34</span>            var layer = <span class="keyword">new</span> Grid {</div>
+<div class="line"><span class="lineno">   35</span>                Background = (Brush)FindResource(<span class="stringliteral">&quot;DialogOverlay&quot;</span>)</div>
+<div class="line"><span class="lineno">   36</span>            };</div>
+<div class="line"><span class="lineno">   37</span> </div>
+<div class="line"><span class="lineno">   38</span>            var dialogContainer = <span class="keyword">new</span> ContentControl {</div>
+<div class="line"><span class="lineno">   39</span>                Content = content,</div>
+<div class="line"><span class="lineno">   40</span>                HorizontalAlignment = HorizontalAlignment.Center,</div>
+<div class="line"><span class="lineno">   41</span>                VerticalAlignment = VerticalAlignment.Center,</div>
+<div class="line"><span class="lineno">   42</span>                Margin = <span class="keyword">new</span> Thickness(24),</div>
+<div class="line"><span class="lineno">   43</span>                Focusable = <span class="keyword">false</span></div>
+<div class="line"><span class="lineno">   44</span>            };</div>
+<div class="line"><span class="lineno">   45</span> </div>
+<div class="line"><span class="lineno">   46</span>            <span class="comment">// Add dialog to layer</span></div>
+<div class="line"><span class="lineno">   47</span>            layer.Children.Add(dialogContainer);</div>
+<div class="line"><span class="lineno">   48</span> </div>
+<div class="line"><span class="lineno">   49</span>            <span class="comment">// Disable previous layer</span></div>
+<div class="line"><span class="lineno">   50</span>            <span class="keywordflow">if</span> (DialogLayers.Children.Count &gt; 0) {</div>
+<div class="line"><span class="lineno">   51</span>                DialogLayers.Children[DialogLayers.Children.Count - 1].IsEnabled = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   52</span>            }</div>
+<div class="line"><span class="lineno">   53</span> </div>
+<div class="line"><span class="lineno">   54</span>            <span class="comment">// Configure keyboard navigation</span></div>
+<div class="line"><span class="lineno">   55</span>            KeyboardNavigation.SetTabNavigation(layer, KeyboardNavigationMode.Cycle);</div>
+<div class="line"><span class="lineno">   56</span> </div>
+<div class="line"><span class="lineno">   57</span>            <span class="comment">// Show new layer</span></div>
+<div class="line"><span class="lineno">   58</span>            DialogLayers.Children.Add(layer);</div>
+<div class="line"><span class="lineno">   59</span>            closeCallbacks.Push(onClosed);</div>
+<div class="line"><span class="lineno">   60</span> </div>
+<div class="line"><span class="lineno">   61</span>            Visibility = Visibility.Visible;</div>
+<div class="line"><span class="lineno">   62</span> </div>
+<div class="line"><span class="lineno">   63</span>            content.MoveFocus(<span class="keyword">new</span> TraversalRequest(FocusNavigationDirection.First));</div>
+<div class="line"><span class="lineno">   64</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -367,7 +405,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00010">10</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DialogHost_8xaml_8cs_source.html#l00014">14</a> of file <a class="el" href="DialogHost_8xaml_8cs_source.html">DialogHost.xaml.cs</a>.</p>
 
 </div>
 </div>

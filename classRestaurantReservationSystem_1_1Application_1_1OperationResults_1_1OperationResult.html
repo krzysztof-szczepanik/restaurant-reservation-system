@@ -102,27 +102,36 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1Application_1_1Ope
   <div class="headertitle"><div class="title">RestaurantReservationSystem.Application.OperationResults.OperationResult Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Represents an operation's success, field validation errors, or a coded failure. Results can also carry warnings.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.Application.OperationResults.OperationResult:</div>
 <div class="dyncontent">
  <div class="center">
   <img src="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.png" usemap="#RestaurantReservationSystem_2EApplication_2EOperationResults_2EOperationResult_map" alt=""/>
   <map id="RestaurantReservationSystem_2EApplication_2EOperationResults_2EOperationResult_map" name="RestaurantReservationSystem_2EApplication_2EOperationResults_2EOperationResult_map">
-<area href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult-1-g.html" alt="RestaurantReservationSystem.Application.OperationResults.OperationResult&lt; T &gt;" shape="rect" coords="0,56,471,80"/>
+<area href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult-1-g.html" title="Carries data on success alongside the operation outcome and any warnings." alt="RestaurantReservationSystem.Application.OperationResults.OperationResult&lt; T &gt;" shape="rect" coords="0,56,471,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a1cac85c6efcf3bdf91b4b4b97d064a61" id="r_a1cac85c6efcf3bdf91b4b4b97d064a61"><td class="memItemLeft">static <a class="el" href="#a279d20b62ab4e74009eec83373b588af">OperationResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1cac85c6efcf3bdf91b4b4b97d064a61">Success</a> (IReadOnlyList&lt; <a class="el" href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html#ab16b1f8abdf205dac7c37fa2ef666e2d">ValidationError</a> &gt;? warnings=null)</td></tr>
+<tr class="memdesc:a1cac85c6efcf3bdf91b4b4b97d064a61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a successful result that can carry nonblocking warnings.  <br /></td></tr>
 <tr class="memitem:a3dc19d02019ec570f007a93479d2c51e" id="r_a3dc19d02019ec570f007a93479d2c51e"><td class="memItemLeft">static <a class="el" href="#a279d20b62ab4e74009eec83373b588af">OperationResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3dc19d02019ec570f007a93479d2c51e">Validation</a> (IReadOnlyList&lt; <a class="el" href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html#ab16b1f8abdf205dac7c37fa2ef666e2d">ValidationError</a> &gt; errors, IReadOnlyList&lt; <a class="el" href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html#ab16b1f8abdf205dac7c37fa2ef666e2d">ValidationError</a> &gt;? warnings=null)</td></tr>
+<tr class="memdesc:a3dc19d02019ec570f007a93479d2c51e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an unsuccessful result for one or more field validation errors.  <br /></td></tr>
 <tr class="memitem:a1334fb9b8d42e0c2a338110d06957dd7" id="r_a1334fb9b8d42e0c2a338110d06957dd7"><td class="memItemLeft">static <a class="el" href="#a279d20b62ab4e74009eec83373b588af">OperationResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1334fb9b8d42e0c2a338110d06957dd7">Failure</a> (<a class="el" href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html#ac5e302896da6c5c948469f37a1791a57">OperationErrorCode</a> errorCode, string message)</td></tr>
+<tr class="memdesc:a1334fb9b8d42e0c2a338110d06957dd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an unsuccessful result for a coded operation failure.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a279d20b62ab4e74009eec83373b588af" id="r_a279d20b62ab4e74009eec83373b588af"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a279d20b62ab4e74009eec83373b588af">OperationResult</a> (IReadOnlyList&lt; <a class="el" href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html#ab16b1f8abdf205dac7c37fa2ef666e2d">ValidationError</a> &gt;? warnings)</td></tr>
+<tr class="memdesc:a279d20b62ab4e74009eec83373b588af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes a successful result with optional warnings.  <br /></td></tr>
 <tr class="memitem:a20207814f425bac6557aa31820012b84" id="r_a20207814f425bac6557aa31820012b84"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a20207814f425bac6557aa31820012b84">OperationResult</a> (IReadOnlyList&lt; <a class="el" href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html#ab16b1f8abdf205dac7c37fa2ef666e2d">ValidationError</a> &gt; errors, IReadOnlyList&lt; <a class="el" href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html#ab16b1f8abdf205dac7c37fa2ef666e2d">ValidationError</a> &gt;? warnings)</td></tr>
+<tr class="memdesc:a20207814f425bac6557aa31820012b84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes an unsuccessful result with validation errors and optional warnings.  <br /></td></tr>
 <tr class="memitem:a79fff99fcee8a87d9e2e243f5f7925b5" id="r_a79fff99fcee8a87d9e2e243f5f7925b5"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a79fff99fcee8a87d9e2e243f5f7925b5">OperationResult</a> (<a class="el" href="namespaceRestaurantReservationSystem_1_1Application_1_1OperationResults.html#ac5e302896da6c5c948469f37a1791a57">OperationErrorCode</a> errorCode, string message)</td></tr>
+<tr class="memdesc:a79fff99fcee8a87d9e2e243f5f7925b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes a coded failure with a message and no field issues.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -133,8 +142,9 @@ Properties</h2></td></tr>
 <tr class="memitem:aa7ca46414cc92d0574316dd93bb66fb6" id="r_aa7ca46414cc92d0574316dd93bb66fb6"><td class="memItemLeft">string?&#160;</td><td class="memItemRight"><a class="el" href="#aa7ca46414cc92d0574316dd93bb66fb6">Message</a><code> [get]</code></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00002">2</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="textblock"><p>Represents an operation's success, field validation errors, or a coded failure. Results can also carry warnings. </p>
+
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00006">6</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a279d20b62ab4e74009eec83373b588af" name="a279d20b62ab4e74009eec83373b588af"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a279d20b62ab4e74009eec83373b588af">&#9670;&#160;</a></span>OperationResult() <span class="overload">[1/3]</span></h2>
@@ -159,12 +169,20 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00015">15</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   15</span>                                                                            {</div>
-<div class="line"><span class="lineno">   16</span>            IsSuccess = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   17</span>            ValidationErrors = [];</div>
-<div class="line"><span class="lineno">   18</span>            Warnings = warnings?.ToArray() ?? [];</div>
-<div class="line"><span class="lineno">   19</span>        }</div>
+<p>Initializes a successful result with optional warnings. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">warnings</td><td>The optional warnings to copy into the result.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00023">23</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   23</span>                                                                            {</div>
+<div class="line"><span class="lineno">   24</span>            IsSuccess = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   25</span>            ValidationErrors = [];</div>
+<div class="line"><span class="lineno">   26</span>            Warnings = warnings?.ToArray() ?? [];</div>
+<div class="line"><span class="lineno">   27</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -195,16 +213,32 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00022">22</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   22</span>                                                                                                                   {</div>
-<div class="line"><span class="lineno">   23</span>            ArgumentNullException.ThrowIfNull(errors);</div>
-<div class="line"><span class="lineno">   24</span> </div>
-<div class="line"><span class="lineno">   25</span>            <span class="keywordflow">if</span> (errors.Count == 0) <span class="keywordflow">throw</span> <span class="keyword">new</span> ArgumentException(<span class="stringliteral">&quot;Validation requires errors.&quot;</span>);</div>
-<div class="line"><span class="lineno">   26</span> </div>
-<div class="line"><span class="lineno">   27</span>            IsSuccess = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   28</span>            ValidationErrors = errors.ToArray();</div>
-<div class="line"><span class="lineno">   29</span>            Warnings = warnings?.ToArray() ?? [];</div>
-<div class="line"><span class="lineno">   30</span>        }</div>
+<p>Initializes an unsuccessful result with validation errors and optional warnings. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">errors</td><td>The nonempty collection of validation errors to copy.</td></tr>
+    <tr><td class="paramname">warnings</td><td>The optional warnings to copy into the result.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentNullException</td><td>The error collection is <code>null</code>.</td></tr>
+    <tr><td class="paramname">ArgumentException</td><td>The error collection is empty.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00037">37</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   37</span>                                                                                                                   {</div>
+<div class="line"><span class="lineno">   38</span>            ArgumentNullException.ThrowIfNull(errors);</div>
+<div class="line"><span class="lineno">   39</span> </div>
+<div class="line"><span class="lineno">   40</span>            <span class="keywordflow">if</span> (errors.Count == 0) <span class="keywordflow">throw</span> <span class="keyword">new</span> ArgumentException(<span class="stringliteral">&quot;Validation requires errors.&quot;</span>);</div>
+<div class="line"><span class="lineno">   41</span> </div>
+<div class="line"><span class="lineno">   42</span>            IsSuccess = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   43</span>            ValidationErrors = errors.ToArray();</div>
+<div class="line"><span class="lineno">   44</span>            Warnings = warnings?.ToArray() ?? [];</div>
+<div class="line"><span class="lineno">   45</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -235,16 +269,31 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00033">33</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   33</span>                                                                                {</div>
-<div class="line"><span class="lineno">   34</span>            <span class="keywordflow">if</span> (<span class="keywordtype">string</span>.IsNullOrWhiteSpace(message)) <span class="keywordflow">throw</span> <span class="keyword">new</span> ArgumentException(<span class="stringliteral">&quot;Message cannot be empty.&quot;</span>);</div>
-<div class="line"><span class="lineno">   35</span> </div>
-<div class="line"><span class="lineno">   36</span>            IsSuccess = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   37</span>            ValidationErrors = [];</div>
-<div class="line"><span class="lineno">   38</span>            Warnings = [];</div>
-<div class="line"><span class="lineno">   39</span>            ErrorCode = errorCode;</div>
-<div class="line"><span class="lineno">   40</span>            Message = message;</div>
-<div class="line"><span class="lineno">   41</span>        }</div>
+<p>Initializes a coded failure with a message and no field issues. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">errorCode</td><td>The code identifying the failure.</td></tr>
+    <tr><td class="paramname">message</td><td>The nonblank message describing the failure.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentException</td><td>The failure message is blank.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00054">54</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   54</span>                                                                                {</div>
+<div class="line"><span class="lineno">   55</span>            <span class="keywordflow">if</span> (<span class="keywordtype">string</span>.IsNullOrWhiteSpace(message)) <span class="keywordflow">throw</span> <span class="keyword">new</span> ArgumentException(<span class="stringliteral">&quot;Message cannot be empty.&quot;</span>);</div>
+<div class="line"><span class="lineno">   56</span> </div>
+<div class="line"><span class="lineno">   57</span>            IsSuccess = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   58</span>            ValidationErrors = [];</div>
+<div class="line"><span class="lineno">   59</span>            Warnings = [];</div>
+<div class="line"><span class="lineno">   60</span>            ErrorCode = errorCode;</div>
+<div class="line"><span class="lineno">   61</span>            Message = message;</div>
+<div class="line"><span class="lineno">   62</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -276,8 +325,24 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00047">47</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   47</span>=&gt; <span class="keyword">new</span>(errorCode, message);</div>
+<p>Creates an unsuccessful result for a coded operation failure. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">errorCode</td><td>The code identifying the failure.</td></tr>
+    <tr><td class="paramname">message</td><td>The nonblank message describing the failure.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The failure result with the supplied code and message.</dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentException</td><td>The failure message is blank.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00090">90</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   90</span>=&gt; <span class="keyword">new</span>(errorCode, message);</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -304,8 +369,17 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00045">45</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   45</span>=&gt; <span class="keyword">new</span>(warnings);</div>
+<p>Creates a successful result that can carry nonblocking warnings. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">warnings</td><td>The optional warnings to copy into the result.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The successful result.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00071">71</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   71</span>=&gt; <span class="keyword">new</span>(warnings);</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -336,8 +410,25 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00046">46</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   46</span>=&gt; <span class="keyword">new</span>(errors, warnings);</div>
+<p>Creates an unsuccessful result for one or more field validation errors. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">errors</td><td>The nonempty collection of validation errors to copy.</td></tr>
+    <tr><td class="paramname">warnings</td><td>The optional warnings to copy into the result.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The validation result with any supplied warnings.</dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentNullException</td><td>The error collection is <code>null</code>.</td></tr>
+    <tr><td class="paramname">ArgumentException</td><td>The error collection is empty.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00081">81</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   81</span>=&gt; <span class="keyword">new</span>(errors, warnings);</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -362,8 +453,8 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00008">8</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">    8</span>{ <span class="keyword">get</span>; }</div>
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00012">12</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   12</span>{ <span class="keyword">get</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -387,8 +478,8 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00005">5</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">    5</span>{ <span class="keyword">get</span>; }</div>
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00009">9</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">    9</span>{ <span class="keyword">get</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -412,8 +503,8 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00009">9</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">    9</span>{ <span class="keyword">get</span>; }</div>
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00013">13</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   13</span>{ <span class="keyword">get</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -437,8 +528,8 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00006">6</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">    6</span>{ <span class="keyword">get</span>; }</div>
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00010">10</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   10</span>{ <span class="keyword">get</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -462,8 +553,8 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00007">7</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">    7</span>{ <span class="keyword">get</span>; }</div>
+<p class="definition">Definition at line <a class="el" href="OperationResult_8cs_source.html#l00011">11</a> of file <a class="el" href="OperationResult_8cs_source.html">OperationResult.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   11</span>{ <span class="keyword">get</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>

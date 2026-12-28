@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Features_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Features.Reservations.Dialogs.AddEditNoteDialog Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Lets the user enter or edit a reservation note and reports the save or cancel request to the caller.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.Dialogs.AddEditNoteDialog:</div>
 <div class="dyncontent">
@@ -112,8 +115,11 @@ Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.Dia
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a4dbeede3931e73027fd8e0c11f2edfcc" id="r_a4dbeede3931e73027fd8e0c11f2edfcc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a4dbeede3931e73027fd8e0c11f2edfcc">AddEditNoteDialog</a> (bool isEditMode=false, string? note=null)</td></tr>
+<tr class="memdesc:a4dbeede3931e73027fd8e0c11f2edfcc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the note editor with the heading for the requested mode and the supplied text.  <br /></td></tr>
 <tr class="memitem:ae28feae3381e2950c4fa696e836b85c6" id="r_ae28feae3381e2950c4fa696e836b85c6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae28feae3381e2950c4fa696e836b85c6">SetMode</a> (bool isEditMode)</td></tr>
+<tr class="memdesc:ae28feae3381e2950c4fa696e836b85c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the dialog heading to distinguish adding a note from editing one.  <br /></td></tr>
 <tr class="memitem:a4a579d685e6eba204a11bd897f97b80a" id="r_a4a579d685e6eba204a11bd897f97b80a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4a579d685e6eba204a11bd897f97b80a">SetNote</a> (string? note)</td></tr>
+<tr class="memdesc:a4a579d685e6eba204a11bd897f97b80a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replaces the editor text with the supplied note or clears it when the note is absent.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -131,8 +137,9 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:adaafeb74bb557a97122ff24b81c08d64" id="r_adaafeb74bb557a97122ff24b81c08d64"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adaafeb74bb557a97122ff24b81c08d64">Save_Click</a> (object sender, RoutedEventArgs e)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00005">5</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<div class="textblock"><p>Lets the user enter or edit a reservation note and reports the save or cancel request to the caller. </p>
+
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00009">9</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a4dbeede3931e73027fd8e0c11f2edfcc" name="a4dbeede3931e73027fd8e0c11f2edfcc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4dbeede3931e73027fd8e0c11f2edfcc">&#9670;&#160;</a></span>AddEditNoteDialog()</h2>
@@ -161,13 +168,22 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00019">19</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   19</span>                                                                           {</div>
-<div class="line"><span class="lineno">   20</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   21</span> </div>
-<div class="line"><span class="lineno">   22</span>            SetMode(isEditMode);</div>
-<div class="line"><span class="lineno">   23</span>            SetNote(note);</div>
-<div class="line"><span class="lineno">   24</span>        }</div>
+<p>Opens the note editor with the heading for the requested mode and the supplied text. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">isEditMode</td><td>Whether to use edit wording in the dialog heading.</td></tr>
+    <tr><td class="paramname">note</td><td>The existing note text, if available.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00029">29</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   29</span>                                                                           {</div>
+<div class="line"><span class="lineno">   30</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   31</span> </div>
+<div class="line"><span class="lineno">   32</span>            SetMode(isEditMode);</div>
+<div class="line"><span class="lineno">   33</span>            SetNote(note);</div>
+<div class="line"><span class="lineno">   34</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -199,10 +215,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00042">42</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   42</span>                                                                    {</div>
-<div class="line"><span class="lineno">   43</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">   44</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00061">61</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   61</span>                                                                    {</div>
+<div class="line"><span class="lineno">   62</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">   63</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -233,10 +249,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00046">46</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   46</span>                                                                  {</div>
-<div class="line"><span class="lineno">   47</span>            SaveRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">   48</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00065">65</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   65</span>                                                                  {</div>
+<div class="line"><span class="lineno">   66</span>            SaveRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">   67</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -263,14 +279,22 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00028">28</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   28</span>                                             {</div>
-<div class="line"><span class="lineno">   29</span>            IsEditMode = isEditMode;</div>
-<div class="line"><span class="lineno">   30</span> </div>
-<div class="line"><span class="lineno">   31</span>            NoteDialog.Header = isEditMode</div>
-<div class="line"><span class="lineno">   32</span>                ? <span class="stringliteral">&quot;Edit Note&quot;</span></div>
-<div class="line"><span class="lineno">   33</span>                : <span class="stringliteral">&quot;Add Note&quot;</span>;</div>
-<div class="line"><span class="lineno">   34</span>        }</div>
+<p>Sets the dialog heading to distinguish adding a note from editing one. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">isEditMode</td><td>Whether the dialog is editing an existing note.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00043">43</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   43</span>                                             {</div>
+<div class="line"><span class="lineno">   44</span>            IsEditMode = isEditMode;</div>
+<div class="line"><span class="lineno">   45</span> </div>
+<div class="line"><span class="lineno">   46</span>            NoteDialog.Header = isEditMode</div>
+<div class="line"><span class="lineno">   47</span>                ? <span class="stringliteral">&quot;Edit Note&quot;</span></div>
+<div class="line"><span class="lineno">   48</span>                : <span class="stringliteral">&quot;Add Note&quot;</span>;</div>
+<div class="line"><span class="lineno">   49</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -297,10 +321,18 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00036">36</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   36</span>                                          {</div>
-<div class="line"><span class="lineno">   37</span>            NoteBox.Text = note ?? <span class="keywordtype">string</span>.Empty;</div>
-<div class="line"><span class="lineno">   38</span>        }</div>
+<p>Replaces the editor text with the supplied note or clears it when the note is absent. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">note</td><td>The text to put in the note editor.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00055">55</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   55</span>                                          {</div>
+<div class="line"><span class="lineno">   56</span>            NoteBox.Text = note ?? <span class="keywordtype">string</span>.Empty;</div>
+<div class="line"><span class="lineno">   57</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -325,8 +357,8 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00013">13</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   13</span>{ <span class="keyword">get</span>; <span class="keyword">private</span> <span class="keyword">set</span>; }</div>
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00017">17</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   17</span>{ <span class="keyword">get</span>; <span class="keyword">private</span> <span class="keyword">set</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -350,7 +382,7 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00015">15</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00019">19</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -367,7 +399,7 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00008">8</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00012">12</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -383,7 +415,7 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00009">9</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html#l00013">13</a> of file <a class="el" href="AddEditNoteDialog_8xaml_8cs_source.html">AddEditNoteDialog.xaml.cs</a>.</p>
 
 </div>
 </div>

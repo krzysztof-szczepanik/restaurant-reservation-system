@@ -102,29 +102,35 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1Tests_1_1Fixtures_
   <div class="headertitle"><div class="title">RestaurantReservationSystem.Tests.Fixtures.DatabaseTestBase Class Reference<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Provides each test instance with a migrated in-memory SQLite database.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.Tests.Fixtures.DatabaseTestBase:</div>
 <div class="dyncontent">
  <div class="center">
   <img src="classRestaurantReservationSystem_1_1Tests_1_1Fixtures_1_1DatabaseTestBase.png" usemap="#RestaurantReservationSystem_2ETests_2EFixtures_2EDatabaseTestBase_map" alt=""/>
   <map id="RestaurantReservationSystem_2ETests_2EFixtures_2EDatabaseTestBase_map" name="RestaurantReservationSystem_2ETests_2EFixtures_2EDatabaseTestBase_map">
-<area href="classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ApplicationResetServiceTests.html" alt="RestaurantReservationSystem.Tests.Services.ApplicationResetServiceTests" shape="rect" coords="0,112,437,136"/>
-<area href="classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ConfigurationServiceTests.html" alt="RestaurantReservationSystem.Tests.Services.ConfigurationServiceTests" shape="rect" coords="447,112,884,136"/>
-<area href="classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ReservationServiceTests.html" alt="RestaurantReservationSystem.Tests.Services.ReservationServiceTests" shape="rect" coords="894,112,1331,136"/>
+<area href="classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ApplicationResetServiceTests.html" title="Verifies that resetting the application removes stored reservations, tables, and configuration and al..." alt="RestaurantReservationSystem.Tests.Services.ApplicationResetServiceTests" shape="rect" coords="0,112,437,136"/>
+<area href="classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ConfigurationServiceTests.html" title="Covers saving and retrieving the initial configuration, including duplicate setup,..." alt="RestaurantReservationSystem.Tests.Services.ConfigurationServiceTests" shape="rect" coords="447,112,884,136"/>
+<area href="classRestaurantReservationSystem_1_1Tests_1_1Services_1_1ReservationServiceTests.html" title="Covers reservation creation, updates, deletion, and date filtering, including table conflicts,..." alt="RestaurantReservationSystem.Tests.Services.ReservationServiceTests" shape="rect" coords="894,112,1331,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:TestDbContextFactory" id="r_TestDbContextFactory"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classRestaurantReservationSystem_1_1Tests_1_1Fixtures_1_1DatabaseTestBase_1_1TestDbContextFactory.html">TestDbContextFactory</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates separate <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html" title="Manages Entity Framework Core persistence for reservations, tables, and application configuration.">AppDbContext</a> instances that share the fixture's open SQLite connection.  <a href="classRestaurantReservationSystem_1_1Tests_1_1Fixtures_1_1DatabaseTestBase_1_1TestDbContextFactory.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a83cbf7ead72dfd7a163dd1d27c851ed3" id="r_a83cbf7ead72dfd7a163dd1d27c851ed3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a83cbf7ead72dfd7a163dd1d27c851ed3">Dispose</a> ()</td></tr>
+<tr class="memdesc:a83cbf7ead72dfd7a163dd1d27c851ed3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disposes the primary context, then disposes the shared connection that keeps the in-memory database alive.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a867db30c3b147516c29b120194be5c24" id="r_a867db30c3b147516c29b120194be5c24"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a867db30c3b147516c29b120194be5c24">DatabaseTestBase</a> ()</td></tr>
+<tr class="memdesc:a867db30c3b147516c29b120194be5c24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the in-memory SQLite connection, configures the context factory to use it, and applies migrations through the primary context.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -136,8 +142,10 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:af32058dd62e44826a1b4780c9babd03b" id="r_af32058dd62e44826a1b4780c9babd03b"><td class="memItemLeft">readonly SqliteConnection&#160;</td><td class="memItemRight"><a class="el" href="#af32058dd62e44826a1b4780c9babd03b">_connection</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00006">6</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<div class="textblock"><p>Provides each test instance with a migrated in-memory SQLite database. </p>
+<p>The fixture keeps a single SQLite connection open so its primary context and factory-created contexts share the same database. </p>
+
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00013">13</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a867db30c3b147516c29b120194be5c24" name="a867db30c3b147516c29b120194be5c24"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a867db30c3b147516c29b120194be5c24">&#9670;&#160;</a></span>DatabaseTestBase()</h2>
@@ -162,20 +170,22 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00015">15</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   15</span>                                     {</div>
-<div class="line"><span class="lineno">   16</span>            _connection = <span class="keyword">new</span> SqliteConnection(<span class="stringliteral">&quot;DataSource=:memory:&quot;</span>);</div>
-<div class="line"><span class="lineno">   17</span>            _connection.Open();</div>
-<div class="line"><span class="lineno">   18</span> </div>
-<div class="line"><span class="lineno">   19</span>            var options = <span class="keyword">new</span> DbContextOptionsBuilder&lt;AppDbContext&gt;()</div>
-<div class="line"><span class="lineno">   20</span>                .UseSqlite(_connection)</div>
-<div class="line"><span class="lineno">   21</span>                .Options;</div>
-<div class="line"><span class="lineno">   22</span> </div>
-<div class="line"><span class="lineno">   23</span>            _contextFactory = <span class="keyword">new</span> TestDbContextFactory(options);</div>
-<div class="line"><span class="lineno">   24</span>            _context = _contextFactory.CreateDbContext();</div>
-<div class="line"><span class="lineno">   25</span> </div>
-<div class="line"><span class="lineno">   26</span>            _context.Database.Migrate();</div>
-<div class="line"><span class="lineno">   27</span>        }</div>
+<p>Opens the in-memory SQLite connection, configures the context factory to use it, and applies migrations through the primary context. </p>
+
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00026">26</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   26</span>                                     {</div>
+<div class="line"><span class="lineno">   27</span>            _connection = <span class="keyword">new</span> SqliteConnection(<span class="stringliteral">&quot;DataSource=:memory:&quot;</span>);</div>
+<div class="line"><span class="lineno">   28</span>            _connection.Open();</div>
+<div class="line"><span class="lineno">   29</span> </div>
+<div class="line"><span class="lineno">   30</span>            var options = <span class="keyword">new</span> DbContextOptionsBuilder&lt;AppDbContext&gt;()</div>
+<div class="line"><span class="lineno">   31</span>                .UseSqlite(_connection)</div>
+<div class="line"><span class="lineno">   32</span>                .Options;</div>
+<div class="line"><span class="lineno">   33</span> </div>
+<div class="line"><span class="lineno">   34</span>            _contextFactory = <span class="keyword">new</span> TestDbContextFactory(options);</div>
+<div class="line"><span class="lineno">   35</span>            _context = _contextFactory.CreateDbContext();</div>
+<div class="line"><span class="lineno">   36</span> </div>
+<div class="line"><span class="lineno">   37</span>            _context.Database.Migrate();</div>
+<div class="line"><span class="lineno">   38</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -203,12 +213,14 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00031">31</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   31</span>                              {</div>
-<div class="line"><span class="lineno">   32</span>            _context.Dispose();</div>
-<div class="line"><span class="lineno">   33</span>            _connection.Dispose();</div>
-<div class="line"><span class="lineno">   34</span>            GC.SuppressFinalize(<span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno">   35</span>        }</div>
+<p>Disposes the primary context, then disposes the shared connection that keeps the in-memory database alive. </p>
+
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00046">46</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   46</span>                              {</div>
+<div class="line"><span class="lineno">   47</span>            _context.Dispose();</div>
+<div class="line"><span class="lineno">   48</span>            _connection.Dispose();</div>
+<div class="line"><span class="lineno">   49</span>            GC.SuppressFinalize(<span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno">   50</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -233,7 +245,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00009">9</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00016">16</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
 
 </div>
 </div>
@@ -257,7 +269,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00010">10</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00017">17</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
 
 </div>
 </div>
@@ -281,7 +293,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00011">11</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00018">18</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
 
 </div>
 </div>

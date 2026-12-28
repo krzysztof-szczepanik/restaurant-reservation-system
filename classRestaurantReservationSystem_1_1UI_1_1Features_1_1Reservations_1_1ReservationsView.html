@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Features_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Features.Reservations.ReservationsView Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Presents reservations with customer search and filters and coordinates creating, editing, unlocking, and deleting them.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.ReservationsView:</div>
 <div class="dyncontent">
@@ -112,10 +115,12 @@ Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.Res
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:ReservationRowItem" id="r_ReservationRowItem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1ReservationsView_1_1ReservationRowItem.html">ReservationRowItem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adapts a reservation for the grid with formatted phone, table, and note text and detailed tooltips.  <a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1ReservationsView_1_1ReservationRowItem.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:abff49ef3090568ae40c157dc03def4e2" id="r_abff49ef3090568ae40c157dc03def4e2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abff49ef3090568ae40c157dc03def4e2">ReservationsView</a> ()</td></tr>
+<tr class="memdesc:abff49ef3090568ae40c157dc03def4e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers the first-load handler that initializes the view from the application services.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -125,28 +130,46 @@ Properties</h2></td></tr>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:ab47892fcf97171ff375f39129a420a77" id="r_ab47892fcf97171ff375f39129a420a77"><td class="memItemLeft"><a class="el" href="classRestaurantReservationSystem_1_1UI_1_1MainWindow.html">MainWindow</a>?&#160;</td><td class="memItemRight"><a class="el" href="#ab47892fcf97171ff375f39129a420a77">GetMainWindow</a> ()</td></tr>
 <tr class="memitem:a3de1336662ea57dd12030cf0ef4ce3f7" id="r_a3de1336662ea57dd12030cf0ef4ce3f7"><td class="memItemLeft">async Task&#160;</td><td class="memItemRight"><a class="el" href="#a3de1336662ea57dd12030cf0ef4ce3f7">LoadConfigurationAsync</a> ()</td></tr>
+<tr class="memdesc:a3de1336662ea57dd12030cf0ef4ce3f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads field configuration and applies customer column visibility.  <br /></td></tr>
 <tr class="memitem:a80dcf5dd524c033131d8234cfb6991eb" id="r_a80dcf5dd524c033131d8234cfb6991eb"><td class="memItemLeft">async Task&#160;</td><td class="memItemRight"><a class="el" href="#a80dcf5dd524c033131d8234cfb6991eb">LoadReservationsAsync</a> (int? selectReservationId=null)</td></tr>
+<tr class="memdesc:a80dcf5dd524c033131d8234cfb6991eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Queries the reservation service with the active criteria, replaces the formatted grid rows, and refreshes the empty state and actions.  <br /></td></tr>
 <tr class="memitem:a54f1860850b87dc5e875196a99ac2685" id="r_a54f1860850b87dc5e875196a99ac2685"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a54f1860850b87dc5e875196a99ac2685">UpdateActionButtonsState</a> ()</td></tr>
 <tr class="memitem:aaccf7f721b9f8b9fd053c65427b6b14f" id="r_aaccf7f721b9f8b9fd053c65427b6b14f"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#aaccf7f721b9f8b9fd053c65427b6b14f">FormatTableIdentifier</a> (<a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> table)</td></tr>
+<tr class="memdesc:aaccf7f721b9f8b9fd053c65427b6b14f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Combines the visible number and label in the configured identifier order.  <br /></td></tr>
 <tr class="memitem:aadf6885888d412776d81a41907b42513" id="r_aadf6885888d412776d81a41907b42513"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#aadf6885888d412776d81a41907b42513">FormatTables</a> (IEnumerable&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> &gt; tables)</td></tr>
+<tr class="memdesc:aadf6885888d412776d81a41907b42513"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formats assigned tables in number order and then by label without regard to case.  <br /></td></tr>
 <tr class="memitem:a74a768684f6f81193ca874eda346a284" id="r_a74a768684f6f81193ca874eda346a284"><td class="memItemLeft">string?&#160;</td><td class="memItemRight"><a class="el" href="#a74a768684f6f81193ca874eda346a284">FormatTablesTooltip</a> (IEnumerable&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> &gt; tables)</td></tr>
+<tr class="memdesc:a74a768684f6f81193ca874eda346a284"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a multiline tooltip grouped by displayed zone, with hidden or missing zones sorted last under <code>No Zone</code>.  <br /></td></tr>
 <tr class="memitem:a7af250906a1fa10de2105e1a396d90bf" id="r_a7af250906a1fa10de2105e1a396d90bf"><td class="memItemLeft">async void&#160;</td><td class="memItemRight"><a class="el" href="#a7af250906a1fa10de2105e1a396d90bf">ReservationsView_Loaded</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:a7af250906a1fa10de2105e1a396d90bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads configuration and reservations on the first load and reports initialization errors.  <br /></td></tr>
 <tr class="memitem:a204e1639c850af8d671218d956a935f3" id="r_a204e1639c850af8d671218d956a935f3"><td class="memItemLeft">async void&#160;</td><td class="memItemRight"><a class="el" href="#a204e1639c850af8d671218d956a935f3">SearchBox_TextChanged</a> (object sender, TextChangedEventArgs e)</td></tr>
+<tr class="memdesc:a204e1639c850af8d671218d956a935f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reloads an already loaded view with the new search text while preserving the other filter criteria.  <br /></td></tr>
 <tr class="memitem:a5d4270c906dca2c920c7a8501a52ff28" id="r_a5d4270c906dca2c920c7a8501a52ff28"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5d4270c906dca2c920c7a8501a52ff28">ReservationsDataGrid_SelectionChanged</a> (object sender, SelectionChangedEventArgs e)</td></tr>
 <tr class="memitem:a9bb3668fb36b4aa71599fa1557a454ba" id="r_a9bb3668fb36b4aa71599fa1557a454ba"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9bb3668fb36b4aa71599fa1557a454ba">ReservationsDataGrid_PreviewMouseLeftButtonDown</a> (object sender, MouseButtonEventArgs e)</td></tr>
+<tr class="memdesc:a9bb3668fb36b4aa71599fa1557a454ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the selection and updates the available actions when the user clicks the selected row again.  <br /></td></tr>
 <tr class="memitem:a70c4f92a569baf70fb2ff367810ec000" id="r_a70c4f92a569baf70fb2ff367810ec000"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a70c4f92a569baf70fb2ff367810ec000">MainGrid_MouseDown</a> (object sender, MouseButtonEventArgs e)</td></tr>
+<tr class="memdesc:a70c4f92a569baf70fb2ff367810ec000"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears keyboard and focus-scope focus when the reservation search box currently has keyboard focus.  <br /></td></tr>
 <tr class="memitem:aec62484e9cf24c3848f58d55c25cfe3c" id="r_aec62484e9cf24c3848f58d55c25cfe3c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aec62484e9cf24c3848f58d55c25cfe3c">AddReservations_Click</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:aec62484e9cf24c3848f58d55c25cfe3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens a configured reservation form and calls the add service after the form passes local validation. Displays returned validation errors or selects the saved reservation when it is present in the refreshed list.  <br /></td></tr>
 <tr class="memitem:ac66f3ed54aaf0aed1119a11d43f3eb92" id="r_ac66f3ed54aaf0aed1119a11d43f3eb92"><td class="memItemLeft">async void&#160;</td><td class="memItemRight"><a class="el" href="#ac66f3ed54aaf0aed1119a11d43f3eb92">EditReservations_Click</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:ac66f3ed54aaf0aed1119a11d43f3eb92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fetches the selected reservation again before editing. Requests unlock confirmation for Cancelled and NoShow reservations and refreshes the list if the reservation no longer exists.  <br /></td></tr>
 <tr class="memitem:a4346e9af60b70644da8c44f6011148db" id="r_a4346e9af60b70644da8c44f6011148db"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4346e9af60b70644da8c44f6011148db">OpenEditReservationDialog</a> (<a class="el" href="classRestaurantReservationSystem_1_1UI_1_1MainWindow.html">MainWindow</a> mainWindow, <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html">Reservation</a> reservation, bool unlockCancelledOrNoShow)</td></tr>
+<tr class="memdesc:a4346e9af60b70644da8c44f6011148db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a reservation into the editor and routes valid submissions to the update service. Shows service validation errors in the dialog and refreshes the selected row after a successful update.  <br /></td></tr>
 <tr class="memitem:a0d72bb63289105ca7288d6a6904abf0f" id="r_a0d72bb63289105ca7288d6a6904abf0f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0d72bb63289105ca7288d6a6904abf0f">DeleteReservations_Click</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:a0d72bb63289105ca7288d6a6904abf0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Confirms deletion of the selected reservation before requesting it from the service. Refreshes the grid on success and displays service failures or exceptions.  <br /></td></tr>
 <tr class="memitem:a8c62d3ab1a95c52619f9edf2a88b527e" id="r_a8c62d3ab1a95c52619f9edf2a88b527e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8c62d3ab1a95c52619f9edf2a88b527e">Filter_Click</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:a8c62d3ab1a95c52619f9edf2a88b527e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the filter editor with the current criteria. On apply, combines the accepted criteria with the current search text, updates the active-filter indicator, and reloads the grid.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
 <tr class="memitem:a8ae82b7e301add394542a16765f8855a" id="r_a8ae82b7e301add394542a16765f8855a"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a8ae82b7e301add394542a16765f8855a">HasNonSearchFilters</a> (<a class="el" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html">ReservationFilterCriteria</a> criteria)</td></tr>
+<tr class="memdesc:a8ae82b7e301add394542a16765f8855a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether any date, time, or guest value or bound is populated, or any zone or table is selected.  <br /></td></tr>
 <tr class="memitem:a6be48d70efd100611300391916d9e561" id="r_a6be48d70efd100611300391916d9e561"><td class="memItemLeft">static string&#160;</td><td class="memItemRight"><a class="el" href="#a6be48d70efd100611300391916d9e561">FormatPhoneNumber</a> (string? phone)</td></tr>
+<tr class="memdesc:a6be48d70efd100611300391916d9e561"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formats phone text as three groups of three characters when removing literal spaces yields nine characters.  <br /></td></tr>
 <tr class="memitem:a3527862eab12c9ad9e2f1c5d0801cb6c" id="r_a3527862eab12c9ad9e2f1c5d0801cb6c"><td class="memItemLeft">static string&#160;</td><td class="memItemRight"><a class="el" href="#a3527862eab12c9ad9e2f1c5d0801cb6c">FormatSingleLineNote</a> (string? note)</td></tr>
+<tr class="memdesc:a3527862eab12c9ad9e2f1c5d0801cb6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replaces CRLF and LF line breaks with spaces and trims the note preview.  <br /></td></tr>
 <tr class="memitem:a489372ac31f40250ea644fc3fa198eb1" id="r_a489372ac31f40250ea644fc3fa198eb1"><td class="memItemLeft">static ? T&#160;</td><td class="memItemRight"><a class="el" href="#a489372ac31f40250ea644fc3fa198eb1">FindVisualParent&lt; T &gt;</a> (DependencyObject child)</td></tr>
+<tr class="memdesc:a489372ac31f40250ea644fc3fa198eb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Walks the WPF visual tree from the starting element to locate the first element of the requested type.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -154,8 +177,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a2bafb621f9b6a9527101ffe1001ba72f" id="r_a2bafb621f9b6a9527101ffe1001ba72f"><td class="memItemLeft"><a class="el" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html">ReservationFilterCriteria</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2bafb621f9b6a9527101ffe1001ba72f">_activeCriteria</a> = new()</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00014">14</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="textblock"><p>Presents reservations with customer search and filters and coordinates creating, editing, unlocking, and deleting them. </p>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00017">17</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="abff49ef3090568ae40c157dc03def4e2" name="abff49ef3090568ae40c157dc03def4e2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abff49ef3090568ae40c157dc03def4e2">&#9670;&#160;</a></span>ReservationsView()</h2>
@@ -180,12 +204,14 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00049">49</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   50</span>        {</div>
-<div class="line"><span class="lineno">   51</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   52</span> </div>
-<div class="line"><span class="lineno">   53</span>            Loaded += ReservationsView_Loaded;</div>
-<div class="line"><span class="lineno">   54</span>        }</div>
+<p>Registers the first-load handler that initializes the view from the application services. </p>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00058">58</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   58</span>                                  {</div>
+<div class="line"><span class="lineno">   59</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   60</span> </div>
+<div class="line"><span class="lineno">   61</span>            Loaded += ReservationsView_Loaded;</div>
+<div class="line"><span class="lineno">   62</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -217,64 +243,63 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00331">331</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  332</span>        {</div>
-<div class="line"><span class="lineno">  333</span>            var mainWindow = GetMainWindow();</div>
-<div class="line"><span class="lineno">  334</span>            <span class="keywordflow">if</span> (mainWindow is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  335</span>            {</div>
-<div class="line"><span class="lineno">  336</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  337</span>            }</div>
-<div class="line"><span class="lineno">  338</span> </div>
-<div class="line"><span class="lineno">  339</span>            var dialog = <span class="keyword">new</span> AddEditReservationDialog(isEditMode: <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  340</span>            dialog.ApplyConfiguration(_configuration);</div>
-<div class="line"><span class="lineno">  341</span> </div>
-<div class="line"><span class="lineno">  342</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  343</span> </div>
-<div class="line"><span class="lineno">  344</span>            dialog.SaveRequested += async (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  345</span>            {</div>
-<div class="line"><span class="lineno">  346</span>                <span class="keywordflow">if</span> (!dialog.ValidateForm(out var newReservation) || newReservation is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  347</span>                {</div>
-<div class="line"><span class="lineno">  348</span>                    <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  349</span>                }</div>
-<div class="line"><span class="lineno">  350</span> </div>
-<div class="line"><span class="lineno">  351</span>                <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  352</span>                {</div>
-<div class="line"><span class="lineno">  353</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">  354</span>                    var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
-<div class="line"><span class="lineno">  355</span> </div>
-<div class="line"><span class="lineno">  356</span>                    var result = await reservationService.AddAsync(newReservation);</div>
-<div class="line"><span class="lineno">  357</span>                    <span class="keywordflow">if</span> (!result.IsSuccess)</div>
-<div class="line"><span class="lineno">  358</span>                    {</div>
-<div class="line"><span class="lineno">  359</span>                        <span class="keywordflow">if</span> (result.ValidationErrors.Count &gt; 0)</div>
-<div class="line"><span class="lineno">  360</span>                        {</div>
-<div class="line"><span class="lineno">  361</span>                            dialog.ApplyValidationErrors(result.ValidationErrors);</div>
-<div class="line"><span class="lineno">  362</span>                        }</div>
-<div class="line"><span class="lineno">  363</span>                        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  364</span>                        {</div>
-<div class="line"><span class="lineno">  365</span>                            MessageBox.Show(</div>
-<div class="line"><span class="lineno">  366</span>                                result.Message ?? <span class="stringliteral">&quot;Failed to add reservation.&quot;</span>,</div>
-<div class="line"><span class="lineno">  367</span>                                <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  368</span>                                MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  369</span>                                MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  370</span>                        }</div>
-<div class="line"><span class="lineno">  371</span>                        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  372</span>                    }</div>
-<div class="line"><span class="lineno">  373</span> </div>
-<div class="line"><span class="lineno">  374</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  375</span>                    await LoadReservationsAsync(result.Data?.Id);</div>
-<div class="line"><span class="lineno">  376</span>                }</div>
-<div class="line"><span class="lineno">  377</span>                <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  378</span>                {</div>
-<div class="line"><span class="lineno">  379</span>                    MessageBox.Show(</div>
-<div class="line"><span class="lineno">  380</span>                        $<span class="stringliteral">&quot;An unexpected error occurred while adding the reservation.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">  381</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  382</span>                        MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  383</span>                        MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  384</span>                }</div>
-<div class="line"><span class="lineno">  385</span>            };</div>
+<p>Opens a configured reservation form and calls the add service after the form passes local validation. Displays returned validation errors or selects the saved reservation when it is present in the refreshed list. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The control that raised the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The routed click event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00371">371</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  371</span>                                                                             {</div>
+<div class="line"><span class="lineno">  372</span>            var mainWindow = GetMainWindow();</div>
+<div class="line"><span class="lineno">  373</span>            <span class="keywordflow">if</span> (mainWindow is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  374</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  375</span>            }</div>
+<div class="line"><span class="lineno">  376</span> </div>
+<div class="line"><span class="lineno">  377</span>            var dialog = <span class="keyword">new</span> AddEditReservationDialog(isEditMode: <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  378</span>            dialog.ApplyConfiguration(_configuration);</div>
+<div class="line"><span class="lineno">  379</span> </div>
+<div class="line"><span class="lineno">  380</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  381</span> </div>
+<div class="line"><span class="lineno">  382</span>            dialog.SaveRequested += async (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  383</span>                <span class="keywordflow">if</span> (!dialog.ValidateForm(out var newReservation) || newReservation is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  384</span>                    <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  385</span>                }</div>
 <div class="line"><span class="lineno">  386</span> </div>
-<div class="line"><span class="lineno">  387</span>            mainWindow.DialogHost.Show(dialog);</div>
-<div class="line"><span class="lineno">  388</span>        }</div>
+<div class="line"><span class="lineno">  387</span>                <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  388</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">  389</span>                    var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
+<div class="line"><span class="lineno">  390</span> </div>
+<div class="line"><span class="lineno">  391</span>                    var result = await reservationService.AddAsync(newReservation);</div>
+<div class="line"><span class="lineno">  392</span>                    <span class="keywordflow">if</span> (!result.IsSuccess) {</div>
+<div class="line"><span class="lineno">  393</span>                        <span class="keywordflow">if</span> (result.ValidationErrors.Count &gt; 0) {</div>
+<div class="line"><span class="lineno">  394</span>                            dialog.ApplyValidationErrors(result.ValidationErrors);</div>
+<div class="line"><span class="lineno">  395</span>                        } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  396</span>                            MessageBox.Show(</div>
+<div class="line"><span class="lineno">  397</span>                                result.Message ?? <span class="stringliteral">&quot;Failed to add reservation.&quot;</span>,</div>
+<div class="line"><span class="lineno">  398</span>                                <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  399</span>                                MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  400</span>                                MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  401</span>                        }</div>
+<div class="line"><span class="lineno">  402</span>                        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  403</span>                    }</div>
+<div class="line"><span class="lineno">  404</span> </div>
+<div class="line"><span class="lineno">  405</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  406</span>                    await LoadReservationsAsync(result.Data?.Id);</div>
+<div class="line"><span class="lineno">  407</span>                } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">  408</span>                    MessageBox.Show(</div>
+<div class="line"><span class="lineno">  409</span>                        $<span class="stringliteral">&quot;An unexpected error occurred while adding the reservation.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">  410</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  411</span>                        MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  412</span>                        MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  413</span>                }</div>
+<div class="line"><span class="lineno">  414</span>            };</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>            mainWindow.DialogHost.Show(dialog);</div>
+<div class="line"><span class="lineno">  417</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -305,56 +330,58 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00513">513</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  514</span>        {</div>
-<div class="line"><span class="lineno">  515</span>            <span class="keywordflow">if</span> (ReservationsDataGrid.SelectedItem is not ReservationRowItem selectedRow)</div>
-<div class="line"><span class="lineno">  516</span>            {</div>
-<div class="line"><span class="lineno">  517</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  518</span>            }</div>
-<div class="line"><span class="lineno">  519</span> </div>
-<div class="line"><span class="lineno">  520</span>            var mainWindow = GetMainWindow();</div>
-<div class="line"><span class="lineno">  521</span>            <span class="keywordflow">if</span> (mainWindow is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  522</span>            {</div>
-<div class="line"><span class="lineno">  523</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  524</span>            }</div>
-<div class="line"><span class="lineno">  525</span> </div>
-<div class="line"><span class="lineno">  526</span>            var dialog = <span class="keyword">new</span> DeleteReservationsDialog();</div>
-<div class="line"><span class="lineno">  527</span> </div>
-<div class="line"><span class="lineno">  528</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  529</span> </div>
-<div class="line"><span class="lineno">  530</span>            dialog.DeleteRequested += async (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  531</span>            {</div>
-<div class="line"><span class="lineno">  532</span>                <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  533</span>                {</div>
-<div class="line"><span class="lineno">  534</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">  535</span>                    var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
-<div class="line"><span class="lineno">  536</span> </div>
-<div class="line"><span class="lineno">  537</span>                    var result = await reservationService.DeleteAsync(selectedRow.Id);</div>
-<div class="line"><span class="lineno">  538</span>                    <span class="keywordflow">if</span> (!result.IsSuccess)</div>
-<div class="line"><span class="lineno">  539</span>                    {</div>
-<div class="line"><span class="lineno">  540</span>                        MessageBox.Show(</div>
-<div class="line"><span class="lineno">  541</span>                            result.Message ?? <span class="stringliteral">&quot;Failed to delete reservation.&quot;</span>,</div>
-<div class="line"><span class="lineno">  542</span>                            <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  543</span>                            MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  544</span>                            MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  545</span>                        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  546</span>                    }</div>
-<div class="line"><span class="lineno">  547</span> </div>
-<div class="line"><span class="lineno">  548</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  549</span>                    await LoadReservationsAsync();</div>
-<div class="line"><span class="lineno">  550</span>                }</div>
-<div class="line"><span class="lineno">  551</span>                <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  552</span>                {</div>
-<div class="line"><span class="lineno">  553</span>                    MessageBox.Show(</div>
-<div class="line"><span class="lineno">  554</span>                        $<span class="stringliteral">&quot;An unexpected error occurred while deleting the reservation.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">  555</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  556</span>                        MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  557</span>                        MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  558</span>                }</div>
-<div class="line"><span class="lineno">  559</span>            };</div>
-<div class="line"><span class="lineno">  560</span> </div>
-<div class="line"><span class="lineno">  561</span>            mainWindow.DialogHost.Show(dialog);</div>
-<div class="line"><span class="lineno">  562</span>        }</div>
+<p>Confirms deletion of the selected reservation before requesting it from the service. Refreshes the grid on success and displays service failures or exceptions. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The control that raised the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The routed click event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00541">541</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  541</span>                                                                                {</div>
+<div class="line"><span class="lineno">  542</span>            <span class="keywordflow">if</span> (ReservationsDataGrid.SelectedItem is not ReservationRowItem selectedRow) {</div>
+<div class="line"><span class="lineno">  543</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  544</span>            }</div>
+<div class="line"><span class="lineno">  545</span> </div>
+<div class="line"><span class="lineno">  546</span>            var mainWindow = GetMainWindow();</div>
+<div class="line"><span class="lineno">  547</span>            <span class="keywordflow">if</span> (mainWindow is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  548</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  549</span>            }</div>
+<div class="line"><span class="lineno">  550</span> </div>
+<div class="line"><span class="lineno">  551</span>            var dialog = <span class="keyword">new</span> DeleteReservationsDialog();</div>
+<div class="line"><span class="lineno">  552</span> </div>
+<div class="line"><span class="lineno">  553</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  554</span> </div>
+<div class="line"><span class="lineno">  555</span>            dialog.DeleteRequested += async (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  556</span>                <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  557</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">  558</span>                    var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
+<div class="line"><span class="lineno">  559</span> </div>
+<div class="line"><span class="lineno">  560</span>                    var result = await reservationService.DeleteAsync(selectedRow.Id);</div>
+<div class="line"><span class="lineno">  561</span>                    <span class="keywordflow">if</span> (!result.IsSuccess) {</div>
+<div class="line"><span class="lineno">  562</span>                        MessageBox.Show(</div>
+<div class="line"><span class="lineno">  563</span>                            result.Message ?? <span class="stringliteral">&quot;Failed to delete reservation.&quot;</span>,</div>
+<div class="line"><span class="lineno">  564</span>                            <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  565</span>                            MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  566</span>                            MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  567</span>                        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  568</span>                    }</div>
+<div class="line"><span class="lineno">  569</span> </div>
+<div class="line"><span class="lineno">  570</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  571</span>                    await LoadReservationsAsync();</div>
+<div class="line"><span class="lineno">  572</span>                } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">  573</span>                    MessageBox.Show(</div>
+<div class="line"><span class="lineno">  574</span>                        $<span class="stringliteral">&quot;An unexpected error occurred while deleting the reservation.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">  575</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  576</span>                        MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  577</span>                        MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  578</span>                }</div>
+<div class="line"><span class="lineno">  579</span>            };</div>
+<div class="line"><span class="lineno">  580</span> </div>
+<div class="line"><span class="lineno">  581</span>            mainWindow.DialogHost.Show(dialog);</div>
+<div class="line"><span class="lineno">  582</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -385,71 +412,71 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00390">390</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  391</span>        {</div>
-<div class="line"><span class="lineno">  392</span>            <span class="keywordflow">if</span> (ReservationsDataGrid.SelectedItem is not ReservationRowItem selectedRow)</div>
-<div class="line"><span class="lineno">  393</span>            {</div>
-<div class="line"><span class="lineno">  394</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  395</span>            }</div>
-<div class="line"><span class="lineno">  396</span> </div>
-<div class="line"><span class="lineno">  397</span>            var mainWindow = GetMainWindow();</div>
-<div class="line"><span class="lineno">  398</span>            <span class="keywordflow">if</span> (mainWindow is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  399</span>            {</div>
-<div class="line"><span class="lineno">  400</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  401</span>            }</div>
-<div class="line"><span class="lineno">  402</span> </div>
-<div class="line"><span class="lineno">  403</span>            Reservation? freshReservation;</div>
-<div class="line"><span class="lineno">  404</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  405</span>            {</div>
-<div class="line"><span class="lineno">  406</span>                <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">  407</span>                var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
-<div class="line"><span class="lineno">  408</span>                freshReservation = await reservationService.GetByIdAsync(selectedRow.Id);</div>
-<div class="line"><span class="lineno">  409</span>            }</div>
-<div class="line"><span class="lineno">  410</span>            <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  411</span>            {</div>
-<div class="line"><span class="lineno">  412</span>                MessageBox.Show(</div>
-<div class="line"><span class="lineno">  413</span>                    $<span class="stringliteral">&quot;Failed to load reservation details.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">  414</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  415</span>                    MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  416</span>                    MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  417</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  418</span>            }</div>
-<div class="line"><span class="lineno">  419</span> </div>
-<div class="line"><span class="lineno">  420</span>            <span class="keywordflow">if</span> (freshReservation is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  421</span>            {</div>
-<div class="line"><span class="lineno">  422</span>                MessageBox.Show(</div>
-<div class="line"><span class="lineno">  423</span>                    <span class="stringliteral">&quot;The selected reservation no longer exists.&quot;</span>,</div>
-<div class="line"><span class="lineno">  424</span>                    <span class="stringliteral">&quot;Not Found&quot;</span>,</div>
-<div class="line"><span class="lineno">  425</span>                    MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  426</span>                    MessageBoxImage.Warning);</div>
-<div class="line"><span class="lineno">  427</span>                await LoadReservationsAsync();</div>
-<div class="line"><span class="lineno">  428</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  429</span>            }</div>
-<div class="line"><span class="lineno">  430</span> </div>
-<div class="line"><span class="lineno">  431</span>            <span class="keywordtype">bool</span> requiresUnlock = freshReservation.Status is ReservationStatus.Cancelled or <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.NoShow;</div>
-<div class="line"><span class="lineno">  432</span> </div>
-<div class="line"><span class="lineno">  433</span>            <span class="keywordflow">if</span> (requiresUnlock)</div>
-<div class="line"><span class="lineno">  434</span>            {</div>
-<div class="line"><span class="lineno">  435</span>                var unlockDialog = <span class="keyword">new</span> UnlockReservationDialog();</div>
-<div class="line"><span class="lineno">  436</span> </div>
-<div class="line"><span class="lineno">  437</span>                unlockDialog.CancelRequested += (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  438</span>                {</div>
-<div class="line"><span class="lineno">  439</span>                    mainWindow.DialogHost.Close(unlockDialog, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  440</span>                };</div>
-<div class="line"><span class="lineno">  441</span> </div>
-<div class="line"><span class="lineno">  442</span>                unlockDialog.ConfirmRequested += (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  443</span>                {</div>
-<div class="line"><span class="lineno">  444</span>                    mainWindow.DialogHost.Close(unlockDialog, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  445</span>                    OpenEditReservationDialog(mainWindow, freshReservation, unlockCancelledOrNoShow: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  446</span>                };</div>
-<div class="line"><span class="lineno">  447</span> </div>
-<div class="line"><span class="lineno">  448</span>                mainWindow.DialogHost.Show(unlockDialog);</div>
-<div class="line"><span class="lineno">  449</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  450</span>            }</div>
-<div class="line"><span class="lineno">  451</span> </div>
-<div class="line"><span class="lineno">  452</span>            OpenEditReservationDialog(mainWindow, freshReservation, unlockCancelledOrNoShow: <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  453</span>        }</div>
-<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html_a8a93eccdd9ad3797095499c94abd639d"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">RestaurantReservationSystem.Core.Enums.ReservationStatus</a></div><div class="ttdeci">ReservationStatus</div><div class="ttdef"><b>Definition</b> <a href="ReservationStatus_8cs_source.html#l00002">ReservationStatus.cs:2</a></div></div>
+<p>Fetches the selected reservation again before editing. Requests unlock confirmation for Cancelled and NoShow reservations and refreshes the list if the reservation no longer exists. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The control that raised the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The routed click event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00425">425</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  425</span>                                                                                    {</div>
+<div class="line"><span class="lineno">  426</span>            <span class="keywordflow">if</span> (ReservationsDataGrid.SelectedItem is not ReservationRowItem selectedRow) {</div>
+<div class="line"><span class="lineno">  427</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  428</span>            }</div>
+<div class="line"><span class="lineno">  429</span> </div>
+<div class="line"><span class="lineno">  430</span>            var mainWindow = GetMainWindow();</div>
+<div class="line"><span class="lineno">  431</span>            <span class="keywordflow">if</span> (mainWindow is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  432</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  433</span>            }</div>
+<div class="line"><span class="lineno">  434</span> </div>
+<div class="line"><span class="lineno">  435</span>            Reservation? freshReservation;</div>
+<div class="line"><span class="lineno">  436</span>            <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  437</span>                <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">  438</span>                var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
+<div class="line"><span class="lineno">  439</span>                freshReservation = await reservationService.GetByIdAsync(selectedRow.Id);</div>
+<div class="line"><span class="lineno">  440</span>            } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">  441</span>                MessageBox.Show(</div>
+<div class="line"><span class="lineno">  442</span>                    $<span class="stringliteral">&quot;Failed to load reservation details.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">  443</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  444</span>                    MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  445</span>                    MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  446</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  447</span>            }</div>
+<div class="line"><span class="lineno">  448</span> </div>
+<div class="line"><span class="lineno">  449</span>            <span class="keywordflow">if</span> (freshReservation is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  450</span>                MessageBox.Show(</div>
+<div class="line"><span class="lineno">  451</span>                    <span class="stringliteral">&quot;The selected reservation no longer exists.&quot;</span>,</div>
+<div class="line"><span class="lineno">  452</span>                    <span class="stringliteral">&quot;Not Found&quot;</span>,</div>
+<div class="line"><span class="lineno">  453</span>                    MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  454</span>                    MessageBoxImage.Warning);</div>
+<div class="line"><span class="lineno">  455</span>                await LoadReservationsAsync();</div>
+<div class="line"><span class="lineno">  456</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  457</span>            }</div>
+<div class="line"><span class="lineno">  458</span> </div>
+<div class="line"><span class="lineno">  459</span>            <span class="keywordtype">bool</span> requiresUnlock = freshReservation.Status is ReservationStatus.Cancelled or <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.NoShow;</div>
+<div class="line"><span class="lineno">  460</span> </div>
+<div class="line"><span class="lineno">  461</span>            <span class="keywordflow">if</span> (requiresUnlock) {</div>
+<div class="line"><span class="lineno">  462</span>                var unlockDialog = <span class="keyword">new</span> UnlockReservationDialog();</div>
+<div class="line"><span class="lineno">  463</span> </div>
+<div class="line"><span class="lineno">  464</span>                unlockDialog.CancelRequested += (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  465</span>                    mainWindow.DialogHost.Close(unlockDialog, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  466</span>                };</div>
+<div class="line"><span class="lineno">  467</span> </div>
+<div class="line"><span class="lineno">  468</span>                unlockDialog.ConfirmRequested += (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  469</span>                    mainWindow.DialogHost.Close(unlockDialog, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  470</span>                    OpenEditReservationDialog(mainWindow, freshReservation, unlockCancelledOrNoShow: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  471</span>                };</div>
+<div class="line"><span class="lineno">  472</span> </div>
+<div class="line"><span class="lineno">  473</span>                mainWindow.DialogHost.Show(unlockDialog);</div>
+<div class="line"><span class="lineno">  474</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  475</span>            }</div>
+<div class="line"><span class="lineno">  476</span> </div>
+<div class="line"><span class="lineno">  477</span>            OpenEditReservationDialog(mainWindow, freshReservation, unlockCancelledOrNoShow: <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  478</span>        }</div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html_a8a93eccdd9ad3797095499c94abd639d"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">RestaurantReservationSystem.Core.Enums.ReservationStatus</a></div><div class="ttdeci">ReservationStatus</div><div class="ttdoc">Defines the statuses used to track guest arrival, cancellation, and no-shows for a reservation.</div><div class="ttdef"><b>Definition</b> <a href="ReservationStatus_8cs_source.html#l00006">ReservationStatus.cs:6</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -480,44 +507,50 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00564">564</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  565</span>        {</div>
-<div class="line"><span class="lineno">  566</span>            var mainWindow = GetMainWindow();</div>
-<div class="line"><span class="lineno">  567</span>            <span class="keywordflow">if</span> (mainWindow is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  568</span>            {</div>
-<div class="line"><span class="lineno">  569</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  570</span>            }</div>
-<div class="line"><span class="lineno">  571</span> </div>
-<div class="line"><span class="lineno">  572</span>            var dialog = <span class="keyword">new</span> FilterReservationsDialog();</div>
-<div class="line"><span class="lineno">  573</span>            dialog.ApplyConfiguration(_configuration);</div>
-<div class="line"><span class="lineno">  574</span>            dialog.LoadCriteria(_activeCriteria);</div>
-<div class="line"><span class="lineno">  575</span> </div>
-<div class="line"><span class="lineno">  576</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  577</span> </div>
-<div class="line"><span class="lineno">  578</span>            dialog.ApplyRequested += async (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  579</span>            {</div>
-<div class="line"><span class="lineno">  580</span>                <span class="keywordtype">string</span>? currentSearch = <span class="keywordtype">string</span>.IsNullOrWhiteSpace(SearchBox.Text) ? null : SearchBox.Text;</div>
-<div class="line"><span class="lineno">  581</span> </div>
-<div class="line"><span class="lineno">  582</span>                _activeCriteria = <span class="keyword">new</span> ReservationFilterCriteria</div>
-<div class="line"><span class="lineno">  583</span>                {</div>
-<div class="line"><span class="lineno">  584</span>                    SearchText = currentSearch,</div>
-<div class="line"><span class="lineno">  585</span>                    Date = dialog.BuiltCriteria.Date,</div>
-<div class="line"><span class="lineno">  586</span>                    Time = dialog.BuiltCriteria.Time,</div>
-<div class="line"><span class="lineno">  587</span>                    Guests = dialog.BuiltCriteria.Guests,</div>
-<div class="line"><span class="lineno">  588</span>                    Zones = dialog.BuiltCriteria.Zones,</div>
-<div class="line"><span class="lineno">  589</span>                    ZoneMatchMode = dialog.BuiltCriteria.ZoneMatchMode,</div>
-<div class="line"><span class="lineno">  590</span>                    TableIds = dialog.BuiltCriteria.TableIds,</div>
-<div class="line"><span class="lineno">  591</span>                    TableMatchMode = dialog.BuiltCriteria.TableMatchMode</div>
-<div class="line"><span class="lineno">  592</span>                };</div>
-<div class="line"><span class="lineno">  593</span> </div>
-<div class="line"><span class="lineno">  594</span>                HasActiveFilters = HasNonSearchFilters(_activeCriteria);</div>
+<p>Opens the filter editor with the current criteria. On apply, combines the accepted criteria with the current search text, updates the active-filter indicator, and reloads the grid. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The control that raised the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The routed click event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00590">590</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  590</span>                                                                    {</div>
+<div class="line"><span class="lineno">  591</span>            var mainWindow = GetMainWindow();</div>
+<div class="line"><span class="lineno">  592</span>            <span class="keywordflow">if</span> (mainWindow is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  593</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  594</span>            }</div>
 <div class="line"><span class="lineno">  595</span> </div>
-<div class="line"><span class="lineno">  596</span>                mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  597</span>                await LoadReservationsAsync();</div>
-<div class="line"><span class="lineno">  598</span>            };</div>
+<div class="line"><span class="lineno">  596</span>            var dialog = <span class="keyword">new</span> FilterReservationsDialog();</div>
+<div class="line"><span class="lineno">  597</span>            dialog.ApplyConfiguration(_configuration);</div>
+<div class="line"><span class="lineno">  598</span>            dialog.LoadCriteria(_activeCriteria);</div>
 <div class="line"><span class="lineno">  599</span> </div>
-<div class="line"><span class="lineno">  600</span>            mainWindow.DialogHost.Show(dialog);</div>
-<div class="line"><span class="lineno">  601</span>        }</div>
+<div class="line"><span class="lineno">  600</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  601</span> </div>
+<div class="line"><span class="lineno">  602</span>            dialog.ApplyRequested += async (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  603</span>                <span class="keywordtype">string</span>? currentSearch = <span class="keywordtype">string</span>.IsNullOrWhiteSpace(SearchBox.Text) ? null : SearchBox.Text;</div>
+<div class="line"><span class="lineno">  604</span> </div>
+<div class="line"><span class="lineno">  605</span>                _activeCriteria = <span class="keyword">new</span> ReservationFilterCriteria {</div>
+<div class="line"><span class="lineno">  606</span>                    SearchText = currentSearch,</div>
+<div class="line"><span class="lineno">  607</span>                    Date = dialog.BuiltCriteria.Date,</div>
+<div class="line"><span class="lineno">  608</span>                    Time = dialog.BuiltCriteria.Time,</div>
+<div class="line"><span class="lineno">  609</span>                    Guests = dialog.BuiltCriteria.Guests,</div>
+<div class="line"><span class="lineno">  610</span>                    Zones = dialog.BuiltCriteria.Zones,</div>
+<div class="line"><span class="lineno">  611</span>                    ZoneMatchMode = dialog.BuiltCriteria.ZoneMatchMode,</div>
+<div class="line"><span class="lineno">  612</span>                    TableIds = dialog.BuiltCriteria.TableIds,</div>
+<div class="line"><span class="lineno">  613</span>                    TableMatchMode = dialog.BuiltCriteria.TableMatchMode</div>
+<div class="line"><span class="lineno">  614</span>                };</div>
+<div class="line"><span class="lineno">  615</span> </div>
+<div class="line"><span class="lineno">  616</span>                HasActiveFilters = HasNonSearchFilters(_activeCriteria);</div>
+<div class="line"><span class="lineno">  617</span> </div>
+<div class="line"><span class="lineno">  618</span>                mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  619</span>                await LoadReservationsAsync();</div>
+<div class="line"><span class="lineno">  620</span>            };</div>
+<div class="line"><span class="lineno">  621</span> </div>
+<div class="line"><span class="lineno">  622</span>            mainWindow.DialogHost.Show(dialog);</div>
+<div class="line"><span class="lineno">  623</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -543,6 +576,21 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Walks the WPF visual tree from the starting element to locate the first element of the requested type. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>The type of visual element to find.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">child</td><td>The element at which to start the search.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The matching element, or <code>null</code> if none is found.</dd></dl>
 <div class="typeconstraint">
 <dl><dt><b>Type Constraints</b></dt><dd>
 <table border="0" cellspacing="2" cellpadding="0">
@@ -552,20 +600,17 @@ Private Attributes</h2></td></tr>
 </dl>
 </div>
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00231">231</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  231</span>                                                                              : DependencyObject</div>
-<div class="line"><span class="lineno">  232</span>        {</div>
-<div class="line"><span class="lineno">  233</span>            DependencyObject? current = child;</div>
-<div class="line"><span class="lineno">  234</span>            <span class="keywordflow">while</span> (current is not <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  235</span>            {</div>
-<div class="line"><span class="lineno">  236</span>                <span class="keywordflow">if</span> (current is T match)</div>
-<div class="line"><span class="lineno">  237</span>                {</div>
-<div class="line"><span class="lineno">  238</span>                    <span class="keywordflow">return</span> match;</div>
-<div class="line"><span class="lineno">  239</span>                }</div>
-<div class="line"><span class="lineno">  240</span>                current = VisualTreeHelper.GetParent(current);</div>
-<div class="line"><span class="lineno">  241</span>            }</div>
-<div class="line"><span class="lineno">  242</span>            <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno">  243</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00263">263</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  263</span>                                                                              : DependencyObject {</div>
+<div class="line"><span class="lineno">  264</span>            DependencyObject? current = child;</div>
+<div class="line"><span class="lineno">  265</span>            <span class="keywordflow">while</span> (current is not <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  266</span>                <span class="keywordflow">if</span> (current is T match) {</div>
+<div class="line"><span class="lineno">  267</span>                    <span class="keywordflow">return</span> match;</div>
+<div class="line"><span class="lineno">  268</span>                }</div>
+<div class="line"><span class="lineno">  269</span>                current = VisualTreeHelper.GetParent(current);</div>
+<div class="line"><span class="lineno">  270</span>            }</div>
+<div class="line"><span class="lineno">  271</span>            <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">  272</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -592,21 +637,28 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00205">205</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  206</span>        {</div>
-<div class="line"><span class="lineno">  207</span>            <span class="keywordflow">if</span> (<span class="keywordtype">string</span>.IsNullOrWhiteSpace(phone))</div>
-<div class="line"><span class="lineno">  208</span>            {</div>
-<div class="line"><span class="lineno">  209</span>                <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Empty;</div>
-<div class="line"><span class="lineno">  210</span>            }</div>
-<div class="line"><span class="lineno">  211</span> </div>
-<div class="line"><span class="lineno">  212</span>            <span class="keywordtype">string</span> digits = phone.Replace(<span class="stringliteral">&quot; &quot;</span>, <span class="keywordtype">string</span>.Empty);</div>
-<div class="line"><span class="lineno">  213</span>            <span class="keywordflow">if</span> (digits.Length != 9)</div>
-<div class="line"><span class="lineno">  214</span>            {</div>
-<div class="line"><span class="lineno">  215</span>                <span class="keywordflow">return</span> phone;</div>
-<div class="line"><span class="lineno">  216</span>            }</div>
-<div class="line"><span class="lineno">  217</span> </div>
-<div class="line"><span class="lineno">  218</span>            <span class="keywordflow">return</span> $<span class="stringliteral">&quot;{digits[..3]} {digits[3..6]} {digits[6..9]}&quot;</span>;</div>
-<div class="line"><span class="lineno">  219</span>        }</div>
+<p>Formats phone text as three groups of three characters when removing literal spaces yields nine characters. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">phone</td><td>The stored phone text.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The grouped phone text, the original text for other lengths, or an empty string for blank input.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00231">231</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  231</span>                                                               {</div>
+<div class="line"><span class="lineno">  232</span>            <span class="keywordflow">if</span> (<span class="keywordtype">string</span>.IsNullOrWhiteSpace(phone)) {</div>
+<div class="line"><span class="lineno">  233</span>                <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Empty;</div>
+<div class="line"><span class="lineno">  234</span>            }</div>
+<div class="line"><span class="lineno">  235</span> </div>
+<div class="line"><span class="lineno">  236</span>            <span class="keywordtype">string</span> digits = phone.Replace(<span class="stringliteral">&quot; &quot;</span>, <span class="keywordtype">string</span>.Empty);</div>
+<div class="line"><span class="lineno">  237</span>            <span class="keywordflow">if</span> (digits.Length != 9) {</div>
+<div class="line"><span class="lineno">  238</span>                <span class="keywordflow">return</span> phone;</div>
+<div class="line"><span class="lineno">  239</span>            }</div>
+<div class="line"><span class="lineno">  240</span> </div>
+<div class="line"><span class="lineno">  241</span>            <span class="keywordflow">return</span> $<span class="stringliteral">&quot;{digits[..3]} {digits[3..6]} {digits[6..9]}&quot;</span>;</div>
+<div class="line"><span class="lineno">  242</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -633,15 +685,23 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00221">221</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  222</span>        {</div>
-<div class="line"><span class="lineno">  223</span>            <span class="keywordflow">if</span> (<span class="keywordtype">string</span>.IsNullOrWhiteSpace(note))</div>
-<div class="line"><span class="lineno">  224</span>            {</div>
-<div class="line"><span class="lineno">  225</span>                <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Empty;</div>
-<div class="line"><span class="lineno">  226</span>            }</div>
-<div class="line"><span class="lineno">  227</span> </div>
-<div class="line"><span class="lineno">  228</span>            <span class="keywordflow">return</span> note.Replace(<span class="stringliteral">&quot;\r\n&quot;</span>, <span class="stringliteral">&quot; &quot;</span>).Replace(<span class="stringliteral">&quot;\n&quot;</span>, <span class="stringliteral">&quot; &quot;</span>).Trim();</div>
-<div class="line"><span class="lineno">  229</span>        }</div>
+<p>Replaces CRLF and LF line breaks with spaces and trims the note preview. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">note</td><td>The stored note.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The single-line preview, or an empty string for blank input.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00249">249</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  249</span>                                                                 {</div>
+<div class="line"><span class="lineno">  250</span>            <span class="keywordflow">if</span> (<span class="keywordtype">string</span>.IsNullOrWhiteSpace(note)) {</div>
+<div class="line"><span class="lineno">  251</span>                <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Empty;</div>
+<div class="line"><span class="lineno">  252</span>            }</div>
+<div class="line"><span class="lineno">  253</span> </div>
+<div class="line"><span class="lineno">  254</span>            <span class="keywordflow">return</span> note.Replace(<span class="stringliteral">&quot;\r\n&quot;</span>, <span class="stringliteral">&quot; &quot;</span>).Replace(<span class="stringliteral">&quot;\n&quot;</span>, <span class="stringliteral">&quot; &quot;</span>).Trim();</div>
+<div class="line"><span class="lineno">  255</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -668,22 +728,31 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00147">147</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  148</span>        {</div>
-<div class="line"><span class="lineno">  149</span>            <span class="keywordtype">string</span> numberPart = _configuration.TableNumberVisible &amp;&amp; table.Number.HasValue</div>
-<div class="line"><span class="lineno">  150</span>                ? table.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a6813b8da62ec9914a4474454fec082d4">Number</a>.Value.ToString()</div>
-<div class="line"><span class="lineno">  151</span>                : <span class="keywordtype">string</span>.Empty;</div>
-<div class="line"><span class="lineno">  152</span> </div>
-<div class="line"><span class="lineno">  153</span>            <span class="keywordtype">string</span> labelPart = _configuration.TableLabelVisible &amp;&amp; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(table.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a1d51f2092fc1c3ef73a57aba261a294c">Label</a>)</div>
-<div class="line"><span class="lineno">  154</span>                ? table.Label</div>
-<div class="line"><span class="lineno">  155</span>                : <span class="keywordtype">string</span>.Empty;</div>
-<div class="line"><span class="lineno">  156</span> </div>
-<div class="line"><span class="lineno">  157</span>            <span class="keywordflow">return</span> _configuration.TableIdentifierOrder == TableIdentifierOrder.LabelThenNumber</div>
-<div class="line"><span class="lineno">  158</span>                ? $<span class="stringliteral">&quot;{labelPart}{numberPart}&quot;</span></div>
-<div class="line"><span class="lineno">  159</span>                : $<span class="stringliteral">&quot;{numberPart}{labelPart}&quot;</span>;</div>
-<div class="line"><span class="lineno">  160</span>        }</div>
-<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Table_html_a1d51f2092fc1c3ef73a57aba261a294c"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a1d51f2092fc1c3ef73a57aba261a294c">RestaurantReservationSystem.Core.Models.Table.Label</a></div><div class="ttdeci">string? Label</div><div class="ttdef"><b>Definition</b> <a href="Table_8cs_source.html#l00007">Table.cs:7</a></div></div>
-<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Table_html_a6813b8da62ec9914a4474454fec082d4"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a6813b8da62ec9914a4474454fec082d4">RestaurantReservationSystem.Core.Models.Table.Number</a></div><div class="ttdeci">int? Number</div><div class="ttdef"><b>Definition</b> <a href="Table_8cs_source.html#l00006">Table.cs:6</a></div></div>
+<p>Combines the visible number and label in the configured identifier order. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">table</td><td>The table whose visible identifier parts are used.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The concatenated identifier, or an empty string when neither part is available.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00165">165</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  165</span>                                                          {</div>
+<div class="line"><span class="lineno">  166</span>            <span class="keywordtype">string</span> numberPart = _configuration.TableNumberVisible &amp;&amp; table.Number.HasValue</div>
+<div class="line"><span class="lineno">  167</span>                ? table.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a6813b8da62ec9914a4474454fec082d4">Number</a>.Value.ToString()</div>
+<div class="line"><span class="lineno">  168</span>                : <span class="keywordtype">string</span>.Empty;</div>
+<div class="line"><span class="lineno">  169</span> </div>
+<div class="line"><span class="lineno">  170</span>            <span class="keywordtype">string</span> labelPart = _configuration.TableLabelVisible &amp;&amp; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(table.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a1d51f2092fc1c3ef73a57aba261a294c">Label</a>)</div>
+<div class="line"><span class="lineno">  171</span>                ? table.Label</div>
+<div class="line"><span class="lineno">  172</span>                : <span class="keywordtype">string</span>.Empty;</div>
+<div class="line"><span class="lineno">  173</span> </div>
+<div class="line"><span class="lineno">  174</span>            <span class="keywordflow">return</span> _configuration.TableIdentifierOrder == TableIdentifierOrder.LabelThenNumber</div>
+<div class="line"><span class="lineno">  175</span>                ? $<span class="stringliteral">&quot;{labelPart}{numberPart}&quot;</span></div>
+<div class="line"><span class="lineno">  176</span>                : $<span class="stringliteral">&quot;{numberPart}{labelPart}&quot;</span>;</div>
+<div class="line"><span class="lineno">  177</span>        }</div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Table_html_a1d51f2092fc1c3ef73a57aba261a294c"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a1d51f2092fc1c3ef73a57aba261a294c">RestaurantReservationSystem.Core.Models.Table.Label</a></div><div class="ttdeci">string? Label</div><div class="ttdef"><b>Definition</b> <a href="Table_8cs_source.html#l00011">Table.cs:11</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Table_html_a6813b8da62ec9914a4474454fec082d4"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html#a6813b8da62ec9914a4474454fec082d4">RestaurantReservationSystem.Core.Models.Table.Number</a></div><div class="ttdeci">int? Number</div><div class="ttdef"><b>Definition</b> <a href="Table_8cs_source.html#l00010">Table.cs:10</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -710,16 +779,25 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00162">162</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  163</span>        {</div>
-<div class="line"><span class="lineno">  164</span>            var ordered = tables</div>
-<div class="line"><span class="lineno">  165</span>                .OrderBy(t =&gt; t.Number ?? <span class="keywordtype">int</span>.MaxValue)</div>
-<div class="line"><span class="lineno">  166</span>                .ThenBy(t =&gt; t.Label ?? <span class="keywordtype">string</span>.Empty, StringComparer.OrdinalIgnoreCase)</div>
-<div class="line"><span class="lineno">  167</span>                .Select(FormatTableIdentifier)</div>
-<div class="line"><span class="lineno">  168</span>                .Where(s =&gt; !<span class="keywordtype">string</span>.IsNullOrEmpty(s));</div>
-<div class="line"><span class="lineno">  169</span> </div>
-<div class="line"><span class="lineno">  170</span>            <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;, &quot;</span>, ordered);</div>
-<div class="line"><span class="lineno">  171</span>        }</div>
+<p>Formats assigned tables in number order and then by label without regard to case. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tables</td><td>The tables assigned to the reservation.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A comma-separated list of nonempty display identifiers.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00184">184</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  184</span>                                                               {</div>
+<div class="line"><span class="lineno">  185</span>            var ordered = tables</div>
+<div class="line"><span class="lineno">  186</span>                .OrderBy(t =&gt; t.Number ?? <span class="keywordtype">int</span>.MaxValue)</div>
+<div class="line"><span class="lineno">  187</span>                .ThenBy(t =&gt; t.Label ?? <span class="keywordtype">string</span>.Empty, StringComparer.OrdinalIgnoreCase)</div>
+<div class="line"><span class="lineno">  188</span>                .Select(FormatTableIdentifier)</div>
+<div class="line"><span class="lineno">  189</span>                .Where(s =&gt; !<span class="keywordtype">string</span>.IsNullOrEmpty(s));</div>
+<div class="line"><span class="lineno">  190</span> </div>
+<div class="line"><span class="lineno">  191</span>            <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;, &quot;</span>, ordered);</div>
+<div class="line"><span class="lineno">  192</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -746,37 +824,42 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00173">173</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  174</span>        {</div>
-<div class="line"><span class="lineno">  175</span>            var list = tables.ToList();</div>
-<div class="line"><span class="lineno">  176</span>            <span class="keywordflow">if</span> (list.Count == 0)</div>
-<div class="line"><span class="lineno">  177</span>            {</div>
-<div class="line"><span class="lineno">  178</span>                <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno">  179</span>            }</div>
-<div class="line"><span class="lineno">  180</span> </div>
-<div class="line"><span class="lineno">  181</span>            var grouped = list</div>
-<div class="line"><span class="lineno">  182</span>                .GroupBy(t =&gt; !_configuration.TableZoneVisible || <span class="keywordtype">string</span>.IsNullOrWhiteSpace(t.Zone) ? <span class="stringliteral">&quot;No Zone&quot;</span> : t.Zone.Trim())</div>
-<div class="line"><span class="lineno">  183</span>                .OrderBy(g =&gt; g.Key.Equals(<span class="stringliteral">&quot;No Zone&quot;</span>, StringComparison.OrdinalIgnoreCase) ? 1 : 0)</div>
-<div class="line"><span class="lineno">  184</span>                .ThenBy(g =&gt; g.Key, StringComparer.OrdinalIgnoreCase);</div>
-<div class="line"><span class="lineno">  185</span> </div>
-<div class="line"><span class="lineno">  186</span>            var lines = <span class="keyword">new</span> List&lt;string&gt;();</div>
-<div class="line"><span class="lineno">  187</span>            <span class="keywordflow">foreach</span> (var group <span class="keywordflow">in</span> grouped)</div>
-<div class="line"><span class="lineno">  188</span>            {</div>
-<div class="line"><span class="lineno">  189</span>                <span class="keywordflow">if</span> (lines.Count &gt; 0)</div>
-<div class="line"><span class="lineno">  190</span>                {</div>
-<div class="line"><span class="lineno">  191</span>                    lines.Add(<span class="keywordtype">string</span>.Empty);</div>
-<div class="line"><span class="lineno">  192</span>                }</div>
-<div class="line"><span class="lineno">  193</span> </div>
-<div class="line"><span class="lineno">  194</span>                lines.Add($<span class="stringliteral">&quot;{group.Key}:&quot;</span>);</div>
-<div class="line"><span class="lineno">  195</span>                <span class="keywordflow">foreach</span> (var table <span class="keywordflow">in</span> group.OrderBy(t =&gt; t.Number ?? <span class="keywordtype">int</span>.MaxValue).ThenBy(t =&gt; t.Label ?? <span class="keywordtype">string</span>.Empty, StringComparer.OrdinalIgnoreCase))</div>
-<div class="line"><span class="lineno">  196</span>                {</div>
-<div class="line"><span class="lineno">  197</span>                    <span class="keywordtype">string</span> idText = FormatTableIdentifier(table);</div>
-<div class="line"><span class="lineno">  198</span>                    lines.Add($<span class="stringliteral">&quot;- {idText}&quot;</span>);</div>
-<div class="line"><span class="lineno">  199</span>                }</div>
-<div class="line"><span class="lineno">  200</span>            }</div>
-<div class="line"><span class="lineno">  201</span> </div>
-<div class="line"><span class="lineno">  202</span>            <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Join(Environment.NewLine, lines);</div>
-<div class="line"><span class="lineno">  203</span>        }</div>
+<p>Builds a multiline tooltip grouped by displayed zone, with hidden or missing zones sorted last under <code>No Zone</code>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tables</td><td>The tables assigned to the reservation.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The grouped table identifiers, or <code>null</code> when no tables are assigned.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00199">199</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  199</span>                                                                       {</div>
+<div class="line"><span class="lineno">  200</span>            var list = tables.ToList();</div>
+<div class="line"><span class="lineno">  201</span>            <span class="keywordflow">if</span> (list.Count == 0) {</div>
+<div class="line"><span class="lineno">  202</span>                <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">  203</span>            }</div>
+<div class="line"><span class="lineno">  204</span> </div>
+<div class="line"><span class="lineno">  205</span>            var grouped = list</div>
+<div class="line"><span class="lineno">  206</span>                .GroupBy(t =&gt; !_configuration.TableZoneVisible || <span class="keywordtype">string</span>.IsNullOrWhiteSpace(t.Zone) ? <span class="stringliteral">&quot;No Zone&quot;</span> : t.Zone.Trim())</div>
+<div class="line"><span class="lineno">  207</span>                .OrderBy(g =&gt; g.Key.Equals(<span class="stringliteral">&quot;No Zone&quot;</span>, StringComparison.OrdinalIgnoreCase) ? 1 : 0)</div>
+<div class="line"><span class="lineno">  208</span>                .ThenBy(g =&gt; g.Key, StringComparer.OrdinalIgnoreCase);</div>
+<div class="line"><span class="lineno">  209</span> </div>
+<div class="line"><span class="lineno">  210</span>            var lines = <span class="keyword">new</span> List&lt;string&gt;();</div>
+<div class="line"><span class="lineno">  211</span>            <span class="keywordflow">foreach</span> (var group <span class="keywordflow">in</span> grouped) {</div>
+<div class="line"><span class="lineno">  212</span>                <span class="keywordflow">if</span> (lines.Count &gt; 0) {</div>
+<div class="line"><span class="lineno">  213</span>                    lines.Add(<span class="keywordtype">string</span>.Empty);</div>
+<div class="line"><span class="lineno">  214</span>                }</div>
+<div class="line"><span class="lineno">  215</span> </div>
+<div class="line"><span class="lineno">  216</span>                lines.Add($<span class="stringliteral">&quot;{group.Key}:&quot;</span>);</div>
+<div class="line"><span class="lineno">  217</span>                <span class="keywordflow">foreach</span> (var table <span class="keywordflow">in</span> group.OrderBy(t =&gt; t.Number ?? <span class="keywordtype">int</span>.MaxValue).ThenBy(t =&gt; t.Label ?? <span class="keywordtype">string</span>.Empty, StringComparer.OrdinalIgnoreCase)) {</div>
+<div class="line"><span class="lineno">  218</span>                    <span class="keywordtype">string</span> idText = FormatTableIdentifier(table);</div>
+<div class="line"><span class="lineno">  219</span>                    lines.Add($<span class="stringliteral">&quot;- {idText}&quot;</span>);</div>
+<div class="line"><span class="lineno">  220</span>                }</div>
+<div class="line"><span class="lineno">  221</span>            }</div>
+<div class="line"><span class="lineno">  222</span> </div>
+<div class="line"><span class="lineno">  223</span>            <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Join(Environment.NewLine, lines);</div>
+<div class="line"><span class="lineno">  224</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -803,10 +886,10 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00058">58</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   59</span>        {</div>
-<div class="line"><span class="lineno">   60</span>            <span class="keywordflow">return</span> Window.GetWindow(<span class="keyword">this</span>) as MainWindow;</div>
-<div class="line"><span class="lineno">   61</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00066">66</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   66</span>                                            {</div>
+<div class="line"><span class="lineno">   67</span>            <span class="keywordflow">return</span> Window.GetWindow(<span class="keyword">this</span>) as MainWindow;</div>
+<div class="line"><span class="lineno">   68</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -833,20 +916,29 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00129">129</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  130</span>        {</div>
-<div class="line"><span class="lineno">  131</span>            <span class="keywordtype">bool</span> hasDate = criteria.Date.Exact.HasValue || criteria.Date.From.HasValue || criteria.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#af8e6258c426ef6f4890ea90c928a59ca">Date</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g.html#a478f440ca3e04fe8ef7fef6ccd2f6951">To</a>.HasValue;</div>
-<div class="line"><span class="lineno">  132</span>            <span class="keywordtype">bool</span> hasTime = criteria.Time.Exact.HasValue || criteria.Time.From.HasValue || criteria.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#a16f213162ba9ea0c83d62cf281a40263">Time</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g.html#a478f440ca3e04fe8ef7fef6ccd2f6951">To</a>.HasValue;</div>
-<div class="line"><span class="lineno">  133</span>            <span class="keywordtype">bool</span> hasGuests = criteria.Guests.Exact.HasValue || criteria.Guests.From.HasValue || criteria.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#ab4b5897dfa62ff0b48ccdc6e59ad0dc9">Guests</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g.html#a478f440ca3e04fe8ef7fef6ccd2f6951">To</a>.HasValue;</div>
-<div class="line"><span class="lineno">  134</span>            <span class="keywordtype">bool</span> hasZones = criteria.Zones.Count &gt; 0;</div>
-<div class="line"><span class="lineno">  135</span>            <span class="keywordtype">bool</span> hasTables = criteria.TableIds.Count &gt; 0;</div>
-<div class="line"><span class="lineno">  136</span> </div>
-<div class="line"><span class="lineno">  137</span>            <span class="keywordflow">return</span> hasDate || hasTime || hasGuests || hasZones || hasTables;</div>
-<div class="line"><span class="lineno">  138</span>        }</div>
-<div class="ttc" id="aclassRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria_html_a16f213162ba9ea0c83d62cf281a40263"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#a16f213162ba9ea0c83d62cf281a40263">RestaurantReservationSystem.Application.DTOs.ReservationFilterCriteria.Time</a></div><div class="ttdeci">ValueFilter&lt; TimeOnly &gt; Time</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00023">ReservationFilterCriteria.cs:23</a></div></div>
-<div class="ttc" id="aclassRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria_html_ab4b5897dfa62ff0b48ccdc6e59ad0dc9"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#ab4b5897dfa62ff0b48ccdc6e59ad0dc9">RestaurantReservationSystem.Application.DTOs.ReservationFilterCriteria.Guests</a></div><div class="ttdeci">ValueFilter&lt; int &gt; Guests</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00021">ReservationFilterCriteria.cs:21</a></div></div>
-<div class="ttc" id="aclassRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria_html_af8e6258c426ef6f4890ea90c928a59ca"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#af8e6258c426ef6f4890ea90c928a59ca">RestaurantReservationSystem.Application.DTOs.ReservationFilterCriteria.Date</a></div><div class="ttdeci">ValueFilter&lt; DateOnly &gt; Date</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00022">ReservationFilterCriteria.cs:22</a></div></div>
-<div class="ttc" id="aclassRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g_html_a478f440ca3e04fe8ef7fef6ccd2f6951"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g.html#a478f440ca3e04fe8ef7fef6ccd2f6951">RestaurantReservationSystem.Application.DTOs.ValueFilter-1-g.To</a></div><div class="ttdeci">T? To</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00016">ReservationFilterCriteria.cs:16</a></div></div>
+<p>Checks whether any date, time, or guest value or bound is populated, or any zone or table is selected. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">criteria</td><td>The criteria to inspect.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True when a non-search criterion has a value or selection.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00144">144</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  144</span>                                                                                    {</div>
+<div class="line"><span class="lineno">  145</span>            <span class="keywordtype">bool</span> hasDate = criteria.Date.Exact.HasValue || criteria.Date.From.HasValue || criteria.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#af8e6258c426ef6f4890ea90c928a59ca">Date</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g.html#a478f440ca3e04fe8ef7fef6ccd2f6951">To</a>.HasValue;</div>
+<div class="line"><span class="lineno">  146</span>            <span class="keywordtype">bool</span> hasTime = criteria.Time.Exact.HasValue || criteria.Time.From.HasValue || criteria.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#a16f213162ba9ea0c83d62cf281a40263">Time</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g.html#a478f440ca3e04fe8ef7fef6ccd2f6951">To</a>.HasValue;</div>
+<div class="line"><span class="lineno">  147</span>            <span class="keywordtype">bool</span> hasGuests = criteria.Guests.Exact.HasValue || criteria.Guests.From.HasValue || criteria.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#ab4b5897dfa62ff0b48ccdc6e59ad0dc9">Guests</a>.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g.html#a478f440ca3e04fe8ef7fef6ccd2f6951">To</a>.HasValue;</div>
+<div class="line"><span class="lineno">  148</span>            <span class="keywordtype">bool</span> hasZones = criteria.Zones.Count &gt; 0;</div>
+<div class="line"><span class="lineno">  149</span>            <span class="keywordtype">bool</span> hasTables = criteria.TableIds.Count &gt; 0;</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>            <span class="keywordflow">return</span> hasDate || hasTime || hasGuests || hasZones || hasTables;</div>
+<div class="line"><span class="lineno">  152</span>        }</div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria_html_a16f213162ba9ea0c83d62cf281a40263"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#a16f213162ba9ea0c83d62cf281a40263">RestaurantReservationSystem.Application.DTOs.ReservationFilterCriteria.Time</a></div><div class="ttdeci">ValueFilter&lt; TimeOnly &gt; Time</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00037">ReservationFilterCriteria.cs:37</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria_html_ab4b5897dfa62ff0b48ccdc6e59ad0dc9"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#ab4b5897dfa62ff0b48ccdc6e59ad0dc9">RestaurantReservationSystem.Application.DTOs.ReservationFilterCriteria.Guests</a></div><div class="ttdeci">ValueFilter&lt; int &gt; Guests</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00035">ReservationFilterCriteria.cs:35</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria_html_af8e6258c426ef6f4890ea90c928a59ca"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ReservationFilterCriteria.html#af8e6258c426ef6f4890ea90c928a59ca">RestaurantReservationSystem.Application.DTOs.ReservationFilterCriteria.Date</a></div><div class="ttdeci">ValueFilter&lt; DateOnly &gt; Date</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00036">ReservationFilterCriteria.cs:36</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g_html_a478f440ca3e04fe8ef7fef6ccd2f6951"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Application_1_1DTOs_1_1ValueFilter-1-g.html#a478f440ca3e04fe8ef7fef6ccd2f6951">RestaurantReservationSystem.Application.DTOs.ValueFilter-1-g.To</a></div><div class="ttdeci">T? To</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00027">ReservationFilterCriteria.cs:27</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -873,24 +965,32 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00063">63</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   64</span>        {</div>
-<div class="line"><span class="lineno">   65</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">   66</span> </div>
-<div class="line"><span class="lineno">   67</span>            var configurationService = scope.ServiceProvider.GetRequiredService&lt;IConfigurationService&gt;();</div>
-<div class="line"><span class="lineno">   68</span>            var configuration = await configurationService.GetAsync();</div>
-<div class="line"><span class="lineno">   69</span> </div>
-<div class="line"><span class="lineno">   70</span>            <span class="keywordflow">if</span> (configuration is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">   71</span>            {</div>
-<div class="line"><span class="lineno">   72</span>                <span class="keywordflow">throw</span> <span class="keyword">new</span> InvalidOperationException(<span class="stringliteral">&quot;Initial configuration does not exist.&quot;</span>);</div>
-<div class="line"><span class="lineno">   73</span>            }</div>
-<div class="line"><span class="lineno">   74</span> </div>
-<div class="line"><span class="lineno">   75</span>            _configuration = configuration;</div>
-<div class="line"><span class="lineno">   76</span> </div>
-<div class="line"><span class="lineno">   77</span>            ReservationsDataGrid.Columns[2].Visibility = configuration.FirstNameVisible ? Visibility.Visible : Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   78</span>            ReservationsDataGrid.Columns[3].Visibility = configuration.LastNameVisible ? Visibility.Visible : Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   79</span>            ReservationsDataGrid.Columns[4].Visibility = configuration.PhoneNumberVisible ? Visibility.Visible : Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   80</span>        }</div>
+<p>Loads field configuration and applies customer column visibility. </p>
+<dl class="section return"><dt>Returns</dt><dd>A task that completes after the configuration is applied.</dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">InvalidOperationException</td><td>The initial configuration is unavailable.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00075">75</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   75</span>                                                    {</div>
+<div class="line"><span class="lineno">   76</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">   77</span> </div>
+<div class="line"><span class="lineno">   78</span>            var configurationService = scope.ServiceProvider.GetRequiredService&lt;IConfigurationService&gt;();</div>
+<div class="line"><span class="lineno">   79</span>            var configuration = await configurationService.GetAsync();</div>
+<div class="line"><span class="lineno">   80</span> </div>
+<div class="line"><span class="lineno">   81</span>            <span class="keywordflow">if</span> (configuration is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">   82</span>                <span class="keywordflow">throw</span> <span class="keyword">new</span> InvalidOperationException(<span class="stringliteral">&quot;Initial configuration does not exist.&quot;</span>);</div>
+<div class="line"><span class="lineno">   83</span>            }</div>
+<div class="line"><span class="lineno">   84</span> </div>
+<div class="line"><span class="lineno">   85</span>            _configuration = configuration;</div>
+<div class="line"><span class="lineno">   86</span> </div>
+<div class="line"><span class="lineno">   87</span>            ReservationsDataGrid.Columns[2].Visibility = configuration.FirstNameVisible ? Visibility.Visible : Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">   88</span>            ReservationsDataGrid.Columns[3].Visibility = configuration.LastNameVisible ? Visibility.Visible : Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">   89</span>            ReservationsDataGrid.Columns[4].Visibility = configuration.PhoneNumberVisible ? Visibility.Visible : Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">   90</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -917,52 +1017,57 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00082">82</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   83</span>        {</div>
-<div class="line"><span class="lineno">   84</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">   85</span>            var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
-<div class="line"><span class="lineno">   86</span> </div>
-<div class="line"><span class="lineno">   87</span>            var result = await reservationService.GetFilteredAsync(_activeCriteria);</div>
-<div class="line"><span class="lineno">   88</span>            <span class="keywordflow">if</span> (!result.IsSuccess || result.Data is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">   89</span>            {</div>
-<div class="line"><span class="lineno">   90</span>                MessageBox.Show(</div>
-<div class="line"><span class="lineno">   91</span>                    result.Message ?? <span class="stringliteral">&quot;Failed to load reservations.&quot;</span>,</div>
-<div class="line"><span class="lineno">   92</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">   93</span>                    MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">   94</span>                    MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">   95</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   96</span>            }</div>
-<div class="line"><span class="lineno">   97</span> </div>
-<div class="line"><span class="lineno">   98</span>            <span class="keywordtype">bool</span> hasSearchOrFilters = !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(_activeCriteria.SearchText) || HasNonSearchFilters(_activeCriteria);</div>
-<div class="line"><span class="lineno">   99</span>            ReservationsDataGrid.EmptyMessage = hasSearchOrFilters</div>
-<div class="line"><span class="lineno">  100</span>                ? <span class="stringliteral">&quot;No matching reservations.&quot;</span></div>
-<div class="line"><span class="lineno">  101</span>                : <span class="stringliteral">&quot;No reservations yet.&quot;</span>;</div>
-<div class="line"><span class="lineno">  102</span> </div>
-<div class="line"><span class="lineno">  103</span>            var rows = result.Data</div>
-<div class="line"><span class="lineno">  104</span>                .Select(r =&gt; <span class="keyword">new</span> ReservationRowItem</div>
-<div class="line"><span class="lineno">  105</span>                {</div>
-<div class="line"><span class="lineno">  106</span>                    Source = r,</div>
-<div class="line"><span class="lineno">  107</span>                    PhoneDisplay = FormatPhoneNumber(r.PhoneNumber),</div>
-<div class="line"><span class="lineno">  108</span>                    TablesDisplay = FormatTables(r.Tables),</div>
-<div class="line"><span class="lineno">  109</span>                    TablesTooltip = FormatTablesTooltip(r.Tables),</div>
-<div class="line"><span class="lineno">  110</span>                    NoteDisplay = FormatSingleLineNote(r.Note)</div>
-<div class="line"><span class="lineno">  111</span>                })</div>
-<div class="line"><span class="lineno">  112</span>                .ToList();</div>
-<div class="line"><span class="lineno">  113</span> </div>
-<div class="line"><span class="lineno">  114</span>            ReservationsDataGrid.ItemsSource = rows;</div>
+<p>Queries the reservation service with the active criteria, replaces the formatted grid rows, and refreshes the empty state and actions. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">selectReservationId</td><td>The identifier to select and scroll to if the returned rows contain it.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A task that completes after the grid is refreshed or the service failure is reported.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00097">97</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   97</span>                                                                                {</div>
+<div class="line"><span class="lineno">   98</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">   99</span>            var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
+<div class="line"><span class="lineno">  100</span> </div>
+<div class="line"><span class="lineno">  101</span>            var result = await reservationService.GetFilteredAsync(_activeCriteria);</div>
+<div class="line"><span class="lineno">  102</span>            <span class="keywordflow">if</span> (!result.IsSuccess || result.Data is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  103</span>                MessageBox.Show(</div>
+<div class="line"><span class="lineno">  104</span>                    result.Message ?? <span class="stringliteral">&quot;Failed to load reservations.&quot;</span>,</div>
+<div class="line"><span class="lineno">  105</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  106</span>                    MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  107</span>                    MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  108</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  109</span>            }</div>
+<div class="line"><span class="lineno">  110</span> </div>
+<div class="line"><span class="lineno">  111</span>            <span class="keywordtype">bool</span> hasSearchOrFilters = !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(_activeCriteria.SearchText) || HasNonSearchFilters(_activeCriteria);</div>
+<div class="line"><span class="lineno">  112</span>            ReservationsDataGrid.EmptyMessage = hasSearchOrFilters</div>
+<div class="line"><span class="lineno">  113</span>                ? <span class="stringliteral">&quot;No matching reservations.&quot;</span></div>
+<div class="line"><span class="lineno">  114</span>                : <span class="stringliteral">&quot;No reservations yet.&quot;</span>;</div>
 <div class="line"><span class="lineno">  115</span> </div>
-<div class="line"><span class="lineno">  116</span>            <span class="keywordflow">if</span> (selectReservationId.HasValue)</div>
-<div class="line"><span class="lineno">  117</span>            {</div>
-<div class="line"><span class="lineno">  118</span>                var targetRow = rows.FirstOrDefault(r =&gt; r.Id == selectReservationId.Value);</div>
-<div class="line"><span class="lineno">  119</span>                <span class="keywordflow">if</span> (targetRow is not <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  120</span>                {</div>
-<div class="line"><span class="lineno">  121</span>                    ReservationsDataGrid.SelectedItem = targetRow;</div>
-<div class="line"><span class="lineno">  122</span>                    ReservationsDataGrid.ScrollIntoView(targetRow);</div>
-<div class="line"><span class="lineno">  123</span>                }</div>
-<div class="line"><span class="lineno">  124</span>            }</div>
+<div class="line"><span class="lineno">  116</span>            var rows = result.Data</div>
+<div class="line"><span class="lineno">  117</span>                .Select(r =&gt; <span class="keyword">new</span> ReservationRowItem {</div>
+<div class="line"><span class="lineno">  118</span>                    Source = r,</div>
+<div class="line"><span class="lineno">  119</span>                    PhoneDisplay = FormatPhoneNumber(r.PhoneNumber),</div>
+<div class="line"><span class="lineno">  120</span>                    TablesDisplay = FormatTables(r.Tables),</div>
+<div class="line"><span class="lineno">  121</span>                    TablesTooltip = FormatTablesTooltip(r.Tables),</div>
+<div class="line"><span class="lineno">  122</span>                    NoteDisplay = FormatSingleLineNote(r.Note)</div>
+<div class="line"><span class="lineno">  123</span>                })</div>
+<div class="line"><span class="lineno">  124</span>                .ToList();</div>
 <div class="line"><span class="lineno">  125</span> </div>
-<div class="line"><span class="lineno">  126</span>            UpdateActionButtonsState();</div>
-<div class="line"><span class="lineno">  127</span>        }</div>
+<div class="line"><span class="lineno">  126</span>            ReservationsDataGrid.ItemsSource = rows;</div>
+<div class="line"><span class="lineno">  127</span> </div>
+<div class="line"><span class="lineno">  128</span>            <span class="keywordflow">if</span> (selectReservationId.HasValue) {</div>
+<div class="line"><span class="lineno">  129</span>                var targetRow = rows.FirstOrDefault(r =&gt; r.Id == selectReservationId.Value);</div>
+<div class="line"><span class="lineno">  130</span>                <span class="keywordflow">if</span> (targetRow is not <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  131</span>                    ReservationsDataGrid.SelectedItem = targetRow;</div>
+<div class="line"><span class="lineno">  132</span>                    ReservationsDataGrid.ScrollIntoView(targetRow);</div>
+<div class="line"><span class="lineno">  133</span>                }</div>
+<div class="line"><span class="lineno">  134</span>            }</div>
+<div class="line"><span class="lineno">  135</span> </div>
+<div class="line"><span class="lineno">  136</span>            UpdateActionButtonsState();</div>
+<div class="line"><span class="lineno">  137</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -993,16 +1098,24 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00320">320</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  321</span>        {</div>
-<div class="line"><span class="lineno">  322</span>            <span class="keywordflow">if</span> (!SearchBox.IsKeyboardFocusWithin)</div>
-<div class="line"><span class="lineno">  323</span>            {</div>
-<div class="line"><span class="lineno">  324</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  325</span>            }</div>
-<div class="line"><span class="lineno">  326</span> </div>
-<div class="line"><span class="lineno">  327</span>            FocusManager.SetFocusedElement(FocusManager.GetFocusScope(SearchBox), <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno">  328</span>            Keyboard.ClearFocus();</div>
-<div class="line"><span class="lineno">  329</span>        }</div>
+<p>Clears keyboard and focus-scope focus when the reservation search box currently has keyboard focus. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The source of the event.</td></tr>
+    <tr><td class="paramname">e</td><td>The event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00356">356</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  356</span>                                                                               {</div>
+<div class="line"><span class="lineno">  357</span>            <span class="keywordflow">if</span> (!SearchBox.IsKeyboardFocusWithin) {</div>
+<div class="line"><span class="lineno">  358</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  359</span>            }</div>
+<div class="line"><span class="lineno">  360</span> </div>
+<div class="line"><span class="lineno">  361</span>            FocusManager.SetFocusedElement(FocusManager.GetFocusScope(SearchBox), <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno">  362</span>            Keyboard.ClearFocus();</div>
+<div class="line"><span class="lineno">  363</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1038,64 +1151,65 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00455">455</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  456</span>        {</div>
-<div class="line"><span class="lineno">  457</span>            var dialog = <span class="keyword">new</span> AddEditReservationDialog(isEditMode: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  458</span>            dialog.ApplyConfiguration(_configuration);</div>
-<div class="line"><span class="lineno">  459</span>            dialog.LoadReservation(reservation);</div>
-<div class="line"><span class="lineno">  460</span> </div>
-<div class="line"><span class="lineno">  461</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  462</span> </div>
-<div class="line"><span class="lineno">  463</span>            dialog.SaveRequested += async (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  464</span>            {</div>
-<div class="line"><span class="lineno">  465</span>                <span class="keywordflow">if</span> (!dialog.ValidateForm(out var updatedReservation) || updatedReservation is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  466</span>                {</div>
-<div class="line"><span class="lineno">  467</span>                    <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  468</span>                }</div>
-<div class="line"><span class="lineno">  469</span> </div>
-<div class="line"><span class="lineno">  470</span>                updatedReservation.Status = unlockCancelledOrNoShow</div>
-<div class="line"><span class="lineno">  471</span>                    ? ReservationStatus.Expected</div>
-<div class="line"><span class="lineno">  472</span>                    : reservation.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html#a8bc6a9ff93fa733019818d5ae862b7bb">Status</a>;</div>
-<div class="line"><span class="lineno">  473</span> </div>
-<div class="line"><span class="lineno">  474</span>                <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  475</span>                {</div>
-<div class="line"><span class="lineno">  476</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">  477</span>                    var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
-<div class="line"><span class="lineno">  478</span> </div>
-<div class="line"><span class="lineno">  479</span>                    var result = await reservationService.UpdateAsync(updatedReservation, unlockCancelledOrNoShow);</div>
-<div class="line"><span class="lineno">  480</span>                    <span class="keywordflow">if</span> (!result.IsSuccess)</div>
-<div class="line"><span class="lineno">  481</span>                    {</div>
-<div class="line"><span class="lineno">  482</span>                        <span class="keywordflow">if</span> (result.ValidationErrors.Count &gt; 0)</div>
-<div class="line"><span class="lineno">  483</span>                        {</div>
-<div class="line"><span class="lineno">  484</span>                            dialog.ApplyValidationErrors(result.ValidationErrors);</div>
-<div class="line"><span class="lineno">  485</span>                        }</div>
-<div class="line"><span class="lineno">  486</span>                        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  487</span>                        {</div>
-<div class="line"><span class="lineno">  488</span>                            MessageBox.Show(</div>
-<div class="line"><span class="lineno">  489</span>                                result.Message ?? <span class="stringliteral">&quot;Failed to update reservation.&quot;</span>,</div>
-<div class="line"><span class="lineno">  490</span>                                <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  491</span>                                MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  492</span>                                MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  493</span>                        }</div>
-<div class="line"><span class="lineno">  494</span>                        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  495</span>                    }</div>
-<div class="line"><span class="lineno">  496</span> </div>
-<div class="line"><span class="lineno">  497</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  498</span>                    await LoadReservationsAsync(updatedReservation.Id);</div>
-<div class="line"><span class="lineno">  499</span>                }</div>
-<div class="line"><span class="lineno">  500</span>                <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  501</span>                {</div>
-<div class="line"><span class="lineno">  502</span>                    MessageBox.Show(</div>
-<div class="line"><span class="lineno">  503</span>                        $<span class="stringliteral">&quot;An unexpected error occurred while updating the reservation.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">  504</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  505</span>                        MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  506</span>                        MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  507</span>                }</div>
-<div class="line"><span class="lineno">  508</span>            };</div>
-<div class="line"><span class="lineno">  509</span> </div>
-<div class="line"><span class="lineno">  510</span>            mainWindow.DialogHost.Show(dialog);</div>
-<div class="line"><span class="lineno">  511</span>        }</div>
-<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation_html_a8bc6a9ff93fa733019818d5ae862b7bb"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html#a8bc6a9ff93fa733019818d5ae862b7bb">RestaurantReservationSystem.Core.Models.Reservation.Status</a></div><div class="ttdeci">ReservationStatus Status</div><div class="ttdef"><b>Definition</b> <a href="Reservation_8cs_source.html#l00017">Reservation.cs:17</a></div></div>
+<p>Loads a reservation into the editor and routes valid submissions to the update service. Shows service validation errors in the dialog and refreshes the selected row after a successful update. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mainWindow</td><td>The window whose dialog host displays the editor.</td></tr>
+    <tr><td class="paramname">reservation</td><td>The current reservation details to edit.</td></tr>
+    <tr><td class="paramname">unlockCancelledOrNoShow</td><td>Whether the user confirmed reopening the reservation on save.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00487">487</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  487</span>                                                                                                                             {</div>
+<div class="line"><span class="lineno">  488</span>            var dialog = <span class="keyword">new</span> AddEditReservationDialog(isEditMode: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  489</span>            dialog.ApplyConfiguration(_configuration);</div>
+<div class="line"><span class="lineno">  490</span>            dialog.LoadReservation(reservation);</div>
+<div class="line"><span class="lineno">  491</span> </div>
+<div class="line"><span class="lineno">  492</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  493</span> </div>
+<div class="line"><span class="lineno">  494</span>            dialog.SaveRequested += async (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  495</span>                <span class="keywordflow">if</span> (!dialog.ValidateForm(out var updatedReservation) || updatedReservation is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  496</span>                    <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  497</span>                }</div>
+<div class="line"><span class="lineno">  498</span> </div>
+<div class="line"><span class="lineno">  499</span>                updatedReservation.Status = unlockCancelledOrNoShow</div>
+<div class="line"><span class="lineno">  500</span>                    ? ReservationStatus.Expected</div>
+<div class="line"><span class="lineno">  501</span>                    : reservation.<a class="code hl_property" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html#a8bc6a9ff93fa733019818d5ae862b7bb">Status</a>;</div>
+<div class="line"><span class="lineno">  502</span> </div>
+<div class="line"><span class="lineno">  503</span>                <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  504</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">  505</span>                    var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
+<div class="line"><span class="lineno">  506</span> </div>
+<div class="line"><span class="lineno">  507</span>                    var result = await reservationService.UpdateAsync(updatedReservation, unlockCancelledOrNoShow);</div>
+<div class="line"><span class="lineno">  508</span>                    <span class="keywordflow">if</span> (!result.IsSuccess) {</div>
+<div class="line"><span class="lineno">  509</span>                        <span class="keywordflow">if</span> (result.ValidationErrors.Count &gt; 0) {</div>
+<div class="line"><span class="lineno">  510</span>                            dialog.ApplyValidationErrors(result.ValidationErrors);</div>
+<div class="line"><span class="lineno">  511</span>                        } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  512</span>                            MessageBox.Show(</div>
+<div class="line"><span class="lineno">  513</span>                                result.Message ?? <span class="stringliteral">&quot;Failed to update reservation.&quot;</span>,</div>
+<div class="line"><span class="lineno">  514</span>                                <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  515</span>                                MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  516</span>                                MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  517</span>                        }</div>
+<div class="line"><span class="lineno">  518</span>                        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  519</span>                    }</div>
+<div class="line"><span class="lineno">  520</span> </div>
+<div class="line"><span class="lineno">  521</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  522</span>                    await LoadReservationsAsync(updatedReservation.Id);</div>
+<div class="line"><span class="lineno">  523</span>                } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">  524</span>                    MessageBox.Show(</div>
+<div class="line"><span class="lineno">  525</span>                        $<span class="stringliteral">&quot;An unexpected error occurred while updating the reservation.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">  526</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  527</span>                        MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  528</span>                        MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  529</span>                }</div>
+<div class="line"><span class="lineno">  530</span>            };</div>
+<div class="line"><span class="lineno">  531</span> </div>
+<div class="line"><span class="lineno">  532</span>            mainWindow.DialogHost.Show(dialog);</div>
+<div class="line"><span class="lineno">  533</span>        }</div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation_html_a8bc6a9ff93fa733019818d5ae862b7bb"><div class="ttname"><a href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html#a8bc6a9ff93fa733019818d5ae862b7bb">RestaurantReservationSystem.Core.Models.Reservation.Status</a></div><div class="ttdeci">ReservationStatus Status</div><div class="ttdef"><b>Definition</b> <a href="Reservation_8cs_source.html#l00022">Reservation.cs:22</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1126,19 +1240,26 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00306">306</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  307</span>        {</div>
-<div class="line"><span class="lineno">  308</span>            <span class="keywordflow">if</span> (e.OriginalSource is DependencyObject dep)</div>
-<div class="line"><span class="lineno">  309</span>            {</div>
-<div class="line"><span class="lineno">  310</span>                var row = FindVisualParent&lt;DataGridRow&gt;(dep);</div>
-<div class="line"><span class="lineno">  311</span>                <span class="keywordflow">if</span> (row is not <span class="keyword">null</span> &amp;&amp; row.IsSelected)</div>
-<div class="line"><span class="lineno">  312</span>                {</div>
-<div class="line"><span class="lineno">  313</span>                    e.Handled = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  314</span>                    ReservationsDataGrid.SelectedItem = <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno">  315</span>                    UpdateActionButtonsState();</div>
-<div class="line"><span class="lineno">  316</span>                }</div>
-<div class="line"><span class="lineno">  317</span>            }</div>
-<div class="line"><span class="lineno">  318</span>        }</div>
+<p>Clears the selection and updates the available actions when the user clicks the selected row again. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The grid receiving the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The mouse event data used to locate the clicked element.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00340">340</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  340</span>                                                                                                            {</div>
+<div class="line"><span class="lineno">  341</span>            <span class="keywordflow">if</span> (e.OriginalSource is DependencyObject dep) {</div>
+<div class="line"><span class="lineno">  342</span>                var row = FindVisualParent&lt;DataGridRow&gt;(dep);</div>
+<div class="line"><span class="lineno">  343</span>                <span class="keywordflow">if</span> (row is not <span class="keyword">null</span> &amp;&amp; row.IsSelected) {</div>
+<div class="line"><span class="lineno">  344</span>                    e.Handled = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  345</span>                    ReservationsDataGrid.SelectedItem = <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">  346</span>                    UpdateActionButtonsState();</div>
+<div class="line"><span class="lineno">  347</span>                }</div>
+<div class="line"><span class="lineno">  348</span>            }</div>
+<div class="line"><span class="lineno">  349</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1169,10 +1290,10 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00301">301</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  302</span>        {</div>
-<div class="line"><span class="lineno">  303</span>            UpdateActionButtonsState();</div>
-<div class="line"><span class="lineno">  304</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00331">331</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  331</span>                                                                                                       {</div>
+<div class="line"><span class="lineno">  332</span>            UpdateActionButtonsState();</div>
+<div class="line"><span class="lineno">  333</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1203,24 +1324,30 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00247">247</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  248</span>        {</div>
-<div class="line"><span class="lineno">  249</span>            Loaded -= ReservationsView_Loaded;</div>
-<div class="line"><span class="lineno">  250</span> </div>
-<div class="line"><span class="lineno">  251</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  252</span>            {</div>
-<div class="line"><span class="lineno">  253</span>                await LoadConfigurationAsync();</div>
-<div class="line"><span class="lineno">  254</span>                await LoadReservationsAsync();</div>
-<div class="line"><span class="lineno">  255</span>            }</div>
-<div class="line"><span class="lineno">  256</span>            <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  257</span>            {</div>
-<div class="line"><span class="lineno">  258</span>                MessageBox.Show(</div>
-<div class="line"><span class="lineno">  259</span>                    $<span class="stringliteral">&quot;Failed to load reservations.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">  260</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  261</span>                    MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  262</span>                    MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  263</span>            }</div>
-<div class="line"><span class="lineno">  264</span>        }</div>
+<p>Loads configuration and reservations on the first load and reports initialization errors. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The source of the event.</td></tr>
+    <tr><td class="paramname">e</td><td>The event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00282">282</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  282</span>                                                                                     {</div>
+<div class="line"><span class="lineno">  283</span>            Loaded -= ReservationsView_Loaded;</div>
+<div class="line"><span class="lineno">  284</span> </div>
+<div class="line"><span class="lineno">  285</span>            <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  286</span>                await LoadConfigurationAsync();</div>
+<div class="line"><span class="lineno">  287</span>                await LoadReservationsAsync();</div>
+<div class="line"><span class="lineno">  288</span>            } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">  289</span>                MessageBox.Show(</div>
+<div class="line"><span class="lineno">  290</span>                    $<span class="stringliteral">&quot;Failed to load reservations.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">  291</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  292</span>                    MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  293</span>                    MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  294</span>            }</div>
+<div class="line"><span class="lineno">  295</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1251,40 +1378,44 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00266">266</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  267</span>        {</div>
-<div class="line"><span class="lineno">  268</span>            <span class="keywordflow">if</span> (!IsLoaded)</div>
-<div class="line"><span class="lineno">  269</span>            {</div>
-<div class="line"><span class="lineno">  270</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  271</span>            }</div>
-<div class="line"><span class="lineno">  272</span> </div>
-<div class="line"><span class="lineno">  273</span>            <span class="keywordtype">string</span>? searchText = <span class="keywordtype">string</span>.IsNullOrWhiteSpace(SearchBox.Text) ? null : SearchBox.Text;</div>
-<div class="line"><span class="lineno">  274</span> </div>
-<div class="line"><span class="lineno">  275</span>            _activeCriteria = <span class="keyword">new</span> ReservationFilterCriteria</div>
-<div class="line"><span class="lineno">  276</span>            {</div>
-<div class="line"><span class="lineno">  277</span>                SearchText = searchText,</div>
-<div class="line"><span class="lineno">  278</span>                Date = _activeCriteria.Date,</div>
-<div class="line"><span class="lineno">  279</span>                Time = _activeCriteria.Time,</div>
-<div class="line"><span class="lineno">  280</span>                Guests = _activeCriteria.Guests,</div>
-<div class="line"><span class="lineno">  281</span>                Zones = _activeCriteria.Zones,</div>
-<div class="line"><span class="lineno">  282</span>                ZoneMatchMode = _activeCriteria.ZoneMatchMode,</div>
-<div class="line"><span class="lineno">  283</span>                TableIds = _activeCriteria.TableIds,</div>
-<div class="line"><span class="lineno">  284</span>                TableMatchMode = _activeCriteria.TableMatchMode</div>
-<div class="line"><span class="lineno">  285</span>            };</div>
-<div class="line"><span class="lineno">  286</span> </div>
-<div class="line"><span class="lineno">  287</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  288</span>            {</div>
-<div class="line"><span class="lineno">  289</span>                await LoadReservationsAsync();</div>
-<div class="line"><span class="lineno">  290</span>            }</div>
-<div class="line"><span class="lineno">  291</span>            <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  292</span>            {</div>
-<div class="line"><span class="lineno">  293</span>                MessageBox.Show(</div>
-<div class="line"><span class="lineno">  294</span>                    $<span class="stringliteral">&quot;Failed to filter reservations.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">  295</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  296</span>                    MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  297</span>                    MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  298</span>            }</div>
-<div class="line"><span class="lineno">  299</span>        }</div>
+<p>Reloads an already loaded view with the new search text while preserving the other filter criteria. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The source of the event.</td></tr>
+    <tr><td class="paramname">e</td><td>The event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00302">302</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  302</span>                                                                                        {</div>
+<div class="line"><span class="lineno">  303</span>            <span class="keywordflow">if</span> (!IsLoaded) {</div>
+<div class="line"><span class="lineno">  304</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  305</span>            }</div>
+<div class="line"><span class="lineno">  306</span> </div>
+<div class="line"><span class="lineno">  307</span>            <span class="keywordtype">string</span>? searchText = <span class="keywordtype">string</span>.IsNullOrWhiteSpace(SearchBox.Text) ? null : SearchBox.Text;</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>            _activeCriteria = <span class="keyword">new</span> ReservationFilterCriteria {</div>
+<div class="line"><span class="lineno">  310</span>                SearchText = searchText,</div>
+<div class="line"><span class="lineno">  311</span>                Date = _activeCriteria.Date,</div>
+<div class="line"><span class="lineno">  312</span>                Time = _activeCriteria.Time,</div>
+<div class="line"><span class="lineno">  313</span>                Guests = _activeCriteria.Guests,</div>
+<div class="line"><span class="lineno">  314</span>                Zones = _activeCriteria.Zones,</div>
+<div class="line"><span class="lineno">  315</span>                ZoneMatchMode = _activeCriteria.ZoneMatchMode,</div>
+<div class="line"><span class="lineno">  316</span>                TableIds = _activeCriteria.TableIds,</div>
+<div class="line"><span class="lineno">  317</span>                TableMatchMode = _activeCriteria.TableMatchMode</div>
+<div class="line"><span class="lineno">  318</span>            };</div>
+<div class="line"><span class="lineno">  319</span> </div>
+<div class="line"><span class="lineno">  320</span>            <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  321</span>                await LoadReservationsAsync();</div>
+<div class="line"><span class="lineno">  322</span>            } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">  323</span>                MessageBox.Show(</div>
+<div class="line"><span class="lineno">  324</span>                    $<span class="stringliteral">&quot;Failed to filter reservations.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">  325</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  326</span>                    MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  327</span>                    MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  328</span>            }</div>
+<div class="line"><span class="lineno">  329</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1311,12 +1442,12 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00140">140</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  141</span>        {</div>
-<div class="line"><span class="lineno">  142</span>            <span class="keywordtype">bool</span> hasSelection = ReservationsDataGrid.SelectedItem is ReservationRowItem;</div>
-<div class="line"><span class="lineno">  143</span>            EditButton.IsEnabled = hasSelection;</div>
-<div class="line"><span class="lineno">  144</span>            DeleteButton.IsEnabled = hasSelection;</div>
-<div class="line"><span class="lineno">  145</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00154">154</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  154</span>                                                {</div>
+<div class="line"><span class="lineno">  155</span>            <span class="keywordtype">bool</span> hasSelection = ReservationsDataGrid.SelectedItem is ReservationRowItem;</div>
+<div class="line"><span class="lineno">  156</span>            EditButton.IsEnabled = hasSelection;</div>
+<div class="line"><span class="lineno">  157</span>            DeleteButton.IsEnabled = hasSelection;</div>
+<div class="line"><span class="lineno">  158</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1341,7 +1472,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00037">37</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00043">43</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1365,7 +1496,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00036">36</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00042">42</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1390,11 +1521,11 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00041">41</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   42</span>        {</div>
-<div class="line"><span class="lineno">   43</span>            <span class="keyword">get</span> =&gt; FilterButton.Tag is <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   44</span>            <span class="keyword">set</span> =&gt; FilterButton.Tag = value;</div>
-<div class="line"><span class="lineno">   45</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ReservationsView_8xaml_8cs_source.html#l00047">47</a> of file <a class="el" href="ReservationsView_8xaml_8cs_source.html">ReservationsView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   47</span>                                     {</div>
+<div class="line"><span class="lineno">   48</span>            <span class="keyword">get</span> =&gt; FilterButton.Tag is <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   49</span>            <span class="keyword">set</span> =&gt; FilterButton.Tag = value;</div>
+<div class="line"><span class="lineno">   50</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>

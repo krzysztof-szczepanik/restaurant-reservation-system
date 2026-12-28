@@ -102,27 +102,36 @@ $(function(){initNavTree('interfaceRestaurantReservationSystem_1_1Application_1_
   <div class="headertitle"><div class="title">RestaurantReservationSystem.Application.Interfaces.ITableService Interface Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Defines operations for managing reservable tables.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.Application.Interfaces.ITableService:</div>
 <div class="dyncontent">
  <div class="center">
   <img src="interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1ITableService.png" usemap="#RestaurantReservationSystem_2EApplication_2EInterfaces_2EITableService_map" alt=""/>
   <map id="RestaurantReservationSystem_2EApplication_2EInterfaces_2EITableService_map" name="RestaurantReservationSystem_2EApplication_2EInterfaces_2EITableService_map">
-<area href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1TableService.html" alt="RestaurantReservationSystem.Application.Services.TableService" shape="rect" coords="0,56,388,80"/>
+<area href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1TableService.html" title="Manages stored restaurant tables and enforces configuration-dependent validation and deletion rules." alt="RestaurantReservationSystem.Application.Services.TableService" shape="rect" coords="0,56,388,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a6dcc95a40d3dd80cefd8c556e4518521" id="r_a6dcc95a40d3dd80cefd8c556e4518521"><td class="memItemLeft">Task&lt; IReadOnlyList&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6dcc95a40d3dd80cefd8c556e4518521">GetAllAsync</a> ()</td></tr>
+<tr class="memdesc:a6dcc95a40d3dd80cefd8c556e4518521"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves all tables.  <br /></td></tr>
 <tr class="memitem:a15abf7d31e4b9418f9ba48146896be33" id="r_a15abf7d31e4b9418f9ba48146896be33"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a>?&gt;&#160;</td><td class="memItemRight"><a class="el" href="#a15abf7d31e4b9418f9ba48146896be33">GetByIdAsync</a> (int tableId)</td></tr>
+<tr class="memdesc:a15abf7d31e4b9418f9ba48146896be33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves a table by its identifier.  <br /></td></tr>
 <tr class="memitem:a1af4b201a5408f9a90902c737c3bf372" id="r_a1af4b201a5408f9a90902c737c3bf372"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a>&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1af4b201a5408f9a90902c737c3bf372">AddAsync</a> (<a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> table)</td></tr>
+<tr class="memdesc:a1af4b201a5408f9a90902c737c3bf372"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validates and adds a table under the initial configuration.  <br /></td></tr>
 <tr class="memitem:aef849c9fc264bb8d55d170c1c2aac410" id="r_aef849c9fc264bb8d55d170c1c2aac410"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a>&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aef849c9fc264bb8d55d170c1c2aac410">UpdateAsync</a> (<a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> table)</td></tr>
+<tr class="memdesc:aef849c9fc264bb8d55d170c1c2aac410"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validates and updates an existing table under the initial configuration.  <br /></td></tr>
 <tr class="memitem:a9c0e7d4d4b113201bf43c54786c7f2f4" id="r_a9c0e7d4d4b113201bf43c54786c7f2f4"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9c0e7d4d4b113201bf43c54786c7f2f4">DeleteAsync</a> (int tableId)</td></tr>
+<tr class="memdesc:a9c0e7d4d4b113201bf43c54786c7f2f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes a table if it has no associated reservations.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ITableService_8cs_source.html#l00005">5</a> of file <a class="el" href="ITableService_8cs_source.html">ITableService.cs</a>.</p>
+<div class="textblock"><p>Defines operations for managing reservable tables. </p>
+
+<p class="definition">Definition at line <a class="el" href="ITableService_8cs_source.html#l00009">9</a> of file <a class="el" href="ITableService_8cs_source.html">ITableService.cs</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a1af4b201a5408f9a90902c737c3bf372" name="a1af4b201a5408f9a90902c737c3bf372"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1af4b201a5408f9a90902c737c3bf372">&#9670;&#160;</a></span>AddAsync()</h2>
@@ -138,6 +147,22 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Validates and adds a table under the initial configuration. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">table</td><td>The table details to normalize and save.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A task containing the saved table, validation errors, or a failure if configuration is unavailable.</dd></dl>
+<p>Clears hidden identifier fields before saving. Uniqueness uses the combination of visible number, label, and zone fields. Label and zone comparisons ignore case. </p>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentNullException</td><td>The table is <code>null</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 <p>Implemented in <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1TableService.html#a863eb54652e9a2dcc7112c53a0b9e846">RestaurantReservationSystem.Application.Services.TableService</a>.</p>
 
@@ -158,6 +183,16 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Deletes a table if it has no associated reservations. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tableId</td><td>The identifier of the table to delete.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A task containing success or a failure if the table is missing or has reservations.</dd></dl>
+<p>Any associated reservation prevents deletion, regardless of its date or status. </p>
+
 <p>Implemented in <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1TableService.html#ae74bc081332e1884da130bc71cfccd24">RestaurantReservationSystem.Application.Services.TableService</a>.</p>
 
 </div>
@@ -176,6 +211,9 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Retrieves all tables. </p>
+<dl class="section return"><dt>Returns</dt><dd>A task containing the list of tables.</dd></dl>
 
 <p>Implemented in <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1TableService.html#a9f87dbd36dbad698a101a330700f36be">RestaurantReservationSystem.Application.Services.TableService</a>.</p>
 
@@ -196,6 +234,15 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Retrieves a table by its identifier. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tableId</td><td>The identifier of the table to retrieve.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A task containing the table, or <code>null</code> if it does not exist.</dd></dl>
+
 <p>Implemented in <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1TableService.html#af624fd9789332b5ee66cc5a717897537">RestaurantReservationSystem.Application.Services.TableService</a>.</p>
 
 </div>
@@ -214,6 +261,22 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Validates and updates an existing table under the initial configuration. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">table</td><td>The table identifier and replacement details.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A task containing the updated table, validation errors, or a failure if the table or configuration is unavailable.</dd></dl>
+<p>Preserves hidden identifier fields. Uniqueness uses the combination of visible number, label, and zone fields. Label and zone comparisons ignore case. </p>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentNullException</td><td>The table is <code>null</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 <p>Implemented in <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1TableService.html#a32c10939cefb26578d1a99e0f1a32424">RestaurantReservationSystem.Application.Services.TableService</a>.</p>
 

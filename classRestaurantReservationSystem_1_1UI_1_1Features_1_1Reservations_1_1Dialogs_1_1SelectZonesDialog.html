@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Features_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Features.Reservations.Dialogs.SelectZonesDialog Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Presents a searchable zone filter picker, including a <code>No zone</code> option represented by <code>null</code> in the selection.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.Dialogs.SelectZonesDialog:</div>
 <div class="dyncontent">
@@ -112,11 +115,13 @@ Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.Dia
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:ZoneItem" id="r_ZoneItem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectZonesDialog_1_1ZoneItem.html">ZoneItem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keeps a zone's display name, selection state, and whether it represents the absence of a named zone.  <a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectZonesDialog_1_1ZoneItem.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a6cbb376382ccc18ac2373492cd8aae44" id="r_a6cbb376382ccc18ac2373492cd8aae44"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6cbb376382ccc18ac2373492cd8aae44">SelectZonesDialog</a> ()</td></tr>
 <tr class="memitem:ad5bd1689eb649842928fcc6b497a4093" id="r_ad5bd1689eb649842928fcc6b497a4093"><td class="memItemLeft">async Task&#160;</td><td class="memItemRight"><a class="el" href="#ad5bd1689eb649842928fcc6b497a4093">LoadZonesAsync</a> (IEnumerable&lt; string?&gt;? preselectedZones=null)</td></tr>
+<tr class="memdesc:ad5bd1689eb649842928fcc6b497a4093"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads configured zone names from the table service, deduplicates and sorts them without regard to case, and restores matching selections. Always appends <code>No zone</code>, even if named zones are hidden or no tables exist.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -130,6 +135,7 @@ Events</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:a173b8bc79044b88c0e78aec77f5b0da1" id="r_a173b8bc79044b88c0e78aec77f5b0da1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a173b8bc79044b88c0e78aec77f5b0da1">RenderZones</a> ()</td></tr>
+<tr class="memdesc:a173b8bc79044b88c0e78aec77f5b0da1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rebuilds the zone checkboxes for names matching the search text without regard to case. Binds row interaction to the selection state and count without clearing selections hidden by the search.  <br /></td></tr>
 <tr class="memitem:abd632cb2d753f1a6c4c56223f1914a7b" id="r_abd632cb2d753f1a6c4c56223f1914a7b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abd632cb2d753f1a6c4c56223f1914a7b">UpdateSummary</a> ()</td></tr>
 <tr class="memitem:a088215df5aaa9c5ae3f2bfa25ab3912d" id="r_a088215df5aaa9c5ae3f2bfa25ab3912d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a088215df5aaa9c5ae3f2bfa25ab3912d">SearchBox_TextChanged</a> (object sender, TextChangedEventArgs e)</td></tr>
 <tr class="memitem:a9a28db94a506fba917fb0ab2fb7c6f97" id="r_a9a28db94a506fba917fb0ab2fb7c6f97"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9a28db94a506fba917fb0ab2fb7c6f97">Cancel_Click</a> (object sender, RoutedEventArgs e)</td></tr>
@@ -140,8 +146,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a479bebe1518eca96fb2515b57d2a9e02" id="r_a479bebe1518eca96fb2515b57d2a9e02"><td class="memItemLeft">readonly List&lt; <a class="el" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectZonesDialog_1_1ZoneItem.html">ZoneItem</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a479bebe1518eca96fb2515b57d2a9e02">_zones</a> = new()</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00009">9</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<div class="textblock"><p>Presents a searchable zone filter picker, including a <code>No zone</code> option represented by <code>null</code> in the selection. </p>
+
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00012">12</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a6cbb376382ccc18ac2373492cd8aae44" name="a6cbb376382ccc18ac2373492cd8aae44"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6cbb376382ccc18ac2373492cd8aae44">&#9670;&#160;</a></span>SelectZonesDialog()</h2>
@@ -166,10 +173,10 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00030">30</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   31</span>        {</div>
-<div class="line"><span class="lineno">   32</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   33</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00032">32</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>                                   {</div>
+<div class="line"><span class="lineno">   33</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   34</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -201,10 +208,10 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00159">159</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  160</span>        {</div>
-<div class="line"><span class="lineno">  161</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">  162</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00158">158</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  158</span>                                                                    {</div>
+<div class="line"><span class="lineno">  159</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">  160</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -235,10 +242,10 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00164">164</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  165</span>        {</div>
-<div class="line"><span class="lineno">  166</span>            ConfirmRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">  167</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00162">162</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  162</span>                                                                     {</div>
+<div class="line"><span class="lineno">  163</span>            ConfirmRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">  164</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -265,49 +272,56 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00037">37</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   38</span>        {</div>
-<div class="line"><span class="lineno">   39</span>            var preselected = (preselectedZones ?? [])</div>
-<div class="line"><span class="lineno">   40</span>                .Select(z =&gt; <span class="keywordtype">string</span>.IsNullOrWhiteSpace(z) || z.Trim().Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase)</div>
-<div class="line"><span class="lineno">   41</span>                    ? <span class="stringliteral">&quot;No zone&quot;</span></div>
-<div class="line"><span class="lineno">   42</span>                    : z.Trim())</div>
-<div class="line"><span class="lineno">   43</span>                .ToHashSet(StringComparer.OrdinalIgnoreCase);</div>
-<div class="line"><span class="lineno">   44</span> </div>
-<div class="line"><span class="lineno">   45</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">   46</span>            var configurationService = scope.ServiceProvider.GetRequiredService&lt;IConfigurationService&gt;();</div>
-<div class="line"><span class="lineno">   47</span>            var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
-<div class="line"><span class="lineno">   48</span> </div>
-<div class="line"><span class="lineno">   49</span>            var config = await configurationService.GetAsync();</div>
-<div class="line"><span class="lineno">   50</span>            <span class="keywordtype">bool</span> zoneVisible = config?.TableZoneVisible ?? <span class="keyword">true</span>;</div>
+<p>Loads configured zone names from the table service, deduplicates and sorts them without regard to case, and restores matching selections. Always appends <code>No zone</code>, even if named zones are hidden or no tables exist. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">preselectedZones</td><td>The existing selections, with blank values and the <code>No zone</code> label treated as the same option.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A task that completes after rendering the zones and updating the selection count.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00045">45</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   45</span>                                                                                      {</div>
+<div class="line"><span class="lineno">   46</span>            var preselected = (preselectedZones ?? [])</div>
+<div class="line"><span class="lineno">   47</span>                .Select(z =&gt; <span class="keywordtype">string</span>.IsNullOrWhiteSpace(z) || z.Trim().Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase)</div>
+<div class="line"><span class="lineno">   48</span>                    ? <span class="stringliteral">&quot;No zone&quot;</span></div>
+<div class="line"><span class="lineno">   49</span>                    : z.Trim())</div>
+<div class="line"><span class="lineno">   50</span>                .ToHashSet(StringComparer.OrdinalIgnoreCase);</div>
 <div class="line"><span class="lineno">   51</span> </div>
-<div class="line"><span class="lineno">   52</span>            var tables = (await tableService.GetAllAsync())?.ToList() ?? [];</div>
-<div class="line"><span class="lineno">   53</span> </div>
-<div class="line"><span class="lineno">   54</span>            var distinctZones = <span class="keyword">new</span> List&lt;ZoneItem&gt;();</div>
+<div class="line"><span class="lineno">   52</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">   53</span>            var configurationService = scope.ServiceProvider.GetRequiredService&lt;IConfigurationService&gt;();</div>
+<div class="line"><span class="lineno">   54</span>            var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
 <div class="line"><span class="lineno">   55</span> </div>
-<div class="line"><span class="lineno">   56</span>            <span class="keywordflow">if</span> (zoneVisible)</div>
-<div class="line"><span class="lineno">   57</span>            {</div>
-<div class="line"><span class="lineno">   58</span>                var namedZones = tables</div>
-<div class="line"><span class="lineno">   59</span>                    .Select(t =&gt; t.Zone?.Trim())</div>
-<div class="line"><span class="lineno">   60</span>                    .Where(z =&gt; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(z) &amp;&amp; !z.Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase))</div>
-<div class="line"><span class="lineno">   61</span>                    .Select(z =&gt; z!)</div>
-<div class="line"><span class="lineno">   62</span>                    .Distinct(StringComparer.OrdinalIgnoreCase)</div>
-<div class="line"><span class="lineno">   63</span>                    .OrderBy(z =&gt; z, StringComparer.OrdinalIgnoreCase);</div>
-<div class="line"><span class="lineno">   64</span> </div>
-<div class="line"><span class="lineno">   65</span>                <span class="keywordflow">foreach</span> (var z <span class="keywordflow">in</span> namedZones)</div>
-<div class="line"><span class="lineno">   66</span>                {</div>
-<div class="line"><span class="lineno">   67</span>                    distinctZones.Add(<span class="keyword">new</span> ZoneItem(z, isNoZone: <span class="keyword">false</span>, isSelected: preselected.Contains(z)));</div>
-<div class="line"><span class="lineno">   68</span>                }</div>
-<div class="line"><span class="lineno">   69</span>            }</div>
+<div class="line"><span class="lineno">   56</span>            var config = await configurationService.GetAsync();</div>
+<div class="line"><span class="lineno">   57</span>            <span class="keywordtype">bool</span> zoneVisible = config?.TableZoneVisible ?? <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   58</span> </div>
+<div class="line"><span class="lineno">   59</span>            var tables = (await tableService.GetAllAsync())?.ToList() ?? [];</div>
+<div class="line"><span class="lineno">   60</span> </div>
+<div class="line"><span class="lineno">   61</span>            var distinctZones = <span class="keyword">new</span> List&lt;ZoneItem&gt;();</div>
+<div class="line"><span class="lineno">   62</span> </div>
+<div class="line"><span class="lineno">   63</span>            <span class="keywordflow">if</span> (zoneVisible) {</div>
+<div class="line"><span class="lineno">   64</span>                var namedZones = tables</div>
+<div class="line"><span class="lineno">   65</span>                    .Select(t =&gt; t.Zone?.Trim())</div>
+<div class="line"><span class="lineno">   66</span>                    .Where(z =&gt; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(z) &amp;&amp; !z.Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase))</div>
+<div class="line"><span class="lineno">   67</span>                    .Select(z =&gt; z!)</div>
+<div class="line"><span class="lineno">   68</span>                    .Distinct(StringComparer.OrdinalIgnoreCase)</div>
+<div class="line"><span class="lineno">   69</span>                    .OrderBy(z =&gt; z, StringComparer.OrdinalIgnoreCase);</div>
 <div class="line"><span class="lineno">   70</span> </div>
-<div class="line"><span class="lineno">   71</span>            <span class="comment">// &quot;No zone&quot; zawsze dostępne na końcu listy (również gdy nie ma jeszcze stolików w bazie)</span></div>
-<div class="line"><span class="lineno">   72</span>            distinctZones.Add(<span class="keyword">new</span> ZoneItem(<span class="stringliteral">&quot;No zone&quot;</span>, isNoZone: <span class="keyword">true</span>, isSelected: preselected.Contains(<span class="stringliteral">&quot;No zone&quot;</span>)));</div>
-<div class="line"><span class="lineno">   73</span> </div>
-<div class="line"><span class="lineno">   74</span>            _zones.Clear();</div>
-<div class="line"><span class="lineno">   75</span>            _zones.AddRange(distinctZones);</div>
-<div class="line"><span class="lineno">   76</span> </div>
-<div class="line"><span class="lineno">   77</span>            RenderZones();</div>
-<div class="line"><span class="lineno">   78</span>            UpdateSummary();</div>
-<div class="line"><span class="lineno">   79</span>        }</div>
+<div class="line"><span class="lineno">   71</span>                <span class="keywordflow">foreach</span> (var z <span class="keywordflow">in</span> namedZones) {</div>
+<div class="line"><span class="lineno">   72</span>                    distinctZones.Add(<span class="keyword">new</span> ZoneItem(z, isNoZone: <span class="keyword">false</span>, isSelected: preselected.Contains(z)));</div>
+<div class="line"><span class="lineno">   73</span>                }</div>
+<div class="line"><span class="lineno">   74</span>            }</div>
+<div class="line"><span class="lineno">   75</span> </div>
+<div class="line"><span class="lineno">   76</span>            <span class="comment">// &quot;No zone&quot; zawsze dostępne na końcu listy (również gdy nie ma jeszcze stolików w bazie)</span></div>
+<div class="line"><span class="lineno">   77</span>            distinctZones.Add(<span class="keyword">new</span> ZoneItem(<span class="stringliteral">&quot;No zone&quot;</span>, isNoZone: <span class="keyword">true</span>, isSelected: preselected.Contains(<span class="stringliteral">&quot;No zone&quot;</span>)));</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>            _zones.Clear();</div>
+<div class="line"><span class="lineno">   80</span>            _zones.AddRange(distinctZones);</div>
+<div class="line"><span class="lineno">   81</span> </div>
+<div class="line"><span class="lineno">   82</span>            RenderZones();</div>
+<div class="line"><span class="lineno">   83</span>            UpdateSummary();</div>
+<div class="line"><span class="lineno">   84</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -334,68 +348,63 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00081">81</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   82</span>        {</div>
-<div class="line"><span class="lineno">   83</span>            <span class="keywordflow">if</span> (ZonesListPanel == <span class="keyword">null</span>) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><span class="lineno">   84</span> </div>
-<div class="line"><span class="lineno">   85</span>            ZonesListPanel.Children.Clear();</div>
-<div class="line"><span class="lineno">   86</span> </div>
-<div class="line"><span class="lineno">   87</span>            <span class="keywordtype">string</span> filter = SearchBox?.Text?.Trim() ?? <span class="keywordtype">string</span>.Empty;</div>
-<div class="line"><span class="lineno">   88</span> </div>
-<div class="line"><span class="lineno">   89</span>            var visibleZones = _zones</div>
-<div class="line"><span class="lineno">   90</span>                .Where(z =&gt; <span class="keywordtype">string</span>.IsNullOrWhiteSpace(filter) || z.Name.Contains(filter, StringComparison.OrdinalIgnoreCase))</div>
-<div class="line"><span class="lineno">   91</span>                .ToList();</div>
+<p>Rebuilds the zone checkboxes for names matching the search text without regard to case. Binds row interaction to the selection state and count without clearing selections hidden by the search. </p>
+
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00090">90</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   90</span>                                   {</div>
+<div class="line"><span class="lineno">   91</span>            <span class="keywordflow">if</span> (ZonesListPanel == <span class="keyword">null</span>) { <span class="keywordflow">return</span>; }</div>
 <div class="line"><span class="lineno">   92</span> </div>
-<div class="line"><span class="lineno">   93</span>            var selectedBg = <span class="keyword">new</span> SolidColorBrush(Color.FromRgb(0xEF, 0xF6, 0xFF));</div>
+<div class="line"><span class="lineno">   93</span>            ZonesListPanel.Children.Clear();</div>
 <div class="line"><span class="lineno">   94</span> </div>
-<div class="line"><span class="lineno">   95</span>            <span class="keywordflow">foreach</span> (var zone <span class="keywordflow">in</span> visibleZones)</div>
-<div class="line"><span class="lineno">   96</span>            {</div>
-<div class="line"><span class="lineno">   97</span>                var border = <span class="keyword">new</span> Border</div>
-<div class="line"><span class="lineno">   98</span>                {</div>
-<div class="line"><span class="lineno">   99</span>                    Background = zone.IsSelected ? selectedBg : Brushes.Transparent,</div>
-<div class="line"><span class="lineno">  100</span>                    CornerRadius = <span class="keyword">new</span> CornerRadius(6),</div>
-<div class="line"><span class="lineno">  101</span>                    Padding = <span class="keyword">new</span> Thickness(12, 10, 12, 10),</div>
-<div class="line"><span class="lineno">  102</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 6),</div>
-<div class="line"><span class="lineno">  103</span>                    Cursor = System.Windows.Input.Cursors.Hand</div>
-<div class="line"><span class="lineno">  104</span>                };</div>
-<div class="line"><span class="lineno">  105</span> </div>
-<div class="line"><span class="lineno">  106</span>                var checkBox = <span class="keyword">new</span> CheckBox</div>
-<div class="line"><span class="lineno">  107</span>                {</div>
-<div class="line"><span class="lineno">  108</span>                    Content = zone.Name,</div>
-<div class="line"><span class="lineno">  109</span>                    IsChecked = zone.IsSelected,</div>
-<div class="line"><span class="lineno">  110</span>                    Foreground = (Brush)FindResource(<span class="stringliteral">&quot;PrimaryText&quot;</span>),</div>
-<div class="line"><span class="lineno">  111</span>                    FontSize = 14,</div>
-<div class="line"><span class="lineno">  112</span>                    VerticalContentAlignment = VerticalAlignment.Center</div>
-<div class="line"><span class="lineno">  113</span>                };</div>
-<div class="line"><span class="lineno">  114</span> </div>
-<div class="line"><span class="lineno">  115</span>                checkBox.Checked += (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  116</span>                {</div>
-<div class="line"><span class="lineno">  117</span>                    zone.IsSelected = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  118</span>                    border.Background = selectedBg;</div>
-<div class="line"><span class="lineno">  119</span>                    UpdateSummary();</div>
-<div class="line"><span class="lineno">  120</span>                };</div>
-<div class="line"><span class="lineno">  121</span> </div>
-<div class="line"><span class="lineno">  122</span>                checkBox.Unchecked += (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  123</span>                {</div>
-<div class="line"><span class="lineno">  124</span>                    zone.IsSelected = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  125</span>                    border.Background = Brushes.Transparent;</div>
-<div class="line"><span class="lineno">  126</span>                    UpdateSummary();</div>
-<div class="line"><span class="lineno">  127</span>                };</div>
-<div class="line"><span class="lineno">  128</span> </div>
-<div class="line"><span class="lineno">  129</span>                border.MouseLeftButtonDown += (_, e) =&gt;</div>
-<div class="line"><span class="lineno">  130</span>                {</div>
-<div class="line"><span class="lineno">  131</span>                    <span class="keywordflow">if</span> (e.OriginalSource is CheckBox)</div>
-<div class="line"><span class="lineno">  132</span>                    {</div>
-<div class="line"><span class="lineno">  133</span>                        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  134</span>                    }</div>
-<div class="line"><span class="lineno">  135</span>                    checkBox.IsChecked = !(checkBox.IsChecked ?? <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  136</span>                    e.Handled = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  137</span>                };</div>
-<div class="line"><span class="lineno">  138</span> </div>
-<div class="line"><span class="lineno">  139</span>                border.Child = checkBox;</div>
-<div class="line"><span class="lineno">  140</span>                ZonesListPanel.Children.Add(border);</div>
-<div class="line"><span class="lineno">  141</span>            }</div>
-<div class="line"><span class="lineno">  142</span>        }</div>
+<div class="line"><span class="lineno">   95</span>            <span class="keywordtype">string</span> filter = SearchBox?.Text?.Trim() ?? <span class="keywordtype">string</span>.Empty;</div>
+<div class="line"><span class="lineno">   96</span> </div>
+<div class="line"><span class="lineno">   97</span>            var visibleZones = _zones</div>
+<div class="line"><span class="lineno">   98</span>                .Where(z =&gt; <span class="keywordtype">string</span>.IsNullOrWhiteSpace(filter) || z.Name.Contains(filter, StringComparison.OrdinalIgnoreCase))</div>
+<div class="line"><span class="lineno">   99</span>                .ToList();</div>
+<div class="line"><span class="lineno">  100</span> </div>
+<div class="line"><span class="lineno">  101</span>            var selectedBg = <span class="keyword">new</span> SolidColorBrush(Color.FromRgb(0xEF, 0xF6, 0xFF));</div>
+<div class="line"><span class="lineno">  102</span> </div>
+<div class="line"><span class="lineno">  103</span>            <span class="keywordflow">foreach</span> (var zone <span class="keywordflow">in</span> visibleZones) {</div>
+<div class="line"><span class="lineno">  104</span>                var border = <span class="keyword">new</span> Border {</div>
+<div class="line"><span class="lineno">  105</span>                    Background = zone.IsSelected ? selectedBg : Brushes.Transparent,</div>
+<div class="line"><span class="lineno">  106</span>                    CornerRadius = <span class="keyword">new</span> CornerRadius(6),</div>
+<div class="line"><span class="lineno">  107</span>                    Padding = <span class="keyword">new</span> Thickness(12, 10, 12, 10),</div>
+<div class="line"><span class="lineno">  108</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 6),</div>
+<div class="line"><span class="lineno">  109</span>                    Cursor = System.Windows.Input.Cursors.Hand</div>
+<div class="line"><span class="lineno">  110</span>                };</div>
+<div class="line"><span class="lineno">  111</span> </div>
+<div class="line"><span class="lineno">  112</span>                var checkBox = <span class="keyword">new</span> CheckBox {</div>
+<div class="line"><span class="lineno">  113</span>                    Content = zone.Name,</div>
+<div class="line"><span class="lineno">  114</span>                    IsChecked = zone.IsSelected,</div>
+<div class="line"><span class="lineno">  115</span>                    Foreground = (Brush)FindResource(<span class="stringliteral">&quot;PrimaryText&quot;</span>),</div>
+<div class="line"><span class="lineno">  116</span>                    FontSize = 14,</div>
+<div class="line"><span class="lineno">  117</span>                    VerticalContentAlignment = VerticalAlignment.Center</div>
+<div class="line"><span class="lineno">  118</span>                };</div>
+<div class="line"><span class="lineno">  119</span> </div>
+<div class="line"><span class="lineno">  120</span>                checkBox.Checked += (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  121</span>                    zone.IsSelected = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  122</span>                    border.Background = selectedBg;</div>
+<div class="line"><span class="lineno">  123</span>                    UpdateSummary();</div>
+<div class="line"><span class="lineno">  124</span>                };</div>
+<div class="line"><span class="lineno">  125</span> </div>
+<div class="line"><span class="lineno">  126</span>                checkBox.Unchecked += (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  127</span>                    zone.IsSelected = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  128</span>                    border.Background = Brushes.Transparent;</div>
+<div class="line"><span class="lineno">  129</span>                    UpdateSummary();</div>
+<div class="line"><span class="lineno">  130</span>                };</div>
+<div class="line"><span class="lineno">  131</span> </div>
+<div class="line"><span class="lineno">  132</span>                border.MouseLeftButtonDown += (_, e) =&gt; {</div>
+<div class="line"><span class="lineno">  133</span>                    <span class="keywordflow">if</span> (e.OriginalSource is CheckBox) {</div>
+<div class="line"><span class="lineno">  134</span>                        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  135</span>                    }</div>
+<div class="line"><span class="lineno">  136</span>                    checkBox.IsChecked = !(checkBox.IsChecked ?? <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  137</span>                    e.Handled = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  138</span>                };</div>
+<div class="line"><span class="lineno">  139</span> </div>
+<div class="line"><span class="lineno">  140</span>                border.Child = checkBox;</div>
+<div class="line"><span class="lineno">  141</span>                ZonesListPanel.Children.Add(border);</div>
+<div class="line"><span class="lineno">  142</span>            }</div>
+<div class="line"><span class="lineno">  143</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -427,9 +436,9 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00154">154</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  155</span>        {</div>
-<div class="line"><span class="lineno">  156</span>            RenderZones();</div>
-<div class="line"><span class="lineno">  157</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">  154</span>                                                                                  {</div>
+<div class="line"><span class="lineno">  155</span>            RenderZones();</div>
+<div class="line"><span class="lineno">  156</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -456,8 +465,8 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00144">144</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  145</span>        {</div>
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00145">145</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  145</span>                                     {</div>
 <div class="line"><span class="lineno">  146</span>            <span class="keywordflow">if</span> (SelectedZonesSummaryText == <span class="keyword">null</span>) { <span class="keywordflow">return</span>; }</div>
 <div class="line"><span class="lineno">  147</span> </div>
 <div class="line"><span class="lineno">  148</span>            <span class="keywordtype">int</span> count = _zones.Count(z =&gt; z.IsSelected);</div>
@@ -487,7 +496,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00018">18</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00020">20</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -512,7 +521,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00022">22</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00024">24</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -529,7 +538,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00013">13</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00015">15</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -545,7 +554,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00014">14</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html#l00016">16</a> of file <a class="el" href="SelectZonesDialog_8xaml_8cs_source.html">SelectZonesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>

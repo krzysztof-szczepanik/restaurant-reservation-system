@@ -102,23 +102,28 @@ $(function(){initNavTree('interfaceRestaurantReservationSystem_1_1Application_1_
   <div class="headertitle"><div class="title">RestaurantReservationSystem.Application.Interfaces.IApplicationResetService Interface Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Defines the operation that clears stored application data.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.Application.Interfaces.IApplicationResetService:</div>
 <div class="dyncontent">
  <div class="center">
   <img src="interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IApplicationResetService.png" usemap="#RestaurantReservationSystem_2EApplication_2EInterfaces_2EIApplicationResetService_map" alt=""/>
   <map id="RestaurantReservationSystem_2EApplication_2EInterfaces_2EIApplicationResetService_map" name="RestaurantReservationSystem_2EApplication_2EInterfaces_2EIApplicationResetService_map">
-<area href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ApplicationResetService.html" alt="RestaurantReservationSystem.Application.Services.ApplicationResetService" shape="rect" coords="0,56,451,80"/>
+<area href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ApplicationResetService.html" title="Clears persisted application data in a single transaction." alt="RestaurantReservationSystem.Application.Services.ApplicationResetService" shape="rect" coords="0,56,451,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a8bbe6e873011b98622b51de2aea41dab" id="r_a8bbe6e873011b98622b51de2aea41dab"><td class="memItemLeft">Task&#160;</td><td class="memItemRight"><a class="el" href="#a8bbe6e873011b98622b51de2aea41dab">ResetAsync</a> ()</td></tr>
+<tr class="memdesc:a8bbe6e873011b98622b51de2aea41dab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes all reservations, tables, and initial configuration records in one transaction.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="IApplicationResetService_8cs_source.html#l00002">2</a> of file <a class="el" href="IApplicationResetService_8cs_source.html">IApplicationResetService.cs</a>.</p>
+<div class="textblock"><p>Defines the operation that clears stored application data. </p>
+
+<p class="definition">Definition at line <a class="el" href="IApplicationResetService_8cs_source.html#l00006">6</a> of file <a class="el" href="IApplicationResetService_8cs_source.html">IApplicationResetService.cs</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a8bbe6e873011b98622b51de2aea41dab" name="a8bbe6e873011b98622b51de2aea41dab"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8bbe6e873011b98622b51de2aea41dab">&#9670;&#160;</a></span>ResetAsync()</h2>
@@ -134,6 +139,10 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Deletes all reservations, tables, and initial configuration records in one transaction. </p>
+<dl class="section return"><dt>Returns</dt><dd>A task that completes after the transaction commits.</dd></dl>
+<p>A deletion or commit failure triggers a rollback attempt before the failure propagates. </p>
 
 <p>Implemented in <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ApplicationResetService.html#acb288d8b367c3e3152a82d880341381d">RestaurantReservationSystem.Application.Services.ApplicationResetService</a>.</p>
 

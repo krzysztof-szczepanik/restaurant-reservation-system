@@ -102,14 +102,19 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1Infrastructure_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.Infrastructure.Persistence.ConnectionStringProvider Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Provides the SQLite connection string for the current user's local application data directory.  
+ <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ac08678018cf3ceacaa14fcb521854d86" id="r_ac08678018cf3ceacaa14fcb521854d86"><td class="memItemLeft">static string&#160;</td><td class="memItemRight"><a class="el" href="#ac08678018cf3ceacaa14fcb521854d86">GetConnectionString</a> ()</td></tr>
+<tr class="memdesc:ac08678018cf3ceacaa14fcb521854d86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the SQLite connection string and creates the application's data directory if it is missing.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ConnectionStringProvider_8cs_source.html#l00003">3</a> of file <a class="el" href="ConnectionStringProvider_8cs_source.html">ConnectionStringProvider.cs</a>.</p>
+<div class="textblock"><p>Provides the SQLite connection string for the current user's local application data directory. </p>
+
+<p class="definition">Definition at line <a class="el" href="ConnectionStringProvider_8cs_source.html#l00006">6</a> of file <a class="el" href="ConnectionStringProvider_8cs_source.html">ConnectionStringProvider.cs</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="ac08678018cf3ceacaa14fcb521854d86" name="ac08678018cf3ceacaa14fcb521854d86"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac08678018cf3ceacaa14fcb521854d86">&#9670;&#160;</a></span>GetConnectionString()</h2>
@@ -134,18 +139,28 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ConnectionStringProvider_8cs_source.html#l00004">4</a> of file <a class="el" href="ConnectionStringProvider_8cs_source.html">ConnectionStringProvider.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">    4</span>                                               {</div>
-<div class="line"><span class="lineno">    5</span>        <span class="keywordtype">string</span> localAppData = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);</div>
-<div class="line"><span class="lineno">    6</span>        <span class="keywordtype">string</span> directoryPath = Path.Combine(localAppData, <span class="stringliteral">&quot;RestaurantReservationSystem&quot;</span>);</div>
-<div class="line"><span class="lineno">    7</span> </div>
-<div class="line"><span class="lineno">    8</span>        <span class="keywordflow">if</span> (!Directory.Exists(directoryPath)) {</div>
-<div class="line"><span class="lineno">    9</span>            Directory.CreateDirectory(directoryPath);</div>
-<div class="line"><span class="lineno">   10</span>        }</div>
-<div class="line"><span class="lineno">   11</span> </div>
-<div class="line"><span class="lineno">   12</span>        <span class="keywordtype">string</span> dbPath = Path.Combine(directoryPath, <span class="stringliteral">&quot;restaurant.db&quot;</span>);</div>
-<div class="line"><span class="lineno">   13</span>        <span class="keywordflow">return</span> $<span class="stringliteral">&quot;Data Source={dbPath}&quot;</span>;</div>
-<div class="line"><span class="lineno">   14</span>    }</div>
+<p>Builds the SQLite connection string and creates the application's data directory if it is missing. </p>
+<dl class="section return"><dt>Returns</dt><dd>The connection string for the <code>restaurant.db</code> database in the application's data directory.</dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">System.UnauthorizedAccessException</td><td>The caller lacks permission to create the directory.</td></tr>
+    <tr><td class="paramname">System.IO.IOException</td><td>The directory path already refers to a file or another I/O error prevents directory creation.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ConnectionStringProvider_8cs_source.html#l00014">14</a> of file <a class="el" href="ConnectionStringProvider_8cs_source.html">ConnectionStringProvider.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   14</span>                                                   {</div>
+<div class="line"><span class="lineno">   15</span>            <span class="keywordtype">string</span> localAppData = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);</div>
+<div class="line"><span class="lineno">   16</span>            <span class="keywordtype">string</span> directoryPath = Path.Combine(localAppData, <span class="stringliteral">&quot;RestaurantReservationSystem&quot;</span>);</div>
+<div class="line"><span class="lineno">   17</span> </div>
+<div class="line"><span class="lineno">   18</span>            <span class="keywordflow">if</span> (!Directory.Exists(directoryPath)) {</div>
+<div class="line"><span class="lineno">   19</span>                Directory.CreateDirectory(directoryPath);</div>
+<div class="line"><span class="lineno">   20</span>            }</div>
+<div class="line"><span class="lineno">   21</span> </div>
+<div class="line"><span class="lineno">   22</span>            <span class="keywordtype">string</span> dbPath = Path.Combine(directoryPath, <span class="stringliteral">&quot;restaurant.db&quot;</span>);</div>
+<div class="line"><span class="lineno">   23</span>            <span class="keywordflow">return</span> $<span class="stringliteral">&quot;Data Source={dbPath}&quot;</span>;</div>
+<div class="line"><span class="lineno">   24</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>

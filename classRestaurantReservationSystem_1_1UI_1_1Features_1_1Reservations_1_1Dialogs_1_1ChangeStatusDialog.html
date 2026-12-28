@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Features_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Features.Reservations.Dialogs.ChangeStatusDialog Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Prompts the user to confirm a reservation status change and reports the decision to the caller.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.Dialogs.ChangeStatusDialog:</div>
 <div class="dyncontent">
@@ -113,6 +116,7 @@ Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.Dia
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a9c2f1c9766ea6128c21a0a2c1534e9fd" id="r_a9c2f1c9766ea6128c21a0a2c1534e9fd"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9c2f1c9766ea6128c21a0a2c1534e9fd">ChangeStatusDialog</a> ()</td></tr>
 <tr class="memitem:a2e52f1b8e4da6f6ede57bb3996bea6b8" id="r_a2e52f1b8e4da6f6ede57bb3996bea6b8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2e52f1b8e4da6f6ede57bb3996bea6b8">SetTargetStatus</a> (<a class="el" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a> targetStatus)</td></tr>
+<tr class="memdesc:a2e52f1b8e4da6f6ede57bb3996bea6b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selects the No-show wording for that target and the Cancelled wording otherwise.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-events" class="groupheader"><a id="events" name="events"></a>
 Events</h2></td></tr>
@@ -125,8 +129,9 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:ab0f10eca04049f86061af10dbf794e3e" id="r_ab0f10eca04049f86061af10dbf794e3e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab0f10eca04049f86061af10dbf794e3e">Confirm_Click</a> (object sender, RoutedEventArgs e)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00007">7</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
+<div class="textblock"><p>Prompts the user to confirm a reservation status change and reports the decision to the caller. </p>
+
+<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00010">10</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a9c2f1c9766ea6128c21a0a2c1534e9fd" name="a9c2f1c9766ea6128c21a0a2c1534e9fd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9c2f1c9766ea6128c21a0a2c1534e9fd">&#9670;&#160;</a></span>ChangeStatusDialog()</h2>
@@ -151,10 +156,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00016">16</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   17</span>        {</div>
-<div class="line"><span class="lineno">   18</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   19</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00018">18</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   18</span>                                    {</div>
+<div class="line"><span class="lineno">   19</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   20</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -186,10 +191,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00032">32</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   33</span>        {</div>
-<div class="line"><span class="lineno">   34</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">   35</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00037">37</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   37</span>                                                                    {</div>
+<div class="line"><span class="lineno">   38</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">   39</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -220,10 +225,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00037">37</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   38</span>        {</div>
-<div class="line"><span class="lineno">   39</span>            ConfirmRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">   40</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00041">41</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>                                                                     {</div>
+<div class="line"><span class="lineno">   42</span>            ConfirmRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">   43</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -250,12 +255,20 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00023">23</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   24</span>        {</div>
-<div class="line"><span class="lineno">   25</span>            StatusQuestionText.Text = targetStatus == ReservationStatus.NoShow</div>
-<div class="line"><span class="lineno">   26</span>                ? <span class="stringliteral">&quot;status to No-show?&quot;</span></div>
-<div class="line"><span class="lineno">   27</span>                : <span class="stringliteral">&quot;status to Cancelled?&quot;</span>;</div>
-<div class="line"><span class="lineno">   28</span>        }</div>
+<p>Selects the No-show wording for that target and the Cancelled wording otherwise. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">targetStatus</td><td>The status used to choose the confirmation text.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00029">29</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   29</span>                                                                    {</div>
+<div class="line"><span class="lineno">   30</span>            StatusQuestionText.Text = targetStatus == ReservationStatus.NoShow</div>
+<div class="line"><span class="lineno">   31</span>                ? <span class="stringliteral">&quot;status to No-show?&quot;</span></div>
+<div class="line"><span class="lineno">   32</span>                : <span class="stringliteral">&quot;status to Cancelled?&quot;</span>;</div>
+<div class="line"><span class="lineno">   33</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -272,7 +285,7 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00011">11</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00013">13</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -288,7 +301,7 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00012">12</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html#l00014">14</a> of file <a class="el" href="ChangeStatusDialog_8xaml_8cs_source.html">ChangeStatusDialog.xaml.cs</a>.</p>
 
 </div>
 </div>

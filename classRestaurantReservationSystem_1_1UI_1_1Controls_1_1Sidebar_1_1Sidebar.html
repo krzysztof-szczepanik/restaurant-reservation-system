@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Controls_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Controls.Sidebar.Sidebar Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Provides feature navigation and sends destination requests to the containing window.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Controls.Sidebar.Sidebar:</div>
 <div class="dyncontent">
@@ -113,6 +116,7 @@ Inheritance diagram for RestaurantReservationSystem.UI.Controls.Sidebar.Sidebar:
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a2919e0d9082bbdd50ef7bb99af1df4de" id="r_a2919e0d9082bbdd50ef7bb99af1df4de"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2919e0d9082bbdd50ef7bb99af1df4de">Sidebar</a> ()</td></tr>
 <tr class="memitem:aa11a4e3a89c00059564b4643903f60d9" id="r_aa11a4e3a89c00059564b4643903f60d9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa11a4e3a89c00059564b4643903f60d9">SelectReservations</a> ()</td></tr>
+<tr class="memdesc:aa11a4e3a89c00059564b4643903f60d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks the Reservations navigation option programmatically.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-events" class="groupheader"><a id="events" name="events"></a>
 Events</h2></td></tr>
@@ -121,14 +125,16 @@ Events</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:af2b73d7edd497a2bb2984758bf1dd169" id="r_af2b73d7edd497a2bb2984758bf1dd169"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af2b73d7edd497a2bb2984758bf1dd169">RequestNavigation</a> (string destination)</td></tr>
+<tr class="memdesc:af2b73d7edd497a2bb2984758bf1dd169"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notifies subscribers that a feature destination was selected.  <br /></td></tr>
 <tr class="memitem:ad350498bbe4f91f34c7e03564c0efb69" id="r_ad350498bbe4f91f34c7e03564c0efb69"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad350498bbe4f91f34c7e03564c0efb69">Today_Checked</a> (object sender, RoutedEventArgs e)</td></tr>
 <tr class="memitem:a1c79b98b36c05e97cc309aaa0394366e" id="r_a1c79b98b36c05e97cc309aaa0394366e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1c79b98b36c05e97cc309aaa0394366e">Reservations_Checked</a> (object sender, RoutedEventArgs e)</td></tr>
 <tr class="memitem:abab47f1c4ebfc71e0287cd88ce47d239" id="r_abab47f1c4ebfc71e0287cd88ce47d239"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abab47f1c4ebfc71e0287cd88ce47d239">Tables_Checked</a> (object sender, RoutedEventArgs e)</td></tr>
 <tr class="memitem:a5807deee9b86e62153fc162d97e028e0" id="r_a5807deee9b86e62153fc162d97e028e0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5807deee9b86e62153fc162d97e028e0">Settings_Checked</a> (object sender, RoutedEventArgs e)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00005">5</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
+<div class="textblock"><p>Provides feature navigation and sends destination requests to the containing window. </p>
+
+<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00009">9</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a2919e0d9082bbdd50ef7bb99af1df4de" name="a2919e0d9082bbdd50ef7bb99af1df4de"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2919e0d9082bbdd50ef7bb99af1df4de">&#9670;&#160;</a></span>Sidebar()</h2>
@@ -153,10 +159,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00012">12</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   12</span>                         {</div>
-<div class="line"><span class="lineno">   13</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   14</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00016">16</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   16</span>                         {</div>
+<div class="line"><span class="lineno">   17</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   18</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -184,10 +190,18 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00018">18</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   18</span>                                                           {</div>
-<div class="line"><span class="lineno">   19</span>            NavigationRequested?.Invoke(<span class="keyword">this</span>, destination);</div>
-<div class="line"><span class="lineno">   20</span>        }</div>
+<p>Notifies subscribers that a feature destination was selected. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">destination</td><td>The destination identifier sent to the navigation subscribers.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00027">27</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   27</span>                                                           {</div>
+<div class="line"><span class="lineno">   28</span>            NavigationRequested?.Invoke(<span class="keyword">this</span>, destination);</div>
+<div class="line"><span class="lineno">   29</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -218,10 +232,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00028">28</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   28</span>                                                                            {</div>
-<div class="line"><span class="lineno">   29</span>            RequestNavigation(<span class="stringliteral">&quot;Reservations&quot;</span>);</div>
-<div class="line"><span class="lineno">   30</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00037">37</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   37</span>                                                                            {</div>
+<div class="line"><span class="lineno">   38</span>            RequestNavigation(<span class="stringliteral">&quot;Reservations&quot;</span>);</div>
+<div class="line"><span class="lineno">   39</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -248,10 +262,12 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00039">39</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   40</span>        {</div>
-<div class="line"><span class="lineno">   41</span>            ReservationsNavigationButton.IsChecked = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">   42</span>        }</div>
+<p>Checks the Reservations navigation option programmatically. </p>
+
+<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00052">52</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   52</span>                                         {</div>
+<div class="line"><span class="lineno">   53</span>            ReservationsNavigationButton.IsChecked = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   54</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -282,10 +298,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00036">36</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   36</span>                                                                        {</div>
-<div class="line"><span class="lineno">   37</span>            RequestNavigation(<span class="stringliteral">&quot;Settings&quot;</span>);</div>
-<div class="line"><span class="lineno">   38</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00045">45</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   45</span>                                                                        {</div>
+<div class="line"><span class="lineno">   46</span>            RequestNavigation(<span class="stringliteral">&quot;Settings&quot;</span>);</div>
+<div class="line"><span class="lineno">   47</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -316,10 +332,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00032">32</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   32</span>                                                                      {</div>
-<div class="line"><span class="lineno">   33</span>            RequestNavigation(<span class="stringliteral">&quot;Tables&quot;</span>);</div>
-<div class="line"><span class="lineno">   34</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00041">41</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>                                                                      {</div>
+<div class="line"><span class="lineno">   42</span>            RequestNavigation(<span class="stringliteral">&quot;Tables&quot;</span>);</div>
+<div class="line"><span class="lineno">   43</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -350,10 +366,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00024">24</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   24</span>                                                                     {</div>
-<div class="line"><span class="lineno">   25</span>            RequestNavigation(<span class="stringliteral">&quot;Today&quot;</span>);</div>
-<div class="line"><span class="lineno">   26</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00033">33</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>                                                                     {</div>
+<div class="line"><span class="lineno">   34</span>            RequestNavigation(<span class="stringliteral">&quot;Today&quot;</span>);</div>
+<div class="line"><span class="lineno">   35</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -370,7 +386,7 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00008">8</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Sidebar_8xaml_8cs_source.html#l00012">12</a> of file <a class="el" href="Sidebar_8xaml_8cs_source.html">Sidebar.xaml.cs</a>.</p>
 
 </div>
 </div>

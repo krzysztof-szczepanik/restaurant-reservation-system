@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1App.html',''
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.App Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Configures application-wide services and prepares the local SQLite database during WPF startup.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.App:</div>
 <div class="dyncontent">
@@ -112,14 +115,16 @@ Inheritance diagram for RestaurantReservationSystem.UI.App:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a4306e070143bd070d1f479e79476c95b" id="r_a4306e070143bd070d1f479e79476c95b"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a4306e070143bd070d1f479e79476c95b">OnStartup</a> (StartupEventArgs e)</td></tr>
+<tr class="memdesc:a4306e070143bd070d1f479e79476c95b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtains the SQLite connection string and registers the database context factory and scoped services for configuration, tables, reservations, and reset.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
 <tr class="memitem:a9a1a6afb321fd51a917b732452f71991" id="r_a9a1a6afb321fd51a917b732452f71991"><td class="memItemLeft">static IServiceProvider&#160;</td><td class="memItemRight"><a class="el" href="#a9a1a6afb321fd51a917b732452f71991">ServiceProvider</a> = null!<code> [get, private set]</code></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="App_8xaml_8cs_source.html#l00012">12</a> of file <a class="el" href="App_8xaml_8cs_source.html">App.xaml.cs</a>.</p>
+<div class="textblock"><p>Configures application-wide services and prepares the local SQLite database during WPF startup. </p>
+
+<p class="definition">Definition at line <a class="el" href="App_8xaml_8cs_source.html#l00015">15</a> of file <a class="el" href="App_8xaml_8cs_source.html">App.xaml.cs</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a4306e070143bd070d1f479e79476c95b" name="a4306e070143bd070d1f479e79476c95b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4306e070143bd070d1f479e79476c95b">&#9670;&#160;</a></span>OnStartup()</h2>
@@ -144,75 +149,75 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="App_8xaml_8cs_source.html#l00020">20</a> of file <a class="el" href="App_8xaml_8cs_source.html">App.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   21</span>        {</div>
-<div class="line"><span class="lineno">   22</span>            <span class="keywordtype">string</span> connectionString;</div>
-<div class="line"><span class="lineno">   23</span> </div>
-<div class="line"><span class="lineno">   24</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">   25</span>            {</div>
-<div class="line"><span class="lineno">   26</span>                connectionString = ConnectionStringProvider.GetConnectionString();</div>
-<div class="line"><span class="lineno">   27</span>            }</div>
-<div class="line"><span class="lineno">   28</span>            <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">   29</span>            {</div>
-<div class="line"><span class="lineno">   30</span>                MessageBox.Show(</div>
-<div class="line"><span class="lineno">   31</span>                    $<span class="stringliteral">&quot;Failed to initialize the database.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">   32</span>                    <span class="stringliteral">&quot;Database Error&quot;</span>,</div>
-<div class="line"><span class="lineno">   33</span>                    MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">   34</span>                    MessageBoxImage.Error);</div>
+<p>Obtains the SQLite connection string and registers the database context factory and scoped services for configuration, tables, reservations, and reset. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">e</td><td>The WPF startup event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Applies pending migrations when the database file exists. A connection-string or database initialization failure shows an error and shuts down with exit code <code>-1</code>. On success, registers a global handler that clears and refocuses the templated text box when its <code>ClearSearchButton</code> is clicked. </p>
+
+<p class="definition">Definition at line <a class="el" href="App_8xaml_8cs_source.html#l00033">33</a> of file <a class="el" href="App_8xaml_8cs_source.html">App.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>                                                              {</div>
+<div class="line"><span class="lineno">   34</span>            <span class="keywordtype">string</span> connectionString;</div>
 <div class="line"><span class="lineno">   35</span> </div>
-<div class="line"><span class="lineno">   36</span>                Shutdown(-1);</div>
-<div class="line"><span class="lineno">   37</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   38</span>            }</div>
-<div class="line"><span class="lineno">   39</span> </div>
-<div class="line"><span class="lineno">   40</span>            var services = <span class="keyword">new</span> ServiceCollection();</div>
-<div class="line"><span class="lineno">   41</span> </div>
-<div class="line"><span class="lineno">   42</span>            <span class="comment">// Database:</span></div>
-<div class="line"><span class="lineno">   43</span>            services.AddDbContextFactory&lt;AppDbContext&gt;(options =&gt; options.UseSqlite(connectionString));</div>
+<div class="line"><span class="lineno">   36</span>            <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">   37</span>                connectionString = ConnectionStringProvider.GetConnectionString();</div>
+<div class="line"><span class="lineno">   38</span>            } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">   39</span>                MessageBox.Show(</div>
+<div class="line"><span class="lineno">   40</span>                    $<span class="stringliteral">&quot;Failed to initialize the database.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">   41</span>                    <span class="stringliteral">&quot;Database Error&quot;</span>,</div>
+<div class="line"><span class="lineno">   42</span>                    MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">   43</span>                    MessageBoxImage.Error);</div>
 <div class="line"><span class="lineno">   44</span> </div>
-<div class="line"><span class="lineno">   45</span>            <span class="comment">// Services:</span></div>
-<div class="line"><span class="lineno">   46</span>            services.AddScoped&lt;IConfigurationService, ConfigurationService&gt;();</div>
-<div class="line"><span class="lineno">   47</span>            services.AddScoped&lt;ITableService, TableService&gt;();</div>
-<div class="line"><span class="lineno">   48</span>            services.AddScoped&lt;IReservationService, ReservationService&gt;();</div>
-<div class="line"><span class="lineno">   49</span>            services.AddScoped&lt;IApplicationResetService, ApplicationResetService&gt;();</div>
+<div class="line"><span class="lineno">   45</span>                Shutdown(-1);</div>
+<div class="line"><span class="lineno">   46</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   47</span>            }</div>
+<div class="line"><span class="lineno">   48</span> </div>
+<div class="line"><span class="lineno">   49</span>            var services = <span class="keyword">new</span> ServiceCollection();</div>
 <div class="line"><span class="lineno">   50</span> </div>
-<div class="line"><span class="lineno">   51</span>            ServiceProvider = services.BuildServiceProvider();</div>
-<div class="line"><span class="lineno">   52</span> </div>
-<div class="line"><span class="lineno">   53</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">   54</span>            {</div>
-<div class="line"><span class="lineno">   55</span>                <span class="keyword">using </span>var scope = ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">   56</span>                var dbContext = scope.ServiceProvider.GetRequiredService&lt;AppDbContext&gt;();</div>
-<div class="line"><span class="lineno">   57</span> </div>
-<div class="line"><span class="lineno">   58</span>                var databasePath = dbContext.Database.GetDbConnection().DataSource;</div>
+<div class="line"><span class="lineno">   51</span>            <span class="comment">// Database:</span></div>
+<div class="line"><span class="lineno">   52</span>            services.AddDbContextFactory&lt;AppDbContext&gt;(options =&gt; options.UseSqlite(connectionString));</div>
+<div class="line"><span class="lineno">   53</span> </div>
+<div class="line"><span class="lineno">   54</span>            <span class="comment">// Services:</span></div>
+<div class="line"><span class="lineno">   55</span>            services.AddScoped&lt;IConfigurationService, ConfigurationService&gt;();</div>
+<div class="line"><span class="lineno">   56</span>            services.AddScoped&lt;ITableService, TableService&gt;();</div>
+<div class="line"><span class="lineno">   57</span>            services.AddScoped&lt;IReservationService, ReservationService&gt;();</div>
+<div class="line"><span class="lineno">   58</span>            services.AddScoped&lt;IApplicationResetService, ApplicationResetService&gt;();</div>
 <div class="line"><span class="lineno">   59</span> </div>
-<div class="line"><span class="lineno">   60</span>                <span class="keywordflow">if</span> (File.Exists(databasePath))</div>
-<div class="line"><span class="lineno">   61</span>                {</div>
-<div class="line"><span class="lineno">   62</span>                    dbContext.Database.Migrate();</div>
-<div class="line"><span class="lineno">   63</span>                }</div>
-<div class="line"><span class="lineno">   64</span>            }</div>
-<div class="line"><span class="lineno">   65</span>            <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">   66</span>            {</div>
-<div class="line"><span class="lineno">   67</span>                MessageBox.Show(</div>
-<div class="line"><span class="lineno">   68</span>                    $<span class="stringliteral">&quot;Failed to initialize the database.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">   69</span>                    <span class="stringliteral">&quot;Database Initialization Error&quot;</span>,</div>
-<div class="line"><span class="lineno">   70</span>                    MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">   71</span>                    MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">   72</span> </div>
-<div class="line"><span class="lineno">   73</span>                Shutdown(-1);</div>
-<div class="line"><span class="lineno">   74</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   75</span>            }</div>
-<div class="line"><span class="lineno">   76</span>            EventManager.RegisterClassHandler(</div>
-<div class="line"><span class="lineno">   77</span>                typeof(Button),</div>
-<div class="line"><span class="lineno">   78</span>                Button.ClickEvent,</div>
-<div class="line"><span class="lineno">   79</span>                <span class="keyword">new</span> RoutedEventHandler((sender, _) =&gt;</div>
-<div class="line"><span class="lineno">   80</span>                {</div>
-<div class="line"><span class="lineno">   81</span>                    <span class="keywordflow">if</span> (sender is Button { Name: <span class="stringliteral">&quot;ClearSearchButton&quot;</span>, TemplatedParent: TextBox textBox })</div>
-<div class="line"><span class="lineno">   82</span>                    {</div>
-<div class="line"><span class="lineno">   83</span>                        textBox.Clear();</div>
-<div class="line"><span class="lineno">   84</span>                        textBox.Focus();</div>
-<div class="line"><span class="lineno">   85</span>                    }</div>
-<div class="line"><span class="lineno">   86</span>                }));</div>
-<div class="line"><span class="lineno">   87</span>            base.OnStartup(e);</div>
-<div class="line"><span class="lineno">   88</span>        }</div>
+<div class="line"><span class="lineno">   60</span>            ServiceProvider = services.BuildServiceProvider();</div>
+<div class="line"><span class="lineno">   61</span> </div>
+<div class="line"><span class="lineno">   62</span>            <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">   63</span>                <span class="keyword">using </span>var scope = ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">   64</span>                var dbContext = scope.ServiceProvider.GetRequiredService&lt;AppDbContext&gt;();</div>
+<div class="line"><span class="lineno">   65</span> </div>
+<div class="line"><span class="lineno">   66</span>                var databasePath = dbContext.Database.GetDbConnection().DataSource;</div>
+<div class="line"><span class="lineno">   67</span> </div>
+<div class="line"><span class="lineno">   68</span>                <span class="keywordflow">if</span> (File.Exists(databasePath)) {</div>
+<div class="line"><span class="lineno">   69</span>                    dbContext.Database.Migrate();</div>
+<div class="line"><span class="lineno">   70</span>                }</div>
+<div class="line"><span class="lineno">   71</span>            } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">   72</span>                MessageBox.Show(</div>
+<div class="line"><span class="lineno">   73</span>                    $<span class="stringliteral">&quot;Failed to initialize the database.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">   74</span>                    <span class="stringliteral">&quot;Database Initialization Error&quot;</span>,</div>
+<div class="line"><span class="lineno">   75</span>                    MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">   76</span>                    MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">   77</span> </div>
+<div class="line"><span class="lineno">   78</span>                Shutdown(-1);</div>
+<div class="line"><span class="lineno">   79</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   80</span>            }</div>
+<div class="line"><span class="lineno">   81</span>            EventManager.RegisterClassHandler(</div>
+<div class="line"><span class="lineno">   82</span>                typeof(Button),</div>
+<div class="line"><span class="lineno">   83</span>                Button.ClickEvent,</div>
+<div class="line"><span class="lineno">   84</span>                <span class="keyword">new</span> RoutedEventHandler((sender, _) =&gt; {</div>
+<div class="line"><span class="lineno">   85</span>                    <span class="keywordflow">if</span> (sender is Button { Name: <span class="stringliteral">&quot;ClearSearchButton&quot;</span>, TemplatedParent: TextBox textBox }) {</div>
+<div class="line"><span class="lineno">   86</span>                        textBox.Clear();</div>
+<div class="line"><span class="lineno">   87</span>                        textBox.Focus();</div>
+<div class="line"><span class="lineno">   88</span>                    }</div>
+<div class="line"><span class="lineno">   89</span>                }));</div>
+<div class="line"><span class="lineno">   90</span>            base.OnStartup(e);</div>
+<div class="line"><span class="lineno">   91</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -237,8 +242,8 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="App_8xaml_8cs_source.html#l00016">16</a> of file <a class="el" href="App_8xaml_8cs_source.html">App.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   16</span>{ <span class="keyword">get</span>; <span class="keyword">private</span> <span class="keyword">set</span>; } = <span class="keyword">null</span>!;</div>
+<p class="definition">Definition at line <a class="el" href="App_8xaml_8cs_source.html#l00018">18</a> of file <a class="el" href="App_8xaml_8cs_source.html">App.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   18</span>{ <span class="keyword">get</span>; <span class="keyword">private</span> <span class="keyword">set</span>; } = <span class="keyword">null</span>!;</div>
 </div><!-- fragment -->
 </div>
 </div>

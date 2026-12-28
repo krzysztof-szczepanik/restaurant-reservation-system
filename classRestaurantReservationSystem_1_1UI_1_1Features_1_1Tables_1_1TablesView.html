@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Features_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Features.Tables.TablesView Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Lists restaurant tables and coordinates adding, editing, and deleting them through the application service.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Features.Tables.TablesView:</div>
 <div class="dyncontent">
@@ -112,10 +115,12 @@ Inheritance diagram for RestaurantReservationSystem.UI.Features.Tables.TablesVie
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:TableRowItem" id="r_TableRowItem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1TablesView_1_1TableRowItem.html">TableRowItem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adapts a table for the grid, supplying display text for optional identifier and zone fields.  <a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1TablesView_1_1TableRowItem.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a9529794a7bfe3f04ff96b3bae0766455" id="r_a9529794a7bfe3f04ff96b3bae0766455"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9529794a7bfe3f04ff96b3bae0766455">TablesView</a> ()</td></tr>
+<tr class="memdesc:a9529794a7bfe3f04ff96b3bae0766455"><td class="mdescLeft">&#160;</td><td class="mdescRight">Binds the row collection to the grid, hooks selection and click handling, and schedules the initial load.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -126,14 +131,22 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:aa94a1cebe0628a2e12d56186cf1f8f9c" id="r_aa94a1cebe0628a2e12d56186cf1f8f9c"><td class="memItemLeft"><a class="el" href="classRestaurantReservationSystem_1_1UI_1_1MainWindow.html">MainWindow</a>?&#160;</td><td class="memItemRight"><a class="el" href="#aa94a1cebe0628a2e12d56186cf1f8f9c">GetMainWindow</a> ()</td></tr>
 <tr class="memitem:ad147655823c966f28e243acc46338a83" id="r_ad147655823c966f28e243acc46338a83"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad147655823c966f28e243acc46338a83">UpdateActionButtonsState</a> ()</td></tr>
 <tr class="memitem:aca239b1e934f77c5d63f8d440e909fb7" id="r_aca239b1e934f77c5d63f8d440e909fb7"><td class="memItemLeft">async Task&#160;</td><td class="memItemRight"><a class="el" href="#aca239b1e934f77c5d63f8d440e909fb7">LoadConfigurationAsync</a> ()</td></tr>
+<tr class="memdesc:aca239b1e934f77c5d63f8d440e909fb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the application configuration and applies table column visibility and identifier order.  <br /></td></tr>
 <tr class="memitem:aa4f3cea138db38c8ba004fbd57546bff" id="r_aa4f3cea138db38c8ba004fbd57546bff"><td class="memItemLeft">async Task&#160;</td><td class="memItemRight"><a class="el" href="#aa4f3cea138db38c8ba004fbd57546bff">LoadTablesAsync</a> (int? selectTableId=null)</td></tr>
+<tr class="memdesc:aa4f3cea138db38c8ba004fbd57546bff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replaces the grid rows with the tables returned by the service and refreshes the selection-dependent actions.  <br /></td></tr>
 <tr class="memitem:a8f1c270dbaf2e29cd8b6d20c7a9792c7" id="r_a8f1c270dbaf2e29cd8b6d20c7a9792c7"><td class="memItemLeft">List&lt; string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8f1c270dbaf2e29cd8b6d20c7a9792c7">GetAvailableZones</a> ()</td></tr>
+<tr class="memdesc:a8f1c270dbaf2e29cd8b6d20c7a9792c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Collects trimmed named zones from the current grid and excludes the <code>No zone</code> placeholder.  <br /></td></tr>
 <tr class="memitem:a644463e48d843ca031ca5ba43fed41b0" id="r_a644463e48d843ca031ca5ba43fed41b0"><td class="memItemLeft">async void&#160;</td><td class="memItemRight"><a class="el" href="#a644463e48d843ca031ca5ba43fed41b0">TablesView_Loaded</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:a644463e48d843ca031ca5ba43fed41b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads configuration and table rows on the first load and reports initialization failures.  <br /></td></tr>
 <tr class="memitem:a9fd283fdf8e0df91514be980fd8ec4e3" id="r_a9fd283fdf8e0df91514be980fd8ec4e3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9fd283fdf8e0df91514be980fd8ec4e3">TablesDataGrid_PreviewMouseLeftButtonDown</a> (object sender, MouseButtonEventArgs e)</td></tr>
+<tr class="memdesc:a9fd283fdf8e0df91514be980fd8ec4e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the grid selection and refreshes the action buttons when the selected row is clicked again.  <br /></td></tr>
 <tr class="memitem:a1be253d62fa7c4e7bd88fdd835f21d55" id="r_a1be253d62fa7c4e7bd88fdd835f21d55"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1be253d62fa7c4e7bd88fdd835f21d55">TablesDataGrid_SelectionChanged</a> (object sender, SelectionChangedEventArgs e)</td></tr>
 <tr class="memitem:adc04f56a578bab94d7d524275358e042" id="r_adc04f56a578bab94d7d524275358e042"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adc04f56a578bab94d7d524275358e042">Add_Click</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:adc04f56a578bab94d7d524275358e042"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens a configured table editor with the available zones and sends valid submissions to the add service. Shows service errors in the dialog or refreshes the grid and selects the saved table on success.  <br /></td></tr>
 <tr class="memitem:aea3d3e6a0f82f7900fddf8b237328e4a" id="r_aea3d3e6a0f82f7900fddf8b237328e4a"><td class="memItemLeft">async void&#160;</td><td class="memItemRight"><a class="el" href="#aea3d3e6a0f82f7900fddf8b237328e4a">Edit_Click</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:aea3d3e6a0f82f7900fddf8b237328e4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fetches the selected table before opening the editor, using the displayed data if the service returns no table. Submits valid edits to the update service and refreshes the selected row after success.  <br /></td></tr>
 <tr class="memitem:af9e7d03b51d1cdbdb67e6070587be742" id="r_af9e7d03b51d1cdbdb67e6070587be742"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af9e7d03b51d1cdbdb67e6070587be742">DeleteTab_Click</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:af9e7d03b51d1cdbdb67e6070587be742"><td class="mdescLeft">&#160;</td><td class="mdescRight">Confirms deletion of the selected table, calls the table service, and refreshes the list on success. Shows the cannot-delete dialog for unsuccessful service results and an error message for exceptions.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
@@ -144,8 +157,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a1e6b0ea27f0741b3aad4478981a88bf7" id="r_a1e6b0ea27f0741b3aad4478981a88bf7"><td class="memItemLeft"><a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html">InitialConfiguration</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1e6b0ea27f0741b3aad4478981a88bf7">_configuration</a> = new()</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00014">14</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="textblock"><p>Lists restaurant tables and coordinates adding, editing, and deleting them through the application service. </p>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00017">17</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a9529794a7bfe3f04ff96b3bae0766455" name="a9529794a7bfe3f04ff96b3bae0766455"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9529794a7bfe3f04ff96b3bae0766455">&#9670;&#160;</a></span>TablesView()</h2>
@@ -170,16 +184,18 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00038">38</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   39</span>        {</div>
-<div class="line"><span class="lineno">   40</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   41</span> </div>
-<div class="line"><span class="lineno">   42</span>            TablesDataGrid.ItemsSource = TableRows;</div>
-<div class="line"><span class="lineno">   43</span>            TablesDataGrid.SelectionChanged += TablesDataGrid_SelectionChanged;</div>
-<div class="line"><span class="lineno">   44</span>            TablesDataGrid.PreviewMouseLeftButtonDown += TablesDataGrid_PreviewMouseLeftButtonDown;</div>
-<div class="line"><span class="lineno">   45</span>            UpdateActionButtonsState();</div>
-<div class="line"><span class="lineno">   46</span>            Loaded += TablesView_Loaded;</div>
-<div class="line"><span class="lineno">   47</span>        }</div>
+<p>Binds the row collection to the grid, hooks selection and click handling, and schedules the initial load. </p>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00048">48</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   48</span>                            {</div>
+<div class="line"><span class="lineno">   49</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   50</span> </div>
+<div class="line"><span class="lineno">   51</span>            TablesDataGrid.ItemsSource = TableRows;</div>
+<div class="line"><span class="lineno">   52</span>            TablesDataGrid.SelectionChanged += TablesDataGrid_SelectionChanged;</div>
+<div class="line"><span class="lineno">   53</span>            TablesDataGrid.PreviewMouseLeftButtonDown += TablesDataGrid_PreviewMouseLeftButtonDown;</div>
+<div class="line"><span class="lineno">   54</span>            UpdateActionButtonsState();</div>
+<div class="line"><span class="lineno">   55</span>            Loaded += TablesView_Loaded;</div>
+<div class="line"><span class="lineno">   56</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -211,64 +227,63 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00180">180</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  181</span>        {</div>
-<div class="line"><span class="lineno">  182</span>            var mainWindow = GetMainWindow();</div>
-<div class="line"><span class="lineno">  183</span>            <span class="keywordflow">if</span> (mainWindow == <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  184</span>            {</div>
-<div class="line"><span class="lineno">  185</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  186</span>            }</div>
-<div class="line"><span class="lineno">  187</span> </div>
-<div class="line"><span class="lineno">  188</span>            var dialog = <span class="keyword">new</span> AddEditTableDialog();</div>
-<div class="line"><span class="lineno">  189</span>            dialog.ApplyConfiguration(_configuration, GetAvailableZones());</div>
-<div class="line"><span class="lineno">  190</span> </div>
-<div class="line"><span class="lineno">  191</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  192</span> </div>
-<div class="line"><span class="lineno">  193</span>            dialog.SaveRequested += async (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  194</span>            {</div>
-<div class="line"><span class="lineno">  195</span>                <span class="keywordflow">if</span> (!dialog.ValidateForm(out var newTable) || newTable is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  196</span>                {</div>
-<div class="line"><span class="lineno">  197</span>                    <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  198</span>                }</div>
-<div class="line"><span class="lineno">  199</span> </div>
-<div class="line"><span class="lineno">  200</span>                <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  201</span>                {</div>
-<div class="line"><span class="lineno">  202</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">  203</span>                    var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
-<div class="line"><span class="lineno">  204</span> </div>
-<div class="line"><span class="lineno">  205</span>                    var result = await tableService.AddAsync(newTable);</div>
-<div class="line"><span class="lineno">  206</span>                    <span class="keywordflow">if</span> (!result.IsSuccess)</div>
-<div class="line"><span class="lineno">  207</span>                    {</div>
-<div class="line"><span class="lineno">  208</span>                        <span class="keywordflow">if</span> (result.ValidationErrors.Count &gt; 0)</div>
-<div class="line"><span class="lineno">  209</span>                        {</div>
-<div class="line"><span class="lineno">  210</span>                            dialog.ApplyValidationErrors(result.ValidationErrors);</div>
-<div class="line"><span class="lineno">  211</span>                        }</div>
-<div class="line"><span class="lineno">  212</span>                        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  213</span>                        {</div>
-<div class="line"><span class="lineno">  214</span>                            MessageBox.Show(</div>
-<div class="line"><span class="lineno">  215</span>                                result.Message ?? <span class="stringliteral">&quot;Failed to add table.&quot;</span>,</div>
-<div class="line"><span class="lineno">  216</span>                                <span class="stringliteral">&quot;Validation Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  217</span>                                MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  218</span>                                MessageBoxImage.Warning);</div>
-<div class="line"><span class="lineno">  219</span>                        }</div>
-<div class="line"><span class="lineno">  220</span>                        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  221</span>                    }</div>
-<div class="line"><span class="lineno">  222</span> </div>
-<div class="line"><span class="lineno">  223</span>                    await LoadTablesAsync(result.Data?.Id);</div>
-<div class="line"><span class="lineno">  224</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  225</span>                }</div>
-<div class="line"><span class="lineno">  226</span>                <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  227</span>                {</div>
-<div class="line"><span class="lineno">  228</span>                    MessageBox.Show(</div>
-<div class="line"><span class="lineno">  229</span>                        $<span class="stringliteral">&quot;Failed to add table.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">  230</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  231</span>                        MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  232</span>                        MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  233</span>                }</div>
-<div class="line"><span class="lineno">  234</span>            };</div>
-<div class="line"><span class="lineno">  235</span> </div>
-<div class="line"><span class="lineno">  236</span>            mainWindow.DialogHost.Show(dialog);</div>
-<div class="line"><span class="lineno">  237</span>        }</div>
+<p>Opens a configured table editor with the available zones and sends valid submissions to the add service. Shows service errors in the dialog or refreshes the grid and selects the saved table on success. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The control that raised the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The routed click event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00198">198</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  198</span>                                                                 {</div>
+<div class="line"><span class="lineno">  199</span>            var mainWindow = GetMainWindow();</div>
+<div class="line"><span class="lineno">  200</span>            <span class="keywordflow">if</span> (mainWindow == <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  201</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  202</span>            }</div>
+<div class="line"><span class="lineno">  203</span> </div>
+<div class="line"><span class="lineno">  204</span>            var dialog = <span class="keyword">new</span> AddEditTableDialog();</div>
+<div class="line"><span class="lineno">  205</span>            dialog.ApplyConfiguration(_configuration, GetAvailableZones());</div>
+<div class="line"><span class="lineno">  206</span> </div>
+<div class="line"><span class="lineno">  207</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  208</span> </div>
+<div class="line"><span class="lineno">  209</span>            dialog.SaveRequested += async (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  210</span>                <span class="keywordflow">if</span> (!dialog.ValidateForm(out var newTable) || newTable is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  211</span>                    <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  212</span>                }</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>                <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  215</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">  216</span>                    var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
+<div class="line"><span class="lineno">  217</span> </div>
+<div class="line"><span class="lineno">  218</span>                    var result = await tableService.AddAsync(newTable);</div>
+<div class="line"><span class="lineno">  219</span>                    <span class="keywordflow">if</span> (!result.IsSuccess) {</div>
+<div class="line"><span class="lineno">  220</span>                        <span class="keywordflow">if</span> (result.ValidationErrors.Count &gt; 0) {</div>
+<div class="line"><span class="lineno">  221</span>                            dialog.ApplyValidationErrors(result.ValidationErrors);</div>
+<div class="line"><span class="lineno">  222</span>                        } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  223</span>                            MessageBox.Show(</div>
+<div class="line"><span class="lineno">  224</span>                                result.Message ?? <span class="stringliteral">&quot;Failed to add table.&quot;</span>,</div>
+<div class="line"><span class="lineno">  225</span>                                <span class="stringliteral">&quot;Validation Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  226</span>                                MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  227</span>                                MessageBoxImage.Warning);</div>
+<div class="line"><span class="lineno">  228</span>                        }</div>
+<div class="line"><span class="lineno">  229</span>                        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  230</span>                    }</div>
+<div class="line"><span class="lineno">  231</span> </div>
+<div class="line"><span class="lineno">  232</span>                    await LoadTablesAsync(result.Data?.Id);</div>
+<div class="line"><span class="lineno">  233</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  234</span>                } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">  235</span>                    MessageBox.Show(</div>
+<div class="line"><span class="lineno">  236</span>                        $<span class="stringliteral">&quot;Failed to add table.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">  237</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  238</span>                        MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  239</span>                        MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  240</span>                }</div>
+<div class="line"><span class="lineno">  241</span>            };</div>
+<div class="line"><span class="lineno">  242</span> </div>
+<div class="line"><span class="lineno">  243</span>            mainWindow.DialogHost.Show(dialog);</div>
+<div class="line"><span class="lineno">  244</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -299,35 +314,39 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00318">318</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  319</span>        {</div>
-<div class="line"><span class="lineno">  320</span>            <span class="keywordflow">if</span> (TablesDataGrid.SelectedItem is not TableRowItem selectedRow)</div>
-<div class="line"><span class="lineno">  321</span>            {</div>
-<div class="line"><span class="lineno">  322</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  323</span>            }</div>
-<div class="line"><span class="lineno">  324</span> </div>
-<div class="line"><span class="lineno">  325</span>            var mainWindow = GetMainWindow();</div>
-<div class="line"><span class="lineno">  326</span>            <span class="keywordflow">if</span> (mainWindow == <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  327</span>            {</div>
-<div class="line"><span class="lineno">  328</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  329</span>            }</div>
-<div class="line"><span class="lineno">  330</span> </div>
-<div class="line"><span class="lineno">  331</span>            var dialog = <span class="keyword">new</span> DeleteTablesDialog();</div>
-<div class="line"><span class="lineno">  332</span> </div>
-<div class="line"><span class="lineno">  333</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  334</span> </div>
-<div class="line"><span class="lineno">  335</span>            dialog.DeleteRequested += async (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  336</span>            {</div>
-<div class="line"><span class="lineno">  337</span>                <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  338</span>                {</div>
-<div class="line"><span class="lineno">  339</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">  340</span>                    var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
-<div class="line"><span class="lineno">  341</span> </div>
-<div class="line"><span class="lineno">  342</span>                    var result = await tableService.DeleteAsync(selectedRow.Id);</div>
-<div class="line"><span class="lineno">  343</span>                    mainWindow.DialogHost.Close(dialog, result.IsSuccess);</div>
-<div class="line"><span class="lineno">  344</span> </div>
-<div class="line"><span class="lineno">  345</span>                    <span class="keywordflow">if</span> (!result.IsSuccess)</div>
-<div class="line"><span class="lineno">  346</span>                    {</div>
+<p>Confirms deletion of the selected table, calls the table service, and refreshes the list on success. Shows the cannot-delete dialog for unsuccessful service results and an error message for exceptions. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The control that raised the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The routed click event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00324">324</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  324</span>                                                                       {</div>
+<div class="line"><span class="lineno">  325</span>            <span class="keywordflow">if</span> (TablesDataGrid.SelectedItem is not TableRowItem selectedRow) {</div>
+<div class="line"><span class="lineno">  326</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  327</span>            }</div>
+<div class="line"><span class="lineno">  328</span> </div>
+<div class="line"><span class="lineno">  329</span>            var mainWindow = GetMainWindow();</div>
+<div class="line"><span class="lineno">  330</span>            <span class="keywordflow">if</span> (mainWindow == <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  331</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  332</span>            }</div>
+<div class="line"><span class="lineno">  333</span> </div>
+<div class="line"><span class="lineno">  334</span>            var dialog = <span class="keyword">new</span> DeleteTablesDialog();</div>
+<div class="line"><span class="lineno">  335</span> </div>
+<div class="line"><span class="lineno">  336</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  337</span> </div>
+<div class="line"><span class="lineno">  338</span>            dialog.DeleteRequested += async (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  339</span>                <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  340</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">  341</span>                    var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
+<div class="line"><span class="lineno">  342</span> </div>
+<div class="line"><span class="lineno">  343</span>                    var result = await tableService.DeleteAsync(selectedRow.Id);</div>
+<div class="line"><span class="lineno">  344</span>                    mainWindow.DialogHost.Close(dialog, result.IsSuccess);</div>
+<div class="line"><span class="lineno">  345</span> </div>
+<div class="line"><span class="lineno">  346</span>                    <span class="keywordflow">if</span> (!result.IsSuccess) {</div>
 <div class="line"><span class="lineno">  347</span>                        var cannotDeleteDialog = <span class="keyword">new</span> CannotDeleteTableDialog();</div>
 <div class="line"><span class="lineno">  348</span>                        cannotDeleteDialog.CloseRequested += (_, _) =&gt; mainWindow.DialogHost.Close(cannotDeleteDialog, <span class="keyword">false</span>);</div>
 <div class="line"><span class="lineno">  349</span>                        mainWindow.DialogHost.Show(cannotDeleteDialog);</div>
@@ -335,19 +354,17 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  351</span>                    }</div>
 <div class="line"><span class="lineno">  352</span> </div>
 <div class="line"><span class="lineno">  353</span>                    await LoadTablesAsync();</div>
-<div class="line"><span class="lineno">  354</span>                }</div>
-<div class="line"><span class="lineno">  355</span>                <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  356</span>                {</div>
-<div class="line"><span class="lineno">  357</span>                    MessageBox.Show(</div>
-<div class="line"><span class="lineno">  358</span>                        $<span class="stringliteral">&quot;Failed to delete table.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">  359</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  360</span>                        MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  361</span>                        MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  362</span>                }</div>
-<div class="line"><span class="lineno">  363</span>            };</div>
-<div class="line"><span class="lineno">  364</span> </div>
-<div class="line"><span class="lineno">  365</span>            mainWindow.DialogHost.Show(dialog);</div>
-<div class="line"><span class="lineno">  366</span>        }</div>
+<div class="line"><span class="lineno">  354</span>                } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">  355</span>                    MessageBox.Show(</div>
+<div class="line"><span class="lineno">  356</span>                        $<span class="stringliteral">&quot;Failed to delete table.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">  357</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  358</span>                        MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  359</span>                        MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  360</span>                }</div>
+<div class="line"><span class="lineno">  361</span>            };</div>
+<div class="line"><span class="lineno">  362</span> </div>
+<div class="line"><span class="lineno">  363</span>            mainWindow.DialogHost.Show(dialog);</div>
+<div class="line"><span class="lineno">  364</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -378,74 +395,71 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00239">239</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  240</span>        {</div>
-<div class="line"><span class="lineno">  241</span>            <span class="keywordflow">if</span> (TablesDataGrid.SelectedItem is not TableRowItem selectedRow)</div>
-<div class="line"><span class="lineno">  242</span>            {</div>
-<div class="line"><span class="lineno">  243</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  244</span>            }</div>
-<div class="line"><span class="lineno">  245</span> </div>
-<div class="line"><span class="lineno">  246</span>            var mainWindow = GetMainWindow();</div>
-<div class="line"><span class="lineno">  247</span>            <span class="keywordflow">if</span> (mainWindow == <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  248</span>            {</div>
-<div class="line"><span class="lineno">  249</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  250</span>            }</div>
-<div class="line"><span class="lineno">  251</span> </div>
-<div class="line"><span class="lineno">  252</span>            Table? freshTable;</div>
-<div class="line"><span class="lineno">  253</span>            <span class="keyword">using</span> (var scope = App.ServiceProvider.CreateScope())</div>
-<div class="line"><span class="lineno">  254</span>            {</div>
-<div class="line"><span class="lineno">  255</span>                var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
-<div class="line"><span class="lineno">  256</span>                freshTable = await tableService.GetByIdAsync(selectedRow.Id);</div>
-<div class="line"><span class="lineno">  257</span>            }</div>
-<div class="line"><span class="lineno">  258</span> </div>
-<div class="line"><span class="lineno">  259</span>            var targetTable = freshTable ?? selectedRow.Source;</div>
-<div class="line"><span class="lineno">  260</span> </div>
-<div class="line"><span class="lineno">  261</span>            var dialog = <span class="keyword">new</span> AddEditTableDialog(</div>
-<div class="line"><span class="lineno">  262</span>                targetTable.Id,</div>
-<div class="line"><span class="lineno">  263</span>                targetTable.Number?.ToString() ?? <span class="keywordtype">string</span>.Empty,</div>
-<div class="line"><span class="lineno">  264</span>                targetTable.Label ?? <span class="keywordtype">string</span>.Empty,</div>
-<div class="line"><span class="lineno">  265</span>                <span class="keywordtype">string</span>.IsNullOrWhiteSpace(targetTable.Zone) ? <span class="stringliteral">&quot;No zone&quot;</span> : targetTable.Zone,</div>
-<div class="line"><span class="lineno">  266</span>                targetTable.Seats.ToString());</div>
+<p>Fetches the selected table before opening the editor, using the displayed data if the service returns no table. Submits valid edits to the update service and refreshes the selected row after success. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The control that raised the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The routed click event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00252">252</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  252</span>                                                                        {</div>
+<div class="line"><span class="lineno">  253</span>            <span class="keywordflow">if</span> (TablesDataGrid.SelectedItem is not TableRowItem selectedRow) {</div>
+<div class="line"><span class="lineno">  254</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  255</span>            }</div>
+<div class="line"><span class="lineno">  256</span> </div>
+<div class="line"><span class="lineno">  257</span>            var mainWindow = GetMainWindow();</div>
+<div class="line"><span class="lineno">  258</span>            <span class="keywordflow">if</span> (mainWindow == <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  259</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  260</span>            }</div>
+<div class="line"><span class="lineno">  261</span> </div>
+<div class="line"><span class="lineno">  262</span>            Table? freshTable;</div>
+<div class="line"><span class="lineno">  263</span>            <span class="keyword">using</span> (var scope = App.ServiceProvider.CreateScope()) {</div>
+<div class="line"><span class="lineno">  264</span>                var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
+<div class="line"><span class="lineno">  265</span>                freshTable = await tableService.GetByIdAsync(selectedRow.Id);</div>
+<div class="line"><span class="lineno">  266</span>            }</div>
 <div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>            dialog.ApplyConfiguration(_configuration, GetAvailableZones());</div>
+<div class="line"><span class="lineno">  268</span>            var targetTable = freshTable ?? selectedRow.Source;</div>
 <div class="line"><span class="lineno">  269</span> </div>
-<div class="line"><span class="lineno">  270</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  271</span> </div>
-<div class="line"><span class="lineno">  272</span>            dialog.SaveRequested += async (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  273</span>            {</div>
-<div class="line"><span class="lineno">  274</span>                <span class="keywordflow">if</span> (!dialog.ValidateForm(out var updatedTable) || updatedTable is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  275</span>                {</div>
-<div class="line"><span class="lineno">  276</span>                    <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  277</span>                }</div>
+<div class="line"><span class="lineno">  270</span>            var dialog = <span class="keyword">new</span> AddEditTableDialog(</div>
+<div class="line"><span class="lineno">  271</span>                targetTable.Id,</div>
+<div class="line"><span class="lineno">  272</span>                targetTable.Number?.ToString() ?? <span class="keywordtype">string</span>.Empty,</div>
+<div class="line"><span class="lineno">  273</span>                targetTable.Label ?? <span class="keywordtype">string</span>.Empty,</div>
+<div class="line"><span class="lineno">  274</span>                <span class="keywordtype">string</span>.IsNullOrWhiteSpace(targetTable.Zone) ? <span class="stringliteral">&quot;No zone&quot;</span> : targetTable.Zone,</div>
+<div class="line"><span class="lineno">  275</span>                targetTable.Seats.ToString());</div>
+<div class="line"><span class="lineno">  276</span> </div>
+<div class="line"><span class="lineno">  277</span>            dialog.ApplyConfiguration(_configuration, GetAvailableZones());</div>
 <div class="line"><span class="lineno">  278</span> </div>
-<div class="line"><span class="lineno">  279</span>                <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  280</span>                {</div>
-<div class="line"><span class="lineno">  281</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">  282</span>                    var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
-<div class="line"><span class="lineno">  283</span> </div>
-<div class="line"><span class="lineno">  284</span>                    var result = await tableService.UpdateAsync(updatedTable);</div>
-<div class="line"><span class="lineno">  285</span>                    <span class="keywordflow">if</span> (!result.IsSuccess)</div>
-<div class="line"><span class="lineno">  286</span>                    {</div>
-<div class="line"><span class="lineno">  287</span>                        <span class="keywordflow">if</span> (result.ValidationErrors.Count &gt; 0)</div>
-<div class="line"><span class="lineno">  288</span>                        {</div>
-<div class="line"><span class="lineno">  289</span>                            dialog.ApplyValidationErrors(result.ValidationErrors);</div>
-<div class="line"><span class="lineno">  290</span>                        }</div>
-<div class="line"><span class="lineno">  291</span>                        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  292</span>                        {</div>
-<div class="line"><span class="lineno">  293</span>                            MessageBox.Show(</div>
-<div class="line"><span class="lineno">  294</span>                                result.Message ?? <span class="stringliteral">&quot;Failed to update table.&quot;</span>,</div>
-<div class="line"><span class="lineno">  295</span>                                <span class="stringliteral">&quot;Validation Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  296</span>                                MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  297</span>                                MessageBoxImage.Warning);</div>
-<div class="line"><span class="lineno">  298</span>                        }</div>
-<div class="line"><span class="lineno">  299</span>                        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  300</span>                    }</div>
-<div class="line"><span class="lineno">  301</span> </div>
-<div class="line"><span class="lineno">  302</span>                    await LoadTablesAsync(updatedTable.Id);</div>
-<div class="line"><span class="lineno">  303</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  304</span>                }</div>
-<div class="line"><span class="lineno">  305</span>                <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  306</span>                {</div>
+<div class="line"><span class="lineno">  279</span>            dialog.CancelRequested += (_, _) =&gt; mainWindow.DialogHost.Close(dialog, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  280</span> </div>
+<div class="line"><span class="lineno">  281</span>            dialog.SaveRequested += async (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  282</span>                <span class="keywordflow">if</span> (!dialog.ValidateForm(out var updatedTable) || updatedTable is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  283</span>                    <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  284</span>                }</div>
+<div class="line"><span class="lineno">  285</span> </div>
+<div class="line"><span class="lineno">  286</span>                <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  287</span>                    <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">  288</span>                    var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
+<div class="line"><span class="lineno">  289</span> </div>
+<div class="line"><span class="lineno">  290</span>                    var result = await tableService.UpdateAsync(updatedTable);</div>
+<div class="line"><span class="lineno">  291</span>                    <span class="keywordflow">if</span> (!result.IsSuccess) {</div>
+<div class="line"><span class="lineno">  292</span>                        <span class="keywordflow">if</span> (result.ValidationErrors.Count &gt; 0) {</div>
+<div class="line"><span class="lineno">  293</span>                            dialog.ApplyValidationErrors(result.ValidationErrors);</div>
+<div class="line"><span class="lineno">  294</span>                        } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  295</span>                            MessageBox.Show(</div>
+<div class="line"><span class="lineno">  296</span>                                result.Message ?? <span class="stringliteral">&quot;Failed to update table.&quot;</span>,</div>
+<div class="line"><span class="lineno">  297</span>                                <span class="stringliteral">&quot;Validation Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  298</span>                                MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  299</span>                                MessageBoxImage.Warning);</div>
+<div class="line"><span class="lineno">  300</span>                        }</div>
+<div class="line"><span class="lineno">  301</span>                        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  302</span>                    }</div>
+<div class="line"><span class="lineno">  303</span> </div>
+<div class="line"><span class="lineno">  304</span>                    await LoadTablesAsync(updatedTable.Id);</div>
+<div class="line"><span class="lineno">  305</span>                    mainWindow.DialogHost.Close(dialog, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  306</span>                } <span class="keywordflow">catch</span> (Exception ex) {</div>
 <div class="line"><span class="lineno">  307</span>                    MessageBox.Show(</div>
 <div class="line"><span class="lineno">  308</span>                        $<span class="stringliteral">&quot;Failed to update table.\n\n{ex.Message}&quot;</span>,</div>
 <div class="line"><span class="lineno">  309</span>                        <span class="stringliteral">&quot;Error&quot;</span>,</div>
@@ -482,18 +496,16 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00063">63</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   64</span>        {</div>
-<div class="line"><span class="lineno">   65</span>            <span class="keywordflow">while</span> (child is not <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">   66</span>            {</div>
-<div class="line"><span class="lineno">   67</span>                <span class="keywordflow">if</span> (child is DataGridRow row)</div>
-<div class="line"><span class="lineno">   68</span>                {</div>
-<div class="line"><span class="lineno">   69</span>                    <span class="keywordflow">return</span> row;</div>
-<div class="line"><span class="lineno">   70</span>                }</div>
-<div class="line"><span class="lineno">   71</span>                child = VisualTreeHelper.GetParent(child);</div>
-<div class="line"><span class="lineno">   72</span>            }</div>
-<div class="line"><span class="lineno">   73</span>            <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno">   74</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00070">70</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   70</span>                                                                                 {</div>
+<div class="line"><span class="lineno">   71</span>            <span class="keywordflow">while</span> (child is not <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">   72</span>                <span class="keywordflow">if</span> (child is DataGridRow row) {</div>
+<div class="line"><span class="lineno">   73</span>                    <span class="keywordflow">return</span> row;</div>
+<div class="line"><span class="lineno">   74</span>                }</div>
+<div class="line"><span class="lineno">   75</span>                child = VisualTreeHelper.GetParent(child);</div>
+<div class="line"><span class="lineno">   76</span>            }</div>
+<div class="line"><span class="lineno">   77</span>            <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">   78</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -520,16 +532,19 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00132">132</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  133</span>        {</div>
-<div class="line"><span class="lineno">  134</span>            <span class="keywordflow">return</span> TableRows</div>
-<div class="line"><span class="lineno">  135</span>                .Select(r =&gt; r.Source.Zone)</div>
-<div class="line"><span class="lineno">  136</span>                .Where(z =&gt; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(z) &amp;&amp; !z.Trim().Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase))</div>
-<div class="line"><span class="lineno">  137</span>                .Select(z =&gt; z!.Trim())</div>
-<div class="line"><span class="lineno">  138</span>                .Distinct(StringComparer.OrdinalIgnoreCase)</div>
-<div class="line"><span class="lineno">  139</span>                .OrderBy(z =&gt; z, StringComparer.OrdinalIgnoreCase)</div>
-<div class="line"><span class="lineno">  140</span>                .ToList();</div>
-<div class="line"><span class="lineno">  141</span>        }</div>
+<p>Collects trimmed named zones from the current grid and excludes the <code>No zone</code> placeholder. </p>
+<dl class="section return"><dt>Returns</dt><dd>The distinct named zones sorted without regard to case.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00141">141</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  141</span>                                                 {</div>
+<div class="line"><span class="lineno">  142</span>            <span class="keywordflow">return</span> TableRows</div>
+<div class="line"><span class="lineno">  143</span>                .Select(r =&gt; r.Source.Zone)</div>
+<div class="line"><span class="lineno">  144</span>                .Where(z =&gt; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(z) &amp;&amp; !z.Trim().Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase))</div>
+<div class="line"><span class="lineno">  145</span>                .Select(z =&gt; z!.Trim())</div>
+<div class="line"><span class="lineno">  146</span>                .Distinct(StringComparer.OrdinalIgnoreCase)</div>
+<div class="line"><span class="lineno">  147</span>                .OrderBy(z =&gt; z, StringComparer.OrdinalIgnoreCase)</div>
+<div class="line"><span class="lineno">  148</span>                .ToList();</div>
+<div class="line"><span class="lineno">  149</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -556,10 +571,10 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00051">51</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   52</span>        {</div>
-<div class="line"><span class="lineno">   53</span>            <span class="keywordflow">return</span> Window.GetWindow(<span class="keyword">this</span>) as MainWindow;</div>
-<div class="line"><span class="lineno">   54</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00060">60</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>                                            {</div>
+<div class="line"><span class="lineno">   61</span>            <span class="keywordflow">return</span> Window.GetWindow(<span class="keyword">this</span>) as MainWindow;</div>
+<div class="line"><span class="lineno">   62</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -586,36 +601,41 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00076">76</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   77</span>        {</div>
-<div class="line"><span class="lineno">   78</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">   79</span> </div>
-<div class="line"><span class="lineno">   80</span>            var configurationService = scope.ServiceProvider.GetRequiredService&lt;IConfigurationService&gt;();</div>
-<div class="line"><span class="lineno">   81</span>            var configuration = await configurationService.GetAsync();</div>
-<div class="line"><span class="lineno">   82</span> </div>
-<div class="line"><span class="lineno">   83</span>            <span class="keywordflow">if</span> (configuration is <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">   84</span>            {</div>
-<div class="line"><span class="lineno">   85</span>                <span class="keywordflow">throw</span> <span class="keyword">new</span> InvalidOperationException(<span class="stringliteral">&quot;Initial configuration does not exist.&quot;</span>);</div>
-<div class="line"><span class="lineno">   86</span>            }</div>
+<p>Loads the application configuration and applies table column visibility and identifier order. </p>
+<dl class="section return"><dt>Returns</dt><dd>A task that completes after the grid configuration is applied.</dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">InvalidOperationException</td><td>The initial configuration is unavailable.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00085">85</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>                                                    {</div>
+<div class="line"><span class="lineno">   86</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
 <div class="line"><span class="lineno">   87</span> </div>
-<div class="line"><span class="lineno">   88</span>            _configuration = configuration;</div>
-<div class="line"><span class="lineno">   89</span> </div>
-<div class="line"><span class="lineno">   90</span>            TablesDataGrid.Columns[0].Visibility = configuration.TableNumberVisible ? Visibility.Visible : Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   91</span>            TablesDataGrid.Columns[1].Visibility = configuration.TableLabelVisible ? Visibility.Visible : Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   92</span>            TablesDataGrid.Columns[2].Visibility = configuration.TableZoneVisible ? Visibility.Visible : Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   93</span> </div>
-<div class="line"><span class="lineno">   94</span>            <span class="keywordflow">if</span> (configuration.TableIdentifierOrder == <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#aca758831a677e56dd280c9017aba2434">TableIdentifierOrder</a>.LabelThenNumber)</div>
-<div class="line"><span class="lineno">   95</span>            {</div>
-<div class="line"><span class="lineno">   96</span>                TablesDataGrid.Columns[0].DisplayIndex = 1;</div>
-<div class="line"><span class="lineno">   97</span>                TablesDataGrid.Columns[1].DisplayIndex = 0;</div>
-<div class="line"><span class="lineno">   98</span>            }</div>
-<div class="line"><span class="lineno">   99</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  100</span>            {</div>
-<div class="line"><span class="lineno">  101</span>                TablesDataGrid.Columns[0].DisplayIndex = 0;</div>
-<div class="line"><span class="lineno">  102</span>                TablesDataGrid.Columns[1].DisplayIndex = 1;</div>
-<div class="line"><span class="lineno">  103</span>            }</div>
-<div class="line"><span class="lineno">  104</span>        }</div>
-<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html_aca758831a677e56dd280c9017aba2434"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#aca758831a677e56dd280c9017aba2434">RestaurantReservationSystem.Core.Enums.TableIdentifierOrder</a></div><div class="ttdeci">TableIdentifierOrder</div><div class="ttdef"><b>Definition</b> <a href="TableIdentifierOrder_8cs_source.html#l00002">TableIdentifierOrder.cs:2</a></div></div>
+<div class="line"><span class="lineno">   88</span>            var configurationService = scope.ServiceProvider.GetRequiredService&lt;IConfigurationService&gt;();</div>
+<div class="line"><span class="lineno">   89</span>            var configuration = await configurationService.GetAsync();</div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>            <span class="keywordflow">if</span> (configuration is <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">   92</span>                <span class="keywordflow">throw</span> <span class="keyword">new</span> InvalidOperationException(<span class="stringliteral">&quot;Initial configuration does not exist.&quot;</span>);</div>
+<div class="line"><span class="lineno">   93</span>            }</div>
+<div class="line"><span class="lineno">   94</span> </div>
+<div class="line"><span class="lineno">   95</span>            _configuration = configuration;</div>
+<div class="line"><span class="lineno">   96</span> </div>
+<div class="line"><span class="lineno">   97</span>            TablesDataGrid.Columns[0].Visibility = configuration.TableNumberVisible ? Visibility.Visible : Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">   98</span>            TablesDataGrid.Columns[1].Visibility = configuration.TableLabelVisible ? Visibility.Visible : Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">   99</span>            TablesDataGrid.Columns[2].Visibility = configuration.TableZoneVisible ? Visibility.Visible : Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">  100</span> </div>
+<div class="line"><span class="lineno">  101</span>            <span class="keywordflow">if</span> (configuration.TableIdentifierOrder == <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#aca758831a677e56dd280c9017aba2434">TableIdentifierOrder</a>.LabelThenNumber) {</div>
+<div class="line"><span class="lineno">  102</span>                TablesDataGrid.Columns[0].DisplayIndex = 1;</div>
+<div class="line"><span class="lineno">  103</span>                TablesDataGrid.Columns[1].DisplayIndex = 0;</div>
+<div class="line"><span class="lineno">  104</span>            } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  105</span>                TablesDataGrid.Columns[0].DisplayIndex = 0;</div>
+<div class="line"><span class="lineno">  106</span>                TablesDataGrid.Columns[1].DisplayIndex = 1;</div>
+<div class="line"><span class="lineno">  107</span>            }</div>
+<div class="line"><span class="lineno">  108</span>        }</div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html_aca758831a677e56dd280c9017aba2434"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#aca758831a677e56dd280c9017aba2434">RestaurantReservationSystem.Core.Enums.TableIdentifierOrder</a></div><div class="ttdeci">TableIdentifierOrder</div><div class="ttdoc">Defines whether the number or the label appears first in a table identifier.</div><div class="ttdef"><b>Definition</b> <a href="TableIdentifierOrder_8cs_source.html#l00006">TableIdentifierOrder.cs:6</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -642,31 +662,37 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00106">106</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  107</span>        {</div>
-<div class="line"><span class="lineno">  108</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">  109</span>            var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
-<div class="line"><span class="lineno">  110</span> </div>
-<div class="line"><span class="lineno">  111</span>            var tables = await tableService.GetAllAsync();</div>
-<div class="line"><span class="lineno">  112</span> </div>
-<div class="line"><span class="lineno">  113</span>            TableRows.Clear();</div>
-<div class="line"><span class="lineno">  114</span>            <span class="keywordflow">foreach</span> (var table <span class="keywordflow">in</span> tables)</div>
-<div class="line"><span class="lineno">  115</span>            {</div>
-<div class="line"><span class="lineno">  116</span>                TableRows.Add(<span class="keyword">new</span> TableRowItem { Source = table });</div>
-<div class="line"><span class="lineno">  117</span>            }</div>
+<p>Replaces the grid rows with the tables returned by the service and refreshes the selection-dependent actions. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">selectTableId</td><td>The identifier to select and scroll to when present in the refreshed list.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A task that completes after the grid is updated.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00115">115</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  115</span>                                                                    {</div>
+<div class="line"><span class="lineno">  116</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">  117</span>            var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
 <div class="line"><span class="lineno">  118</span> </div>
-<div class="line"><span class="lineno">  119</span>            <span class="keywordflow">if</span> (selectTableId.HasValue)</div>
-<div class="line"><span class="lineno">  120</span>            {</div>
-<div class="line"><span class="lineno">  121</span>                var target = TableRows.FirstOrDefault(t =&gt; t.Id == selectTableId.Value);</div>
-<div class="line"><span class="lineno">  122</span>                <span class="keywordflow">if</span> (target is not <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  123</span>                {</div>
-<div class="line"><span class="lineno">  124</span>                    TablesDataGrid.SelectedItem = target;</div>
-<div class="line"><span class="lineno">  125</span>                    TablesDataGrid.ScrollIntoView(target);</div>
-<div class="line"><span class="lineno">  126</span>                }</div>
-<div class="line"><span class="lineno">  127</span>            }</div>
-<div class="line"><span class="lineno">  128</span> </div>
-<div class="line"><span class="lineno">  129</span>            UpdateActionButtonsState();</div>
-<div class="line"><span class="lineno">  130</span>        }</div>
+<div class="line"><span class="lineno">  119</span>            var tables = await tableService.GetAllAsync();</div>
+<div class="line"><span class="lineno">  120</span> </div>
+<div class="line"><span class="lineno">  121</span>            TableRows.Clear();</div>
+<div class="line"><span class="lineno">  122</span>            <span class="keywordflow">foreach</span> (var table <span class="keywordflow">in</span> tables) {</div>
+<div class="line"><span class="lineno">  123</span>                TableRows.Add(<span class="keyword">new</span> TableRowItem { Source = table });</div>
+<div class="line"><span class="lineno">  124</span>            }</div>
+<div class="line"><span class="lineno">  125</span> </div>
+<div class="line"><span class="lineno">  126</span>            <span class="keywordflow">if</span> (selectTableId.HasValue) {</div>
+<div class="line"><span class="lineno">  127</span>                var target = TableRows.FirstOrDefault(t =&gt; t.Id == selectTableId.Value);</div>
+<div class="line"><span class="lineno">  128</span>                <span class="keywordflow">if</span> (target is not <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  129</span>                    TablesDataGrid.SelectedItem = target;</div>
+<div class="line"><span class="lineno">  130</span>                    TablesDataGrid.ScrollIntoView(target);</div>
+<div class="line"><span class="lineno">  131</span>                }</div>
+<div class="line"><span class="lineno">  132</span>            }</div>
+<div class="line"><span class="lineno">  133</span> </div>
+<div class="line"><span class="lineno">  134</span>            UpdateActionButtonsState();</div>
+<div class="line"><span class="lineno">  135</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -697,16 +723,24 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00164">164</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  165</span>        {</div>
-<div class="line"><span class="lineno">  166</span>            var row = FindVisualParentRow(e.OriginalSource as DependencyObject);</div>
-<div class="line"><span class="lineno">  167</span>            <span class="keywordflow">if</span> (row is not <span class="keyword">null</span> &amp;&amp; row.IsSelected)</div>
-<div class="line"><span class="lineno">  168</span>            {</div>
-<div class="line"><span class="lineno">  169</span>                e.Handled = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  170</span>                TablesDataGrid.SelectedItem = <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno">  171</span>                UpdateActionButtonsState();</div>
-<div class="line"><span class="lineno">  172</span>            }</div>
-<div class="line"><span class="lineno">  173</span>        }</div>
+<p>Clears the grid selection and refreshes the action buttons when the selected row is clicked again. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The grid receiving the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The mouse event data used to locate the clicked element.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00179">179</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  179</span>                                                                                                      {</div>
+<div class="line"><span class="lineno">  180</span>            var row = FindVisualParentRow(e.OriginalSource as DependencyObject);</div>
+<div class="line"><span class="lineno">  181</span>            <span class="keywordflow">if</span> (row is not <span class="keyword">null</span> &amp;&amp; row.IsSelected) {</div>
+<div class="line"><span class="lineno">  182</span>                e.Handled = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  183</span>                TablesDataGrid.SelectedItem = <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">  184</span>                UpdateActionButtonsState();</div>
+<div class="line"><span class="lineno">  185</span>            }</div>
+<div class="line"><span class="lineno">  186</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -737,10 +771,10 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00175">175</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  176</span>        {</div>
-<div class="line"><span class="lineno">  177</span>            UpdateActionButtonsState();</div>
-<div class="line"><span class="lineno">  178</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00188">188</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  188</span>                                                                                                 {</div>
+<div class="line"><span class="lineno">  189</span>            UpdateActionButtonsState();</div>
+<div class="line"><span class="lineno">  190</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -771,24 +805,30 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00145">145</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  146</span>        {</div>
-<div class="line"><span class="lineno">  147</span>            Loaded -= TablesView_Loaded;</div>
-<div class="line"><span class="lineno">  148</span> </div>
-<div class="line"><span class="lineno">  149</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  150</span>            {</div>
-<div class="line"><span class="lineno">  151</span>                await LoadConfigurationAsync();</div>
-<div class="line"><span class="lineno">  152</span>                await LoadTablesAsync();</div>
-<div class="line"><span class="lineno">  153</span>            }</div>
-<div class="line"><span class="lineno">  154</span>            <span class="keywordflow">catch</span> (Exception ex)</div>
-<div class="line"><span class="lineno">  155</span>            {</div>
-<div class="line"><span class="lineno">  156</span>                MessageBox.Show(</div>
-<div class="line"><span class="lineno">  157</span>                    $<span class="stringliteral">&quot;Failed to load tables.\n\n{ex.Message}&quot;</span>,</div>
-<div class="line"><span class="lineno">  158</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
-<div class="line"><span class="lineno">  159</span>                    MessageBoxButton.OK,</div>
-<div class="line"><span class="lineno">  160</span>                    MessageBoxImage.Error);</div>
-<div class="line"><span class="lineno">  161</span>            }</div>
-<div class="line"><span class="lineno">  162</span>        }</div>
+<p>Loads configuration and table rows on the first load and reports initialization failures. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The source of the event.</td></tr>
+    <tr><td class="paramname">e</td><td>The event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00159">159</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  159</span>                                                                               {</div>
+<div class="line"><span class="lineno">  160</span>            Loaded -= TablesView_Loaded;</div>
+<div class="line"><span class="lineno">  161</span> </div>
+<div class="line"><span class="lineno">  162</span>            <span class="keywordflow">try</span> {</div>
+<div class="line"><span class="lineno">  163</span>                await LoadConfigurationAsync();</div>
+<div class="line"><span class="lineno">  164</span>                await LoadTablesAsync();</div>
+<div class="line"><span class="lineno">  165</span>            } <span class="keywordflow">catch</span> (Exception ex) {</div>
+<div class="line"><span class="lineno">  166</span>                MessageBox.Show(</div>
+<div class="line"><span class="lineno">  167</span>                    $<span class="stringliteral">&quot;Failed to load tables.\n\n{ex.Message}&quot;</span>,</div>
+<div class="line"><span class="lineno">  168</span>                    <span class="stringliteral">&quot;Error&quot;</span>,</div>
+<div class="line"><span class="lineno">  169</span>                    MessageBoxButton.OK,</div>
+<div class="line"><span class="lineno">  170</span>                    MessageBoxImage.Error);</div>
+<div class="line"><span class="lineno">  171</span>            }</div>
+<div class="line"><span class="lineno">  172</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -815,12 +855,12 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00056">56</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   57</span>        {</div>
-<div class="line"><span class="lineno">   58</span>            <span class="keywordtype">bool</span> hasSelection = TablesDataGrid.SelectedItem is TableRowItem;</div>
-<div class="line"><span class="lineno">   59</span>            EditButton.IsEnabled = hasSelection;</div>
-<div class="line"><span class="lineno">   60</span>            DeleteButton.IsEnabled = hasSelection;</div>
-<div class="line"><span class="lineno">   61</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00064">64</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   64</span>                                                {</div>
+<div class="line"><span class="lineno">   65</span>            <span class="keywordtype">bool</span> hasSelection = TablesDataGrid.SelectedItem is TableRowItem;</div>
+<div class="line"><span class="lineno">   66</span>            EditButton.IsEnabled = hasSelection;</div>
+<div class="line"><span class="lineno">   67</span>            DeleteButton.IsEnabled = hasSelection;</div>
+<div class="line"><span class="lineno">   68</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -845,7 +885,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00030">30</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00036">36</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -870,8 +910,8 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00034">34</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   34</span>{ <span class="keyword">get</span>; } = <span class="keyword">new</span>();</div>
+<p class="definition">Definition at line <a class="el" href="TablesView_8xaml_8cs_source.html#l00040">40</a> of file <a class="el" href="TablesView_8xaml_8cs_source.html">TablesView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   40</span>{ <span class="keyword">get</span>; } = <span class="keyword">new</span>();</div>
 </div><!-- fragment -->
 </div>
 </div>

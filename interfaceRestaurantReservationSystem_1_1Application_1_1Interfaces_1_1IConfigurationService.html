@@ -102,24 +102,30 @@ $(function(){initNavTree('interfaceRestaurantReservationSystem_1_1Application_1_
   <div class="headertitle"><div class="title">RestaurantReservationSystem.Application.Interfaces.IConfigurationService Interface Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Defines operations for reading and creating the initial application configuration.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.Application.Interfaces.IConfigurationService:</div>
 <div class="dyncontent">
  <div class="center">
   <img src="interfaceRestaurantReservationSystem_1_1Application_1_1Interfaces_1_1IConfigurationService.png" usemap="#RestaurantReservationSystem_2EApplication_2EInterfaces_2EIConfigurationService_map" alt=""/>
   <map id="RestaurantReservationSystem_2EApplication_2EInterfaces_2EIConfigurationService_map" name="RestaurantReservationSystem_2EApplication_2EInterfaces_2EIConfigurationService_map">
-<area href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ConfigurationService.html" alt="RestaurantReservationSystem.Application.Services.ConfigurationService" shape="rect" coords="0,56,433,80"/>
+<area href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ConfigurationService.html" title="Reads and initializes the configuration that governs reservation and table fields." alt="RestaurantReservationSystem.Application.Services.ConfigurationService" shape="rect" coords="0,56,433,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aa368f384217962ea2a8f34ecc7a897da" id="r_aa368f384217962ea2a8f34ecc7a897da"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html">InitialConfiguration</a>?&gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa368f384217962ea2a8f34ecc7a897da">GetAsync</a> ()</td></tr>
+<tr class="memdesc:aa368f384217962ea2a8f34ecc7a897da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves the initial application configuration.  <br /></td></tr>
 <tr class="memitem:a87ff82411c11dfceea518636c5a310f8" id="r_a87ff82411c11dfceea518636c5a310f8"><td class="memItemLeft">Task&lt; <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1OperationResults_1_1OperationResult.html">OperationResult</a>&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html">InitialConfiguration</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a87ff82411c11dfceea518636c5a310f8">SaveInitialAsync</a> (<a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html">InitialConfiguration</a> configuration)</td></tr>
+<tr class="memdesc:a87ff82411c11dfceea518636c5a310f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates the initial application configuration once.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="IConfigurationService_8cs_source.html#l00005">5</a> of file <a class="el" href="IConfigurationService_8cs_source.html">IConfigurationService.cs</a>.</p>
+<div class="textblock"><p>Defines operations for reading and creating the initial application configuration. </p>
+
+<p class="definition">Definition at line <a class="el" href="IConfigurationService_8cs_source.html#l00009">9</a> of file <a class="el" href="IConfigurationService_8cs_source.html">IConfigurationService.cs</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="aa368f384217962ea2a8f34ecc7a897da" name="aa368f384217962ea2a8f34ecc7a897da"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa368f384217962ea2a8f34ecc7a897da">&#9670;&#160;</a></span>GetAsync()</h2>
@@ -135,6 +141,9 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Retrieves the initial application configuration. </p>
+<dl class="section return"><dt>Returns</dt><dd>A task containing the configuration, or <code>null</code> if it is absent or the database cannot be reached.</dd></dl>
 
 <p>Implemented in <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ConfigurationService.html#a8be5b3aae18a944c9806153a8586d5c2">RestaurantReservationSystem.Application.Services.ConfigurationService</a>.</p>
 
@@ -154,6 +163,22 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Creates the initial application configuration once. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">configuration</td><td>The field visibility, required field, and table identifier settings to save.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A task containing the saved configuration, validation errors, or a failure if the configuration already exists.</dd></dl>
+<p>At least one customer field and at least one of the table number or label must each be both visible and required. The table identifier order must be a defined enum value. The service applies pending migrations before saving the configuration with its fixed identifier. </p>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">ArgumentNullException</td><td>The configuration is <code>null</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 <p>Implemented in <a class="el" href="classRestaurantReservationSystem_1_1Application_1_1Services_1_1ConfigurationService.html#a5669a326287cdc02ac1ba139d70517f7">RestaurantReservationSystem.Application.Services.ConfigurationService</a>.</p>
 

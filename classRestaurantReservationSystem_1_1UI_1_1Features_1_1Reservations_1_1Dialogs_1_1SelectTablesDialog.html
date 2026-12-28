@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Features_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Features.Reservations.Dialogs.SelectTablesDialog Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Presents searchable, zone-grouped tables for assigning to a reservation or selecting as filter criteria.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.Dialogs.SelectTablesDialog:</div>
 <div class="dyncontent">
@@ -112,12 +115,16 @@ Inheritance diagram for RestaurantReservationSystem.UI.Features.Reservations.Dia
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:TableItem" id="r_TableItem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog_1_1TableItem.html">TableItem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keeps the table identifier, zone, capacity, availability, and editable selection state for one picker row.  <a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog_1_1TableItem.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a082426b6b47d3d8b4f8bd5d3bf1e5330" id="r_a082426b6b47d3d8b4f8bd5d3bf1e5330"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a082426b6b47d3d8b4f8bd5d3bf1e5330">SelectTablesDialog</a> (bool isFilterMode=false)</td></tr>
+<tr class="memdesc:a082426b6b47d3d8b4f8bd5d3bf1e5330"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the picker and its selection summary, hiding the reservation details and capacity section in filter mode.  <br /></td></tr>
 <tr class="memitem:a194c4a3b87eecc2233b3522496c9f194" id="r_a194c4a3b87eecc2233b3522496c9f194"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a194c4a3b87eecc2233b3522496c9f194">SetReservationDetails</a> (string date, string time, int guests)</td></tr>
+<tr class="memdesc:a194c4a3b87eecc2233b3522496c9f194"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows the requested date, time, and guest count and refreshes the capacity summary.  <br /></td></tr>
 <tr class="memitem:a3038f2dcfbf9b2a59943842bf3acf449" id="r_a3038f2dcfbf9b2a59943842bf3acf449"><td class="memItemLeft">async Task&#160;</td><td class="memItemRight"><a class="el" href="#a3038f2dcfbf9b2a59943842bf3acf449">LoadTablesAsync</a> (DateOnly date, TimeOnly time, int guests, IEnumerable&lt; int &gt; preselectedTableIds, int? excludeReservationId=null, bool checkAvailability=true)</td></tr>
+<tr class="memdesc:a3038f2dcfbf9b2a59943842bf3acf449"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads configuration and tables, applies the previous selection, and rebuilds the picker.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -134,18 +141,26 @@ Events</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:a371dadeec4985d4bfc3a3abfa73ebb55" id="r_a371dadeec4985d4bfc3a3abfa73ebb55"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a371dadeec4985d4bfc3a3abfa73ebb55">FormatZoneName</a> (string? zone)</td></tr>
+<tr class="memdesc:a371dadeec4985d4bfc3a3abfa73ebb55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Normalizes hidden or blank zones and case variants of the placeholder to <code>No zone</code>.  <br /></td></tr>
 <tr class="memitem:a1e20d857be8313cb1971a66675c74834" id="r_a1e20d857be8313cb1971a66675c74834"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a1e20d857be8313cb1971a66675c74834">FormatIdentifier</a> (<a class="el" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog_1_1TableItem.html">TableItem</a> table)</td></tr>
+<tr class="memdesc:a1e20d857be8313cb1971a66675c74834"><td class="mdescLeft">&#160;</td><td class="mdescRight">Combines the visible number and label in the configured order, falling back to the table's database identifier.  <br /></td></tr>
 <tr class="memitem:a18c89ea037ee5aac7190bf70d7a3c92d" id="r_a18c89ea037ee5aac7190bf70d7a3c92d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a18c89ea037ee5aac7190bf70d7a3c92d">RenderTables</a> ()</td></tr>
+<tr class="memdesc:a18c89ea037ee5aac7190bf70d7a3c92d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rebuilds collapsible zone groups from table labels matching the search text without regard to case. Preserves the picker items' selection state and the groups' collapsed state.  <br /></td></tr>
 <tr class="memitem:a7f7a848b6a0604eab83991bb6ecbe650" id="r_a7f7a848b6a0604eab83991bb6ecbe650"><td class="memItemLeft">FrameworkElement&#160;</td><td class="memItemRight"><a class="el" href="#a7f7a848b6a0604eab83991bb6ecbe650">CreateTableRow</a> (<a class="el" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog_1_1TableItem.html">TableItem</a> table)</td></tr>
+<tr class="memdesc:a7f7a848b6a0604eab83991bb6ecbe650"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a checkbox row and wires selection changes to the summary. Disables unavailable unselected tables and highlights unavailable selections so they can be removed.  <br /></td></tr>
 <tr class="memitem:a37dec934543f5fb95ea4535ac14f15a6" id="r_a37dec934543f5fb95ea4535ac14f15a6"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a37dec934543f5fb95ea4535ac14f15a6">GetTableLabel</a> (<a class="el" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1SelectTablesDialog_1_1TableItem.html">TableItem</a> table)</td></tr>
+<tr class="memdesc:a37dec934543f5fb95ea4535ac14f15a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the table row's display and search label with the identifier, seating capacity, and named zone when available.  <br /></td></tr>
 <tr class="memitem:aa629f0609290c7d51cb1c87adb2ffc3d" id="r_aa629f0609290c7d51cb1c87adb2ffc3d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa629f0609290c7d51cb1c87adb2ffc3d">UpdateSummary</a> ()</td></tr>
+<tr class="memdesc:aa629f0609290c7d51cb1c87adb2ffc3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the selection count and conflict warning, and disables confirmation when an unavailable table is selected. <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html" title="Represents a scheduled restaurant booking with guest details, a ReservationStatus,...">Reservation</a> mode also displays total seats and warns when the selection cannot seat the party.  <br /></td></tr>
 <tr class="memitem:aa346b2f9566469e905c96e846a933252" id="r_aa346b2f9566469e905c96e846a933252"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa346b2f9566469e905c96e846a933252">SearchBox_TextChanged</a> (object sender, TextChangedEventArgs e)</td></tr>
 <tr class="memitem:a8a3834cd29015aa93f78342a136d4f1b" id="r_a8a3834cd29015aa93f78342a136d4f1b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8a3834cd29015aa93f78342a136d4f1b">Cancel_Click</a> (object sender, RoutedEventArgs e)</td></tr>
 <tr class="memitem:a5df1ee83bbe9f3b97611a7e9a8f72755" id="r_a5df1ee83bbe9f3b97611a7e9a8f72755"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5df1ee83bbe9f3b97611a7e9a8f72755">Confirm_Click</a> (object sender, RoutedEventArgs e)</td></tr>
+<tr class="memdesc:a5df1ee83bbe9f3b97611a7e9a8f72755"><td class="mdescLeft">&#160;</td><td class="mdescRight">Raises the confirmation request only when none of the selected tables is unavailable.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
 <tr class="memitem:abf8c5c977355cdeaff183e82c7ff1dc7" id="r_abf8c5c977355cdeaff183e82c7ff1dc7"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#abf8c5c977355cdeaff183e82c7ff1dc7">ZoneSortOrder</a> (string zoneName)</td></tr>
+<tr class="memdesc:abf8c5c977355cdeaff183e82c7ff1dc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ranks the <code>No zone</code> group after named zones.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -156,8 +171,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a02e553db06a0b5968c5a303c935e8355" id="r_a02e553db06a0b5968c5a303c935e8355"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a02e553db06a0b5968c5a303c935e8355">_guests</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00013">13</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="textblock"><p>Presents searchable, zone-grouped tables for assigning to a reservation or selecting as filter criteria. </p>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00016">16</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a082426b6b47d3d8b4f8bd5d3bf1e5330" name="a082426b6b47d3d8b4f8bd5d3bf1e5330"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a082426b6b47d3d8b4f8bd5d3bf1e5330">&#9670;&#160;</a></span>SelectTablesDialog()</h2>
@@ -182,20 +198,27 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00055">55</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   56</span>        {</div>
-<div class="line"><span class="lineno">   57</span>            _isFilterMode = isFilterMode;</div>
-<div class="line"><span class="lineno">   58</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   59</span> </div>
-<div class="line"><span class="lineno">   60</span>            <span class="keywordflow">if</span> (_isFilterMode)</div>
-<div class="line"><span class="lineno">   61</span>            {</div>
-<div class="line"><span class="lineno">   62</span>                ReservationDetailsGrid.Visibility = Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   63</span>                CapacityWarningContainer.Visibility = Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">   64</span>            }</div>
-<div class="line"><span class="lineno">   65</span> </div>
-<div class="line"><span class="lineno">   66</span>            RenderTables();</div>
-<div class="line"><span class="lineno">   67</span>            UpdateSummary();</div>
-<div class="line"><span class="lineno">   68</span>        }</div>
+<p>Initializes the picker and its selection summary, hiding the reservation details and capacity section in filter mode. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">isFilterMode</td><td>Whether to present the picker for filtering instead of reservation assignment.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00061">61</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   61</span>                                                           {</div>
+<div class="line"><span class="lineno">   62</span>            _isFilterMode = isFilterMode;</div>
+<div class="line"><span class="lineno">   63</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   64</span> </div>
+<div class="line"><span class="lineno">   65</span>            <span class="keywordflow">if</span> (_isFilterMode) {</div>
+<div class="line"><span class="lineno">   66</span>                ReservationDetailsGrid.Visibility = Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">   67</span>                CapacityWarningContainer.Visibility = Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">   68</span>            }</div>
+<div class="line"><span class="lineno">   69</span> </div>
+<div class="line"><span class="lineno">   70</span>            RenderTables();</div>
+<div class="line"><span class="lineno">   71</span>            UpdateSummary();</div>
+<div class="line"><span class="lineno">   72</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -227,10 +250,10 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00473">473</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  474</span>        {</div>
-<div class="line"><span class="lineno">  475</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">  476</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00482">482</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  482</span>                                                                    {</div>
+<div class="line"><span class="lineno">  483</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">  484</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -261,15 +284,23 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00478">478</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  479</span>        {</div>
-<div class="line"><span class="lineno">  480</span>            <span class="keywordflow">if</span> (_tables.Any(table =&gt; table.IsSelected &amp;&amp; !table.IsAvailable))</div>
-<div class="line"><span class="lineno">  481</span>            {</div>
-<div class="line"><span class="lineno">  482</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  483</span>            }</div>
-<div class="line"><span class="lineno">  484</span> </div>
-<div class="line"><span class="lineno">  485</span>            ConfirmRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">  486</span>        }</div>
+<p>Raises the confirmation request only when none of the selected tables is unavailable. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sender</td><td>The control that raised the click.</td></tr>
+    <tr><td class="paramname">e</td><td>The routed click event data.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00491">491</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  491</span>                                                                     {</div>
+<div class="line"><span class="lineno">  492</span>            <span class="keywordflow">if</span> (_tables.Any(table =&gt; table.IsSelected &amp;&amp; !table.IsAvailable)) {</div>
+<div class="line"><span class="lineno">  493</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  494</span>            }</div>
+<div class="line"><span class="lineno">  495</span> </div>
+<div class="line"><span class="lineno">  496</span>            ConfirmRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">  497</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -296,118 +327,114 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00313">313</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  314</span>        {</div>
-<div class="line"><span class="lineno">  315</span>            <span class="keywordflow">if</span> (!table.IsAvailable &amp;&amp; !table.IsSelected)</div>
-<div class="line"><span class="lineno">  316</span>            {</div>
-<div class="line"><span class="lineno">  317</span>                var unavailableBorder = <span class="keyword">new</span> Border</div>
-<div class="line"><span class="lineno">  318</span>                {</div>
-<div class="line"><span class="lineno">  319</span>                    Background = Brushes.Transparent,</div>
-<div class="line"><span class="lineno">  320</span>                    CornerRadius = <span class="keyword">new</span> CornerRadius(6),</div>
-<div class="line"><span class="lineno">  321</span>                    Padding = <span class="keyword">new</span> Thickness(8, 6, 8, 6),</div>
-<div class="line"><span class="lineno">  322</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 4)</div>
-<div class="line"><span class="lineno">  323</span>                };</div>
-<div class="line"><span class="lineno">  324</span> </div>
-<div class="line"><span class="lineno">  325</span>                var unavailableRow = <span class="keyword">new</span> Grid();</div>
-<div class="line"><span class="lineno">  326</span> </div>
-<div class="line"><span class="lineno">  327</span>                var disabledCheckBox = <span class="keyword">new</span> CheckBox</div>
-<div class="line"><span class="lineno">  328</span>                {</div>
-<div class="line"><span class="lineno">  329</span>                    Content = GetTableLabel(table),</div>
-<div class="line"><span class="lineno">  330</span>                    IsChecked = <span class="keyword">false</span>,</div>
-<div class="line"><span class="lineno">  331</span>                    IsEnabled = <span class="keyword">false</span>,</div>
-<div class="line"><span class="lineno">  332</span>                    FontSize = 13,</div>
-<div class="line"><span class="lineno">  333</span>                    Foreground = (Brush)FindResource(<span class="stringliteral">&quot;SecondaryText&quot;</span>),</div>
-<div class="line"><span class="lineno">  334</span>                    VerticalContentAlignment = VerticalAlignment.Center</div>
-<div class="line"><span class="lineno">  335</span>                };</div>
-<div class="line"><span class="lineno">  336</span> </div>
-<div class="line"><span class="lineno">  337</span>                var unavailableText = <span class="keyword">new</span> TextBlock</div>
-<div class="line"><span class="lineno">  338</span>                {</div>
-<div class="line"><span class="lineno">  339</span>                    Text = <span class="stringliteral">&quot;Unavailable&quot;</span>,</div>
-<div class="line"><span class="lineno">  340</span>                    FontSize = 12,</div>
-<div class="line"><span class="lineno">  341</span>                    Foreground = (Brush)FindResource(<span class="stringliteral">&quot;SecondaryText&quot;</span>),</div>
-<div class="line"><span class="lineno">  342</span>                    HorizontalAlignment = HorizontalAlignment.Right,</div>
-<div class="line"><span class="lineno">  343</span>                    VerticalAlignment = VerticalAlignment.Center</div>
-<div class="line"><span class="lineno">  344</span>                };</div>
-<div class="line"><span class="lineno">  345</span> </div>
-<div class="line"><span class="lineno">  346</span>                unavailableRow.Children.Add(disabledCheckBox);</div>
-<div class="line"><span class="lineno">  347</span>                unavailableRow.Children.Add(unavailableText);</div>
-<div class="line"><span class="lineno">  348</span>                unavailableBorder.Child = unavailableRow;</div>
-<div class="line"><span class="lineno">  349</span> </div>
-<div class="line"><span class="lineno">  350</span>                <span class="keywordflow">return</span> unavailableBorder;</div>
-<div class="line"><span class="lineno">  351</span>            }</div>
+<p>Builds a checkbox row and wires selection changes to the summary. Disables unavailable unselected tables and highlights unavailable selections so they can be removed. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">table</td><td>The item supplying the label, availability, and selection state.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The rendered table row.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00333">333</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  333</span>                                                                 {</div>
+<div class="line"><span class="lineno">  334</span>            <span class="keywordflow">if</span> (!table.IsAvailable &amp;&amp; !table.IsSelected) {</div>
+<div class="line"><span class="lineno">  335</span>                var unavailableBorder = <span class="keyword">new</span> Border {</div>
+<div class="line"><span class="lineno">  336</span>                    Background = Brushes.Transparent,</div>
+<div class="line"><span class="lineno">  337</span>                    CornerRadius = <span class="keyword">new</span> CornerRadius(6),</div>
+<div class="line"><span class="lineno">  338</span>                    Padding = <span class="keyword">new</span> Thickness(8, 6, 8, 6),</div>
+<div class="line"><span class="lineno">  339</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 4)</div>
+<div class="line"><span class="lineno">  340</span>                };</div>
+<div class="line"><span class="lineno">  341</span> </div>
+<div class="line"><span class="lineno">  342</span>                var unavailableRow = <span class="keyword">new</span> Grid();</div>
+<div class="line"><span class="lineno">  343</span> </div>
+<div class="line"><span class="lineno">  344</span>                var disabledCheckBox = <span class="keyword">new</span> CheckBox {</div>
+<div class="line"><span class="lineno">  345</span>                    Content = GetTableLabel(table),</div>
+<div class="line"><span class="lineno">  346</span>                    IsChecked = <span class="keyword">false</span>,</div>
+<div class="line"><span class="lineno">  347</span>                    IsEnabled = <span class="keyword">false</span>,</div>
+<div class="line"><span class="lineno">  348</span>                    FontSize = 13,</div>
+<div class="line"><span class="lineno">  349</span>                    Foreground = (Brush)FindResource(<span class="stringliteral">&quot;SecondaryText&quot;</span>),</div>
+<div class="line"><span class="lineno">  350</span>                    VerticalContentAlignment = VerticalAlignment.Center</div>
+<div class="line"><span class="lineno">  351</span>                };</div>
 <div class="line"><span class="lineno">  352</span> </div>
-<div class="line"><span class="lineno">  353</span>            var selectedBg = <span class="keyword">new</span> SolidColorBrush(Color.FromRgb(0xEF, 0xF6, 0xFF));</div>
-<div class="line"><span class="lineno">  354</span>            var conflictBg = <span class="keyword">new</span> SolidColorBrush(Color.FromRgb(0xFE, 0xF2, 0xF2));</div>
-<div class="line"><span class="lineno">  355</span> </div>
-<div class="line"><span class="lineno">  356</span>            var rowBorder = <span class="keyword">new</span> Border</div>
-<div class="line"><span class="lineno">  357</span>            {</div>
-<div class="line"><span class="lineno">  358</span>                Background = !table.IsAvailable &amp;&amp; table.IsSelected</div>
-<div class="line"><span class="lineno">  359</span>                    ? conflictBg</div>
-<div class="line"><span class="lineno">  360</span>                    : (table.IsSelected ? selectedBg : Brushes.Transparent),</div>
-<div class="line"><span class="lineno">  361</span>                CornerRadius = <span class="keyword">new</span> CornerRadius(6),</div>
-<div class="line"><span class="lineno">  362</span>                Padding = <span class="keyword">new</span> Thickness(8, 6, 8, 6),</div>
-<div class="line"><span class="lineno">  363</span>                Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 4),</div>
-<div class="line"><span class="lineno">  364</span>                Cursor = System.Windows.Input.Cursors.Hand</div>
-<div class="line"><span class="lineno">  365</span>            };</div>
-<div class="line"><span class="lineno">  366</span> </div>
-<div class="line"><span class="lineno">  367</span>            var rowGrid = <span class="keyword">new</span> Grid();</div>
-<div class="line"><span class="lineno">  368</span> </div>
-<div class="line"><span class="lineno">  369</span>            var checkBox = <span class="keyword">new</span> CheckBox</div>
-<div class="line"><span class="lineno">  370</span>            {</div>
-<div class="line"><span class="lineno">  371</span>                Content = GetTableLabel(table),</div>
-<div class="line"><span class="lineno">  372</span>                IsChecked = table.IsSelected,</div>
-<div class="line"><span class="lineno">  373</span>                FontSize = 13,</div>
-<div class="line"><span class="lineno">  374</span>                Foreground = (Brush)FindResource(<span class="stringliteral">&quot;PrimaryText&quot;</span>),</div>
-<div class="line"><span class="lineno">  375</span>                VerticalContentAlignment = VerticalAlignment.Center</div>
-<div class="line"><span class="lineno">  376</span>            };</div>
-<div class="line"><span class="lineno">  377</span> </div>
-<div class="line"><span class="lineno">  378</span>            checkBox.Checked += (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  379</span>            {</div>
-<div class="line"><span class="lineno">  380</span>                table.IsSelected = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  381</span>                rowBorder.Background = table.IsAvailable ? selectedBg : conflictBg;</div>
-<div class="line"><span class="lineno">  382</span>                UpdateSummary();</div>
-<div class="line"><span class="lineno">  383</span>            };</div>
-<div class="line"><span class="lineno">  384</span> </div>
-<div class="line"><span class="lineno">  385</span>            checkBox.Unchecked += (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  386</span>            {</div>
-<div class="line"><span class="lineno">  387</span>                table.IsSelected = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  388</span>                rowBorder.Background = Brushes.Transparent;</div>
-<div class="line"><span class="lineno">  389</span>                <span class="keywordflow">if</span> (!table.IsAvailable)</div>
-<div class="line"><span class="lineno">  390</span>                {</div>
-<div class="line"><span class="lineno">  391</span>                    RenderTables();</div>
-<div class="line"><span class="lineno">  392</span>                }</div>
-<div class="line"><span class="lineno">  393</span>                UpdateSummary();</div>
-<div class="line"><span class="lineno">  394</span>            };</div>
-<div class="line"><span class="lineno">  395</span> </div>
-<div class="line"><span class="lineno">  396</span>            rowBorder.MouseLeftButtonDown += (_, e) =&gt;</div>
-<div class="line"><span class="lineno">  397</span>            {</div>
-<div class="line"><span class="lineno">  398</span>                <span class="keywordflow">if</span> (e.OriginalSource is CheckBox)</div>
-<div class="line"><span class="lineno">  399</span>                {</div>
-<div class="line"><span class="lineno">  400</span>                    <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  401</span>                }</div>
-<div class="line"><span class="lineno">  402</span>                checkBox.IsChecked = !(checkBox.IsChecked ?? <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  403</span>                e.Handled = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  353</span>                var unavailableText = <span class="keyword">new</span> TextBlock {</div>
+<div class="line"><span class="lineno">  354</span>                    Text = <span class="stringliteral">&quot;Unavailable&quot;</span>,</div>
+<div class="line"><span class="lineno">  355</span>                    FontSize = 12,</div>
+<div class="line"><span class="lineno">  356</span>                    Foreground = (Brush)FindResource(<span class="stringliteral">&quot;SecondaryText&quot;</span>),</div>
+<div class="line"><span class="lineno">  357</span>                    HorizontalAlignment = HorizontalAlignment.Right,</div>
+<div class="line"><span class="lineno">  358</span>                    VerticalAlignment = VerticalAlignment.Center</div>
+<div class="line"><span class="lineno">  359</span>                };</div>
+<div class="line"><span class="lineno">  360</span> </div>
+<div class="line"><span class="lineno">  361</span>                unavailableRow.Children.Add(disabledCheckBox);</div>
+<div class="line"><span class="lineno">  362</span>                unavailableRow.Children.Add(unavailableText);</div>
+<div class="line"><span class="lineno">  363</span>                unavailableBorder.Child = unavailableRow;</div>
+<div class="line"><span class="lineno">  364</span> </div>
+<div class="line"><span class="lineno">  365</span>                <span class="keywordflow">return</span> unavailableBorder;</div>
+<div class="line"><span class="lineno">  366</span>            }</div>
+<div class="line"><span class="lineno">  367</span> </div>
+<div class="line"><span class="lineno">  368</span>            var selectedBg = <span class="keyword">new</span> SolidColorBrush(Color.FromRgb(0xEF, 0xF6, 0xFF));</div>
+<div class="line"><span class="lineno">  369</span>            var conflictBg = <span class="keyword">new</span> SolidColorBrush(Color.FromRgb(0xFE, 0xF2, 0xF2));</div>
+<div class="line"><span class="lineno">  370</span> </div>
+<div class="line"><span class="lineno">  371</span>            var rowBorder = <span class="keyword">new</span> Border {</div>
+<div class="line"><span class="lineno">  372</span>                Background = !table.IsAvailable &amp;&amp; table.IsSelected</div>
+<div class="line"><span class="lineno">  373</span>                    ? conflictBg</div>
+<div class="line"><span class="lineno">  374</span>                    : (table.IsSelected ? selectedBg : Brushes.Transparent),</div>
+<div class="line"><span class="lineno">  375</span>                CornerRadius = <span class="keyword">new</span> CornerRadius(6),</div>
+<div class="line"><span class="lineno">  376</span>                Padding = <span class="keyword">new</span> Thickness(8, 6, 8, 6),</div>
+<div class="line"><span class="lineno">  377</span>                Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 4),</div>
+<div class="line"><span class="lineno">  378</span>                Cursor = System.Windows.Input.Cursors.Hand</div>
+<div class="line"><span class="lineno">  379</span>            };</div>
+<div class="line"><span class="lineno">  380</span> </div>
+<div class="line"><span class="lineno">  381</span>            var rowGrid = <span class="keyword">new</span> Grid();</div>
+<div class="line"><span class="lineno">  382</span> </div>
+<div class="line"><span class="lineno">  383</span>            var checkBox = <span class="keyword">new</span> CheckBox {</div>
+<div class="line"><span class="lineno">  384</span>                Content = GetTableLabel(table),</div>
+<div class="line"><span class="lineno">  385</span>                IsChecked = table.IsSelected,</div>
+<div class="line"><span class="lineno">  386</span>                FontSize = 13,</div>
+<div class="line"><span class="lineno">  387</span>                Foreground = (Brush)FindResource(<span class="stringliteral">&quot;PrimaryText&quot;</span>),</div>
+<div class="line"><span class="lineno">  388</span>                VerticalContentAlignment = VerticalAlignment.Center</div>
+<div class="line"><span class="lineno">  389</span>            };</div>
+<div class="line"><span class="lineno">  390</span> </div>
+<div class="line"><span class="lineno">  391</span>            checkBox.Checked += (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  392</span>                table.IsSelected = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  393</span>                rowBorder.Background = table.IsAvailable ? selectedBg : conflictBg;</div>
+<div class="line"><span class="lineno">  394</span>                UpdateSummary();</div>
+<div class="line"><span class="lineno">  395</span>            };</div>
+<div class="line"><span class="lineno">  396</span> </div>
+<div class="line"><span class="lineno">  397</span>            checkBox.Unchecked += (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  398</span>                table.IsSelected = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  399</span>                rowBorder.Background = Brushes.Transparent;</div>
+<div class="line"><span class="lineno">  400</span>                <span class="keywordflow">if</span> (!table.IsAvailable) {</div>
+<div class="line"><span class="lineno">  401</span>                    RenderTables();</div>
+<div class="line"><span class="lineno">  402</span>                }</div>
+<div class="line"><span class="lineno">  403</span>                UpdateSummary();</div>
 <div class="line"><span class="lineno">  404</span>            };</div>
 <div class="line"><span class="lineno">  405</span> </div>
-<div class="line"><span class="lineno">  406</span>            rowGrid.Children.Add(checkBox);</div>
-<div class="line"><span class="lineno">  407</span> </div>
-<div class="line"><span class="lineno">  408</span>            <span class="keywordflow">if</span> (!table.IsAvailable)</div>
-<div class="line"><span class="lineno">  409</span>            {</div>
-<div class="line"><span class="lineno">  410</span>                var unavailableBadge = <span class="keyword">new</span> TextBlock</div>
-<div class="line"><span class="lineno">  411</span>                {</div>
-<div class="line"><span class="lineno">  412</span>                    Text = <span class="stringliteral">&quot;Unavailable&quot;</span>,</div>
-<div class="line"><span class="lineno">  413</span>                    FontSize = 12,</div>
-<div class="line"><span class="lineno">  414</span>                    Foreground = <span class="keyword">new</span> SolidColorBrush(Color.FromRgb(0xEF, 0x44, 0x44)),</div>
-<div class="line"><span class="lineno">  415</span>                    HorizontalAlignment = HorizontalAlignment.Right,</div>
-<div class="line"><span class="lineno">  416</span>                    VerticalAlignment = VerticalAlignment.Center</div>
-<div class="line"><span class="lineno">  417</span>                };</div>
-<div class="line"><span class="lineno">  418</span> </div>
-<div class="line"><span class="lineno">  419</span>                rowGrid.Children.Add(unavailableBadge);</div>
-<div class="line"><span class="lineno">  420</span>            }</div>
-<div class="line"><span class="lineno">  421</span> </div>
-<div class="line"><span class="lineno">  422</span>            rowBorder.Child = rowGrid;</div>
-<div class="line"><span class="lineno">  423</span>            <span class="keywordflow">return</span> rowBorder;</div>
-<div class="line"><span class="lineno">  424</span>        }</div>
+<div class="line"><span class="lineno">  406</span>            rowBorder.MouseLeftButtonDown += (_, e) =&gt; {</div>
+<div class="line"><span class="lineno">  407</span>                <span class="keywordflow">if</span> (e.OriginalSource is CheckBox) {</div>
+<div class="line"><span class="lineno">  408</span>                    <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  409</span>                }</div>
+<div class="line"><span class="lineno">  410</span>                checkBox.IsChecked = !(checkBox.IsChecked ?? <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  411</span>                e.Handled = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  412</span>            };</div>
+<div class="line"><span class="lineno">  413</span> </div>
+<div class="line"><span class="lineno">  414</span>            rowGrid.Children.Add(checkBox);</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>            <span class="keywordflow">if</span> (!table.IsAvailable) {</div>
+<div class="line"><span class="lineno">  417</span>                var unavailableBadge = <span class="keyword">new</span> TextBlock {</div>
+<div class="line"><span class="lineno">  418</span>                    Text = <span class="stringliteral">&quot;Unavailable&quot;</span>,</div>
+<div class="line"><span class="lineno">  419</span>                    FontSize = 12,</div>
+<div class="line"><span class="lineno">  420</span>                    Foreground = <span class="keyword">new</span> SolidColorBrush(Color.FromRgb(0xEF, 0x44, 0x44)),</div>
+<div class="line"><span class="lineno">  421</span>                    HorizontalAlignment = HorizontalAlignment.Right,</div>
+<div class="line"><span class="lineno">  422</span>                    VerticalAlignment = VerticalAlignment.Center</div>
+<div class="line"><span class="lineno">  423</span>                };</div>
+<div class="line"><span class="lineno">  424</span> </div>
+<div class="line"><span class="lineno">  425</span>                rowGrid.Children.Add(unavailableBadge);</div>
+<div class="line"><span class="lineno">  426</span>            }</div>
+<div class="line"><span class="lineno">  427</span> </div>
+<div class="line"><span class="lineno">  428</span>            rowBorder.Child = rowGrid;</div>
+<div class="line"><span class="lineno">  429</span>            <span class="keywordflow">return</span> rowBorder;</div>
+<div class="line"><span class="lineno">  430</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -434,24 +461,33 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00191">191</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  192</span>        {</div>
-<div class="line"><span class="lineno">  193</span>            <span class="keywordtype">string</span> numberPart = _configuration.TableNumberVisible &amp;&amp; table.Number.HasValue</div>
-<div class="line"><span class="lineno">  194</span>                ? table.Number.Value.ToString()</div>
-<div class="line"><span class="lineno">  195</span>                : <span class="keywordtype">string</span>.Empty;</div>
-<div class="line"><span class="lineno">  196</span> </div>
-<div class="line"><span class="lineno">  197</span>            <span class="keywordtype">string</span> labelPart = _configuration.TableLabelVisible &amp;&amp; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(table.Label)</div>
-<div class="line"><span class="lineno">  198</span>                ? table.Label!</div>
-<div class="line"><span class="lineno">  199</span>                : <span class="keywordtype">string</span>.Empty;</div>
-<div class="line"><span class="lineno">  200</span> </div>
-<div class="line"><span class="lineno">  201</span>            <span class="keywordtype">string</span> identifier = _configuration.TableIdentifierOrder == TableIdentifierOrder.LabelThenNumber</div>
-<div class="line"><span class="lineno">  202</span>                ? $<span class="stringliteral">&quot;{labelPart}{numberPart}&quot;</span></div>
-<div class="line"><span class="lineno">  203</span>                : $<span class="stringliteral">&quot;{numberPart}{labelPart}&quot;</span>;</div>
-<div class="line"><span class="lineno">  204</span> </div>
-<div class="line"><span class="lineno">  205</span>            <span class="keywordflow">return</span> <span class="keywordtype">string</span>.IsNullOrWhiteSpace(identifier)</div>
-<div class="line"><span class="lineno">  206</span>                ? $<span class="stringliteral">&quot;Table {table.Id}&quot;</span></div>
-<div class="line"><span class="lineno">  207</span>                : identifier;</div>
-<div class="line"><span class="lineno">  208</span>        }</div>
+<p>Combines the visible number and label in the configured order, falling back to the table's database identifier. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">table</td><td>The table item to format.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The display identifier or a <code><a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html" title="Represents a reservable restaurant table with a seating capacity and optional number,...">Table</a></code> label followed by its identifier.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00209">209</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  209</span>                                                         {</div>
+<div class="line"><span class="lineno">  210</span>            <span class="keywordtype">string</span> numberPart = _configuration.TableNumberVisible &amp;&amp; table.Number.HasValue</div>
+<div class="line"><span class="lineno">  211</span>                ? table.Number.Value.ToString()</div>
+<div class="line"><span class="lineno">  212</span>                : <span class="keywordtype">string</span>.Empty;</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>            <span class="keywordtype">string</span> labelPart = _configuration.TableLabelVisible &amp;&amp; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(table.Label)</div>
+<div class="line"><span class="lineno">  215</span>                ? table.Label!</div>
+<div class="line"><span class="lineno">  216</span>                : <span class="keywordtype">string</span>.Empty;</div>
+<div class="line"><span class="lineno">  217</span> </div>
+<div class="line"><span class="lineno">  218</span>            <span class="keywordtype">string</span> identifier = _configuration.TableIdentifierOrder == TableIdentifierOrder.LabelThenNumber</div>
+<div class="line"><span class="lineno">  219</span>                ? $<span class="stringliteral">&quot;{labelPart}{numberPart}&quot;</span></div>
+<div class="line"><span class="lineno">  220</span>                : $<span class="stringliteral">&quot;{numberPart}{labelPart}&quot;</span>;</div>
+<div class="line"><span class="lineno">  221</span> </div>
+<div class="line"><span class="lineno">  222</span>            <span class="keywordflow">return</span> <span class="keywordtype">string</span>.IsNullOrWhiteSpace(identifier)</div>
+<div class="line"><span class="lineno">  223</span>                ? $<span class="stringliteral">&quot;Table {table.Id}&quot;</span></div>
+<div class="line"><span class="lineno">  224</span>                : identifier;</div>
+<div class="line"><span class="lineno">  225</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -478,18 +514,26 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00178">178</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  179</span>        {</div>
-<div class="line"><span class="lineno">  180</span>            <span class="keywordflow">if</span> (!_configuration.TableZoneVisible || <span class="keywordtype">string</span>.IsNullOrWhiteSpace(zone))</div>
-<div class="line"><span class="lineno">  181</span>            {</div>
-<div class="line"><span class="lineno">  182</span>                <span class="keywordflow">return</span> <span class="stringliteral">&quot;No zone&quot;</span>;</div>
-<div class="line"><span class="lineno">  183</span>            }</div>
-<div class="line"><span class="lineno">  184</span> </div>
-<div class="line"><span class="lineno">  185</span>            <span class="keywordtype">string</span> trimmed = zone.Trim();</div>
-<div class="line"><span class="lineno">  186</span>            <span class="keywordflow">return</span> trimmed.Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase)</div>
-<div class="line"><span class="lineno">  187</span>                ? <span class="stringliteral">&quot;No zone&quot;</span></div>
-<div class="line"><span class="lineno">  188</span>                : trimmed;</div>
-<div class="line"><span class="lineno">  189</span>        }</div>
+<p>Normalizes hidden or blank zones and case variants of the placeholder to <code>No zone</code>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">zone</td><td>The stored zone name.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The trimmed zone name or the placeholder.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00193">193</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  193</span>                                                    {</div>
+<div class="line"><span class="lineno">  194</span>            <span class="keywordflow">if</span> (!_configuration.TableZoneVisible || <span class="keywordtype">string</span>.IsNullOrWhiteSpace(zone)) {</div>
+<div class="line"><span class="lineno">  195</span>                <span class="keywordflow">return</span> <span class="stringliteral">&quot;No zone&quot;</span>;</div>
+<div class="line"><span class="lineno">  196</span>            }</div>
+<div class="line"><span class="lineno">  197</span> </div>
+<div class="line"><span class="lineno">  198</span>            <span class="keywordtype">string</span> trimmed = zone.Trim();</div>
+<div class="line"><span class="lineno">  199</span>            <span class="keywordflow">return</span> trimmed.Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase)</div>
+<div class="line"><span class="lineno">  200</span>                ? <span class="stringliteral">&quot;No zone&quot;</span></div>
+<div class="line"><span class="lineno">  201</span>                : trimmed;</div>
+<div class="line"><span class="lineno">  202</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -516,13 +560,22 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00426">426</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  427</span>        {</div>
-<div class="line"><span class="lineno">  428</span>            <span class="keywordtype">string</span> identifier = FormatIdentifier(table);</div>
-<div class="line"><span class="lineno">  429</span>            <span class="keywordflow">return</span> table.Zone == <span class="stringliteral">&quot;No zone&quot;</span></div>
-<div class="line"><span class="lineno">  430</span>                ? $<span class="stringliteral">&quot;{identifier} - {table.Seats} seats&quot;</span></div>
-<div class="line"><span class="lineno">  431</span>                : $<span class="stringliteral">&quot;{table.Zone}: {identifier} - {table.Seats} seats&quot;</span>;</div>
-<div class="line"><span class="lineno">  432</span>        }</div>
+<p>Builds the table row's display and search label with the identifier, seating capacity, and named zone when available. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">table</td><td>The table item to label.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The formatted table label.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00437">437</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  437</span>                                                      {</div>
+<div class="line"><span class="lineno">  438</span>            <span class="keywordtype">string</span> identifier = FormatIdentifier(table);</div>
+<div class="line"><span class="lineno">  439</span>            <span class="keywordflow">return</span> table.Zone == <span class="stringliteral">&quot;No zone&quot;</span></div>
+<div class="line"><span class="lineno">  440</span>                ? $<span class="stringliteral">&quot;{identifier} - {table.Seats} seats&quot;</span></div>
+<div class="line"><span class="lineno">  441</span>                : $<span class="stringliteral">&quot;{table.Zone}: {identifier} - {table.Seats} seats&quot;</span>;</div>
+<div class="line"><span class="lineno">  442</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -573,87 +626,92 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00093">93</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  100</span>        {</div>
-<div class="line"><span class="lineno">  101</span>            _guests = guests;</div>
-<div class="line"><span class="lineno">  102</span>            var preselectedSet = preselectedTableIds.ToHashSet();</div>
-<div class="line"><span class="lineno">  103</span> </div>
-<div class="line"><span class="lineno">  104</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
-<div class="line"><span class="lineno">  105</span>            var configurationService = scope.ServiceProvider.GetRequiredService&lt;IConfigurationService&gt;();</div>
-<div class="line"><span class="lineno">  106</span>            var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
-<div class="line"><span class="lineno">  107</span> </div>
-<div class="line"><span class="lineno">  108</span>            var config = await configurationService.GetAsync();</div>
-<div class="line"><span class="lineno">  109</span>            <span class="keywordflow">if</span> (config is not <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  110</span>            {</div>
-<div class="line"><span class="lineno">  111</span>                _configuration = config;</div>
-<div class="line"><span class="lineno">  112</span>            }</div>
-<div class="line"><span class="lineno">  113</span> </div>
-<div class="line"><span class="lineno">  114</span>            var allTables = await tableService.GetAllAsync();</div>
-<div class="line"><span class="lineno">  115</span>            var unavailableTableIds = <span class="keyword">new</span> HashSet&lt;int&gt;();</div>
-<div class="line"><span class="lineno">  116</span> </div>
-<div class="line"><span class="lineno">  117</span>            <span class="keywordflow">if</span> (checkAvailability)</div>
-<div class="line"><span class="lineno">  118</span>            {</div>
-<div class="line"><span class="lineno">  119</span>                var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
-<div class="line"><span class="lineno">  120</span> </div>
-<div class="line"><span class="lineno">  121</span>                var criteria = <span class="keyword">new</span> ReservationFilterCriteria</div>
-<div class="line"><span class="lineno">  122</span>                {</div>
-<div class="line"><span class="lineno">  123</span>                    Date = <span class="keyword">new</span> ValueFilter&lt;DateOnly&gt;</div>
-<div class="line"><span class="lineno">  124</span>                    {</div>
-<div class="line"><span class="lineno">  125</span>                        Mode = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Application_1_1DTOs.html#a8d9759ff977caed5fbcc5f036381bf10">FilterValueMode</a>.Exact,</div>
-<div class="line"><span class="lineno">  126</span>                        <a class="code hl_enumvalue" href="namespaceRestaurantReservationSystem_1_1Application_1_1DTOs.html#a8d9759ff977caed5fbcc5f036381bf10a1649aed298f99d587e2eb30c1db5946b">Exact</a> = date</div>
-<div class="line"><span class="lineno">  127</span>                    }</div>
-<div class="line"><span class="lineno">  128</span>                };</div>
-<div class="line"><span class="lineno">  129</span> </div>
-<div class="line"><span class="lineno">  130</span>                var reservationsResult = await reservationService.GetFilteredAsync(criteria);</div>
-<div class="line"><span class="lineno">  131</span> </div>
-<div class="line"><span class="lineno">  132</span>                <span class="keywordflow">if</span> (reservationsResult.IsSuccess &amp;&amp; reservationsResult.Data is not <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  133</span>                {</div>
-<div class="line"><span class="lineno">  134</span>                    <span class="keywordflow">foreach</span> (var reservation <span class="keywordflow">in</span> reservationsResult.Data)</div>
-<div class="line"><span class="lineno">  135</span>                    {</div>
-<div class="line"><span class="lineno">  136</span>                        <span class="keywordflow">if</span> (excludeReservationId.HasValue &amp;&amp; reservation.Id == excludeReservationId.Value)</div>
-<div class="line"><span class="lineno">  137</span>                        {</div>
-<div class="line"><span class="lineno">  138</span>                            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  139</span>                        }</div>
-<div class="line"><span class="lineno">  140</span> </div>
-<div class="line"><span class="lineno">  141</span>                        <span class="keywordtype">bool</span> isBlockingStatus = reservation.Status is ReservationStatus.Expected</div>
-<div class="line"><span class="lineno">  142</span>                            or ReservationStatus.Late</div>
-<div class="line"><span class="lineno">  143</span>                            or <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Arrived;</div>
-<div class="line"><span class="lineno">  144</span> </div>
-<div class="line"><span class="lineno">  145</span>                        <span class="keywordflow">if</span> (isBlockingStatus &amp;&amp; reservation.Time &lt;= time)</div>
-<div class="line"><span class="lineno">  146</span>                        {</div>
-<div class="line"><span class="lineno">  147</span>                            <span class="keywordflow">foreach</span> (var assignedTable <span class="keywordflow">in</span> reservation.Tables)</div>
-<div class="line"><span class="lineno">  148</span>                            {</div>
-<div class="line"><span class="lineno">  149</span>                                unavailableTableIds.Add(assignedTable.Id);</div>
-<div class="line"><span class="lineno">  150</span>                            }</div>
-<div class="line"><span class="lineno">  151</span>                        }</div>
-<div class="line"><span class="lineno">  152</span>                    }</div>
-<div class="line"><span class="lineno">  153</span>                }</div>
-<div class="line"><span class="lineno">  154</span>            }</div>
-<div class="line"><span class="lineno">  155</span> </div>
-<div class="line"><span class="lineno">  156</span>            _tables.Clear();</div>
+<p>Loads configuration and tables, applies the previous selection, and rebuilds the picker. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">date</td><td>The reservation date to query when checking availability.</td></tr>
+    <tr><td class="paramname">time</td><td>The latest reservation start time that can block a requested table.</td></tr>
+    <tr><td class="paramname">guests</td><td>The party size used in reservation mode.</td></tr>
+    <tr><td class="paramname">preselectedTableIds</td><td>The identifiers to retain as selected, even if they are now unavailable.</td></tr>
+    <tr><td class="paramname">excludeReservationId</td><td>The existing reservation to ignore when checking for conflicts.</td></tr>
+    <tr><td class="paramname">checkAvailability</td><td>Whether to query reservations for conflicts. The filter picker passes <code>false</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A task that completes after rendering the loaded tables and summary.</dd></dl>
+<p>When enabled, checks same-date Expected, Late, and Arrived reservations at or before the requested time. An unsuccessful reservation result contributes no conflicts. Previously selected conflicting tables remain selected for review and removal. </p>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00114">114</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  120</span>                                         {</div>
+<div class="line"><span class="lineno">  121</span>            _guests = guests;</div>
+<div class="line"><span class="lineno">  122</span>            var preselectedSet = preselectedTableIds.ToHashSet();</div>
+<div class="line"><span class="lineno">  123</span> </div>
+<div class="line"><span class="lineno">  124</span>            <span class="keyword">using </span>var scope = App.ServiceProvider.CreateScope();</div>
+<div class="line"><span class="lineno">  125</span>            var configurationService = scope.ServiceProvider.GetRequiredService&lt;IConfigurationService&gt;();</div>
+<div class="line"><span class="lineno">  126</span>            var tableService = scope.ServiceProvider.GetRequiredService&lt;ITableService&gt;();</div>
+<div class="line"><span class="lineno">  127</span> </div>
+<div class="line"><span class="lineno">  128</span>            var config = await configurationService.GetAsync();</div>
+<div class="line"><span class="lineno">  129</span>            <span class="keywordflow">if</span> (config is not <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  130</span>                _configuration = config;</div>
+<div class="line"><span class="lineno">  131</span>            }</div>
+<div class="line"><span class="lineno">  132</span> </div>
+<div class="line"><span class="lineno">  133</span>            var allTables = await tableService.GetAllAsync();</div>
+<div class="line"><span class="lineno">  134</span>            var unavailableTableIds = <span class="keyword">new</span> HashSet&lt;int&gt;();</div>
+<div class="line"><span class="lineno">  135</span> </div>
+<div class="line"><span class="lineno">  136</span>            <span class="keywordflow">if</span> (checkAvailability) {</div>
+<div class="line"><span class="lineno">  137</span>                var reservationService = scope.ServiceProvider.GetRequiredService&lt;IReservationService&gt;();</div>
+<div class="line"><span class="lineno">  138</span> </div>
+<div class="line"><span class="lineno">  139</span>                var criteria = <span class="keyword">new</span> ReservationFilterCriteria {</div>
+<div class="line"><span class="lineno">  140</span>                    Date = <span class="keyword">new</span> ValueFilter&lt;DateOnly&gt; {</div>
+<div class="line"><span class="lineno">  141</span>                        Mode = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Application_1_1DTOs.html#a8d9759ff977caed5fbcc5f036381bf10">FilterValueMode</a>.Exact,</div>
+<div class="line"><span class="lineno">  142</span>                        <a class="code hl_enumvalue" href="namespaceRestaurantReservationSystem_1_1Application_1_1DTOs.html#a8d9759ff977caed5fbcc5f036381bf10a1649aed298f99d587e2eb30c1db5946b">Exact</a> = date</div>
+<div class="line"><span class="lineno">  143</span>                    }</div>
+<div class="line"><span class="lineno">  144</span>                };</div>
+<div class="line"><span class="lineno">  145</span> </div>
+<div class="line"><span class="lineno">  146</span>                var reservationsResult = await reservationService.GetFilteredAsync(criteria);</div>
+<div class="line"><span class="lineno">  147</span> </div>
+<div class="line"><span class="lineno">  148</span>                <span class="keywordflow">if</span> (reservationsResult.IsSuccess &amp;&amp; reservationsResult.Data is not <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  149</span>                    <span class="keywordflow">foreach</span> (var reservation <span class="keywordflow">in</span> reservationsResult.Data) {</div>
+<div class="line"><span class="lineno">  150</span>                        <span class="keywordflow">if</span> (excludeReservationId.HasValue &amp;&amp; reservation.Id == excludeReservationId.Value) {</div>
+<div class="line"><span class="lineno">  151</span>                            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  152</span>                        }</div>
+<div class="line"><span class="lineno">  153</span> </div>
+<div class="line"><span class="lineno">  154</span>                        <span class="keywordtype">bool</span> isBlockingStatus = reservation.Status is ReservationStatus.Expected</div>
+<div class="line"><span class="lineno">  155</span>                            or ReservationStatus.Late</div>
+<div class="line"><span class="lineno">  156</span>                            or <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Arrived;</div>
 <div class="line"><span class="lineno">  157</span> </div>
-<div class="line"><span class="lineno">  158</span>            <span class="keywordflow">foreach</span> (var table <span class="keywordflow">in</span> allTables)</div>
-<div class="line"><span class="lineno">  159</span>            {</div>
-<div class="line"><span class="lineno">  160</span>                <span class="keywordtype">string</span> zoneName = FormatZoneName(table.Zone);</div>
-<div class="line"><span class="lineno">  161</span>                <span class="keywordtype">bool</span> isAvailable = !unavailableTableIds.Contains(table.Id);</div>
-<div class="line"><span class="lineno">  162</span>                <span class="keywordtype">bool</span> isSelected = preselectedSet.Contains(table.Id);</div>
-<div class="line"><span class="lineno">  163</span> </div>
-<div class="line"><span class="lineno">  164</span>                _tables.Add(<span class="keyword">new</span> TableItem(</div>
-<div class="line"><span class="lineno">  165</span>                    <span class="keywordtype">id</span>: table.Id,</div>
-<div class="line"><span class="lineno">  166</span>                    zone: zoneName,</div>
-<div class="line"><span class="lineno">  167</span>                    number: table.Number,</div>
-<div class="line"><span class="lineno">  168</span>                    label: table.Label,</div>
-<div class="line"><span class="lineno">  169</span>                    seats: table.Seats,</div>
-<div class="line"><span class="lineno">  170</span>                    isAvailable: isAvailable,</div>
-<div class="line"><span class="lineno">  171</span>                    isSelected: isSelected));</div>
-<div class="line"><span class="lineno">  172</span>            }</div>
+<div class="line"><span class="lineno">  158</span>                        <span class="keywordflow">if</span> (isBlockingStatus &amp;&amp; reservation.Time &lt;= time) {</div>
+<div class="line"><span class="lineno">  159</span>                            <span class="keywordflow">foreach</span> (var assignedTable <span class="keywordflow">in</span> reservation.Tables) {</div>
+<div class="line"><span class="lineno">  160</span>                                unavailableTableIds.Add(assignedTable.Id);</div>
+<div class="line"><span class="lineno">  161</span>                            }</div>
+<div class="line"><span class="lineno">  162</span>                        }</div>
+<div class="line"><span class="lineno">  163</span>                    }</div>
+<div class="line"><span class="lineno">  164</span>                }</div>
+<div class="line"><span class="lineno">  165</span>            }</div>
+<div class="line"><span class="lineno">  166</span> </div>
+<div class="line"><span class="lineno">  167</span>            _tables.Clear();</div>
+<div class="line"><span class="lineno">  168</span> </div>
+<div class="line"><span class="lineno">  169</span>            <span class="keywordflow">foreach</span> (var table <span class="keywordflow">in</span> allTables) {</div>
+<div class="line"><span class="lineno">  170</span>                <span class="keywordtype">string</span> zoneName = FormatZoneName(table.Zone);</div>
+<div class="line"><span class="lineno">  171</span>                <span class="keywordtype">bool</span> isAvailable = !unavailableTableIds.Contains(table.Id);</div>
+<div class="line"><span class="lineno">  172</span>                <span class="keywordtype">bool</span> isSelected = preselectedSet.Contains(table.Id);</div>
 <div class="line"><span class="lineno">  173</span> </div>
-<div class="line"><span class="lineno">  174</span>            RenderTables();</div>
-<div class="line"><span class="lineno">  175</span>            UpdateSummary();</div>
-<div class="line"><span class="lineno">  176</span>        }</div>
-<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Application_1_1DTOs_html_a8d9759ff977caed5fbcc5f036381bf10"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Application_1_1DTOs.html#a8d9759ff977caed5fbcc5f036381bf10">RestaurantReservationSystem.Application.DTOs.FilterValueMode</a></div><div class="ttdeci">FilterValueMode</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00002">ReservationFilterCriteria.cs:2</a></div></div>
-<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Application_1_1DTOs_html_a8d9759ff977caed5fbcc5f036381bf10a1649aed298f99d587e2eb30c1db5946b"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Application_1_1DTOs.html#a8d9759ff977caed5fbcc5f036381bf10a1649aed298f99d587e2eb30c1db5946b">RestaurantReservationSystem.Application.DTOs.FilterValueMode.Exact</a></div><div class="ttdeci">@ Exact</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00003">ReservationFilterCriteria.cs:3</a></div></div>
-<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html_a8a93eccdd9ad3797095499c94abd639d"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">RestaurantReservationSystem.Core.Enums.ReservationStatus</a></div><div class="ttdeci">ReservationStatus</div><div class="ttdef"><b>Definition</b> <a href="ReservationStatus_8cs_source.html#l00002">ReservationStatus.cs:2</a></div></div>
+<div class="line"><span class="lineno">  174</span>                _tables.Add(<span class="keyword">new</span> TableItem(</div>
+<div class="line"><span class="lineno">  175</span>                    <span class="keywordtype">id</span>: table.Id,</div>
+<div class="line"><span class="lineno">  176</span>                    zone: zoneName,</div>
+<div class="line"><span class="lineno">  177</span>                    number: table.Number,</div>
+<div class="line"><span class="lineno">  178</span>                    label: table.Label,</div>
+<div class="line"><span class="lineno">  179</span>                    seats: table.Seats,</div>
+<div class="line"><span class="lineno">  180</span>                    isAvailable: isAvailable,</div>
+<div class="line"><span class="lineno">  181</span>                    isSelected: isSelected));</div>
+<div class="line"><span class="lineno">  182</span>            }</div>
+<div class="line"><span class="lineno">  183</span> </div>
+<div class="line"><span class="lineno">  184</span>            RenderTables();</div>
+<div class="line"><span class="lineno">  185</span>            UpdateSummary();</div>
+<div class="line"><span class="lineno">  186</span>        }</div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Application_1_1DTOs_html_a8d9759ff977caed5fbcc5f036381bf10"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Application_1_1DTOs.html#a8d9759ff977caed5fbcc5f036381bf10">RestaurantReservationSystem.Application.DTOs.FilterValueMode</a></div><div class="ttdeci">FilterValueMode</div><div class="ttdoc">Defines whether a reservation filter tests an exact value or a range.</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00006">ReservationFilterCriteria.cs:6</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Application_1_1DTOs_html_a8d9759ff977caed5fbcc5f036381bf10a1649aed298f99d587e2eb30c1db5946b"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Application_1_1DTOs.html#a8d9759ff977caed5fbcc5f036381bf10a1649aed298f99d587e2eb30c1db5946b">RestaurantReservationSystem.Application.DTOs.FilterValueMode.Exact</a></div><div class="ttdeci">@ Exact</div><div class="ttdef"><b>Definition</b> <a href="ReservationFilterCriteria_8cs_source.html#l00007">ReservationFilterCriteria.cs:7</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html_a8a93eccdd9ad3797095499c94abd639d"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">RestaurantReservationSystem.Core.Enums.ReservationStatus</a></div><div class="ttdeci">ReservationStatus</div><div class="ttdoc">Defines the statuses used to track guest arrival, cancellation, and no-shows for a reservation.</div><div class="ttdef"><b>Definition</b> <a href="ReservationStatus_8cs_source.html#l00006">ReservationStatus.cs:6</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -680,103 +738,95 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00215">215</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  216</span>        {</div>
-<div class="line"><span class="lineno">  217</span>            ZonesPanel.Children.Clear();</div>
-<div class="line"><span class="lineno">  218</span> </div>
-<div class="line"><span class="lineno">  219</span>            <span class="keywordtype">string</span> search = SearchBox?.Text?.Trim() ?? <span class="keywordtype">string</span>.Empty;</div>
-<div class="line"><span class="lineno">  220</span> </div>
-<div class="line"><span class="lineno">  221</span>            var filteredZones = _tables</div>
-<div class="line"><span class="lineno">  222</span>                .Where(table =&gt;</div>
-<div class="line"><span class="lineno">  223</span>                    <span class="keywordtype">string</span>.IsNullOrWhiteSpace(search) ||</div>
-<div class="line"><span class="lineno">  224</span>                    GetTableLabel(table).Contains(search, StringComparison.OrdinalIgnoreCase))</div>
-<div class="line"><span class="lineno">  225</span>                .GroupBy(table =&gt; table.Zone)</div>
-<div class="line"><span class="lineno">  226</span>                .OrderBy(g =&gt; ZoneSortOrder(g.Key))</div>
-<div class="line"><span class="lineno">  227</span>                .ThenBy(g =&gt; g.Key, StringComparer.OrdinalIgnoreCase);</div>
-<div class="line"><span class="lineno">  228</span> </div>
-<div class="line"><span class="lineno">  229</span>            <span class="keywordflow">foreach</span> (var zone <span class="keywordflow">in</span> filteredZones)</div>
-<div class="line"><span class="lineno">  230</span>            {</div>
-<div class="line"><span class="lineno">  231</span>                var zonePanel = <span class="keyword">new</span> StackPanel</div>
-<div class="line"><span class="lineno">  232</span>                {</div>
-<div class="line"><span class="lineno">  233</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 16)</div>
-<div class="line"><span class="lineno">  234</span>                };</div>
-<div class="line"><span class="lineno">  235</span> </div>
-<div class="line"><span class="lineno">  236</span>                var zoneHeader = <span class="keyword">new</span> Button</div>
-<div class="line"><span class="lineno">  237</span>                {</div>
-<div class="line"><span class="lineno">  238</span>                    Background = Brushes.Transparent,</div>
-<div class="line"><span class="lineno">  239</span>                    BorderThickness = <span class="keyword">new</span> Thickness(0),</div>
-<div class="line"><span class="lineno">  240</span>                    Padding = <span class="keyword">new</span> Thickness(0),</div>
-<div class="line"><span class="lineno">  241</span>                    HorizontalContentAlignment = HorizontalAlignment.Left,</div>
-<div class="line"><span class="lineno">  242</span>                    Cursor = System.Windows.Input.Cursors.Hand</div>
-<div class="line"><span class="lineno">  243</span>                };</div>
+<p>Rebuilds collapsible zone groups from table labels matching the search text without regard to case. Preserves the picker items' selection state and the groups' collapsed state. </p>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00240">240</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  240</span>                                    {</div>
+<div class="line"><span class="lineno">  241</span>            ZonesPanel.Children.Clear();</div>
+<div class="line"><span class="lineno">  242</span> </div>
+<div class="line"><span class="lineno">  243</span>            <span class="keywordtype">string</span> search = SearchBox?.Text?.Trim() ?? <span class="keywordtype">string</span>.Empty;</div>
 <div class="line"><span class="lineno">  244</span> </div>
-<div class="line"><span class="lineno">  245</span>                var headerContent = <span class="keyword">new</span> StackPanel</div>
-<div class="line"><span class="lineno">  246</span>                {</div>
-<div class="line"><span class="lineno">  247</span>                    Orientation = Orientation.Horizontal,</div>
-<div class="line"><span class="lineno">  248</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 10)</div>
-<div class="line"><span class="lineno">  249</span>                };</div>
-<div class="line"><span class="lineno">  250</span> </div>
-<div class="line"><span class="lineno">  251</span>                var arrow = <span class="keyword">new</span> Path</div>
-<div class="line"><span class="lineno">  252</span>                {</div>
-<div class="line"><span class="lineno">  253</span>                    Data = Geometry.Parse(_collapsedZones.Contains(zone.Key)</div>
-<div class="line"><span class="lineno">  254</span>                        ? <span class="stringliteral">&quot;M1 5 L5 1 L9 5&quot;</span></div>
-<div class="line"><span class="lineno">  255</span>                        : <span class="stringliteral">&quot;M1 1 L5 5 L9 1&quot;</span>),</div>
-<div class="line"><span class="lineno">  256</span>                    Stroke = (Brush)FindResource(<span class="stringliteral">&quot;SecondaryText&quot;</span>),</div>
-<div class="line"><span class="lineno">  257</span>                    StrokeThickness = 2,</div>
-<div class="line"><span class="lineno">  258</span>                    StrokeStartLineCap = PenLineCap.Round,</div>
-<div class="line"><span class="lineno">  259</span>                    StrokeEndLineCap = PenLineCap.Round,</div>
-<div class="line"><span class="lineno">  260</span>                    StrokeLineJoin = PenLineJoin.Round,</div>
-<div class="line"><span class="lineno">  261</span>                    Width = 10,</div>
-<div class="line"><span class="lineno">  262</span>                    Height = 8,</div>
-<div class="line"><span class="lineno">  263</span>                    Stretch = Stretch.Uniform,</div>
-<div class="line"><span class="lineno">  264</span>                    VerticalAlignment = VerticalAlignment.Center,</div>
-<div class="line"><span class="lineno">  265</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 8, 0)</div>
-<div class="line"><span class="lineno">  266</span>                };</div>
-<div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>                var zoneName = <span class="keyword">new</span> TextBlock</div>
-<div class="line"><span class="lineno">  269</span>                {</div>
-<div class="line"><span class="lineno">  270</span>                    Text = zone.Key,</div>
-<div class="line"><span class="lineno">  271</span>                    FontWeight = FontWeights.SemiBold,</div>
-<div class="line"><span class="lineno">  272</span>                    FontSize = 13,</div>
-<div class="line"><span class="lineno">  273</span>                    Foreground = (Brush)FindResource(<span class="stringliteral">&quot;PrimaryText&quot;</span>),</div>
-<div class="line"><span class="lineno">  274</span>                    VerticalAlignment = VerticalAlignment.Center</div>
-<div class="line"><span class="lineno">  275</span>                };</div>
-<div class="line"><span class="lineno">  276</span> </div>
-<div class="line"><span class="lineno">  277</span>                headerContent.Children.Add(arrow);</div>
-<div class="line"><span class="lineno">  278</span>                headerContent.Children.Add(zoneName);</div>
-<div class="line"><span class="lineno">  279</span>                zoneHeader.Content = headerContent;</div>
-<div class="line"><span class="lineno">  280</span> </div>
-<div class="line"><span class="lineno">  281</span>                var tablesPanel = <span class="keyword">new</span> StackPanel</div>
-<div class="line"><span class="lineno">  282</span>                {</div>
-<div class="line"><span class="lineno">  283</span>                    Margin = <span class="keyword">new</span> Thickness(18, 0, 0, 0),</div>
-<div class="line"><span class="lineno">  284</span>                    Visibility = _collapsedZones.Contains(zone.Key)</div>
-<div class="line"><span class="lineno">  285</span>                        ? Visibility.Collapsed</div>
-<div class="line"><span class="lineno">  286</span>                        : Visibility.Visible</div>
-<div class="line"><span class="lineno">  287</span>                };</div>
-<div class="line"><span class="lineno">  288</span> </div>
-<div class="line"><span class="lineno">  289</span>                <span class="keywordflow">foreach</span> (var table <span class="keywordflow">in</span> zone)</div>
-<div class="line"><span class="lineno">  290</span>                {</div>
-<div class="line"><span class="lineno">  291</span>                    tablesPanel.Children.Add(CreateTableRow(table));</div>
-<div class="line"><span class="lineno">  292</span>                }</div>
-<div class="line"><span class="lineno">  293</span> </div>
-<div class="line"><span class="lineno">  294</span>                <span class="keywordtype">string</span> zoneKey = zone.Key;</div>
-<div class="line"><span class="lineno">  295</span> </div>
-<div class="line"><span class="lineno">  296</span>                zoneHeader.Click += (_, _) =&gt;</div>
-<div class="line"><span class="lineno">  297</span>                {</div>
-<div class="line"><span class="lineno">  298</span>                    <span class="keywordflow">if</span> (!_collapsedZones.Add(zoneKey))</div>
-<div class="line"><span class="lineno">  299</span>                    {</div>
-<div class="line"><span class="lineno">  300</span>                        _collapsedZones.Remove(zoneKey);</div>
-<div class="line"><span class="lineno">  301</span>                    }</div>
-<div class="line"><span class="lineno">  302</span> </div>
-<div class="line"><span class="lineno">  303</span>                    RenderTables();</div>
+<div class="line"><span class="lineno">  245</span>            var filteredZones = _tables</div>
+<div class="line"><span class="lineno">  246</span>                .Where(table =&gt;</div>
+<div class="line"><span class="lineno">  247</span>                    <span class="keywordtype">string</span>.IsNullOrWhiteSpace(search) ||</div>
+<div class="line"><span class="lineno">  248</span>                    GetTableLabel(table).Contains(search, StringComparison.OrdinalIgnoreCase))</div>
+<div class="line"><span class="lineno">  249</span>                .GroupBy(table =&gt; table.Zone)</div>
+<div class="line"><span class="lineno">  250</span>                .OrderBy(g =&gt; ZoneSortOrder(g.Key))</div>
+<div class="line"><span class="lineno">  251</span>                .ThenBy(g =&gt; g.Key, StringComparer.OrdinalIgnoreCase);</div>
+<div class="line"><span class="lineno">  252</span> </div>
+<div class="line"><span class="lineno">  253</span>            <span class="keywordflow">foreach</span> (var zone <span class="keywordflow">in</span> filteredZones) {</div>
+<div class="line"><span class="lineno">  254</span>                var zonePanel = <span class="keyword">new</span> StackPanel {</div>
+<div class="line"><span class="lineno">  255</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 16)</div>
+<div class="line"><span class="lineno">  256</span>                };</div>
+<div class="line"><span class="lineno">  257</span> </div>
+<div class="line"><span class="lineno">  258</span>                var zoneHeader = <span class="keyword">new</span> Button {</div>
+<div class="line"><span class="lineno">  259</span>                    Background = Brushes.Transparent,</div>
+<div class="line"><span class="lineno">  260</span>                    BorderThickness = <span class="keyword">new</span> Thickness(0),</div>
+<div class="line"><span class="lineno">  261</span>                    Padding = <span class="keyword">new</span> Thickness(0),</div>
+<div class="line"><span class="lineno">  262</span>                    HorizontalContentAlignment = HorizontalAlignment.Left,</div>
+<div class="line"><span class="lineno">  263</span>                    Cursor = System.Windows.Input.Cursors.Hand</div>
+<div class="line"><span class="lineno">  264</span>                };</div>
+<div class="line"><span class="lineno">  265</span> </div>
+<div class="line"><span class="lineno">  266</span>                var headerContent = <span class="keyword">new</span> StackPanel {</div>
+<div class="line"><span class="lineno">  267</span>                    Orientation = Orientation.Horizontal,</div>
+<div class="line"><span class="lineno">  268</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 0, 10)</div>
+<div class="line"><span class="lineno">  269</span>                };</div>
+<div class="line"><span class="lineno">  270</span> </div>
+<div class="line"><span class="lineno">  271</span>                var arrow = <span class="keyword">new</span> Path {</div>
+<div class="line"><span class="lineno">  272</span>                    Data = Geometry.Parse(_collapsedZones.Contains(zone.Key)</div>
+<div class="line"><span class="lineno">  273</span>                        ? <span class="stringliteral">&quot;M1 5 L5 1 L9 5&quot;</span></div>
+<div class="line"><span class="lineno">  274</span>                        : <span class="stringliteral">&quot;M1 1 L5 5 L9 1&quot;</span>),</div>
+<div class="line"><span class="lineno">  275</span>                    Stroke = (Brush)FindResource(<span class="stringliteral">&quot;SecondaryText&quot;</span>),</div>
+<div class="line"><span class="lineno">  276</span>                    StrokeThickness = 2,</div>
+<div class="line"><span class="lineno">  277</span>                    StrokeStartLineCap = PenLineCap.Round,</div>
+<div class="line"><span class="lineno">  278</span>                    StrokeEndLineCap = PenLineCap.Round,</div>
+<div class="line"><span class="lineno">  279</span>                    StrokeLineJoin = PenLineJoin.Round,</div>
+<div class="line"><span class="lineno">  280</span>                    Width = 10,</div>
+<div class="line"><span class="lineno">  281</span>                    Height = 8,</div>
+<div class="line"><span class="lineno">  282</span>                    Stretch = Stretch.Uniform,</div>
+<div class="line"><span class="lineno">  283</span>                    VerticalAlignment = VerticalAlignment.Center,</div>
+<div class="line"><span class="lineno">  284</span>                    Margin = <span class="keyword">new</span> Thickness(0, 0, 8, 0)</div>
+<div class="line"><span class="lineno">  285</span>                };</div>
+<div class="line"><span class="lineno">  286</span> </div>
+<div class="line"><span class="lineno">  287</span>                var zoneName = <span class="keyword">new</span> TextBlock {</div>
+<div class="line"><span class="lineno">  288</span>                    Text = zone.Key,</div>
+<div class="line"><span class="lineno">  289</span>                    FontWeight = FontWeights.SemiBold,</div>
+<div class="line"><span class="lineno">  290</span>                    FontSize = 13,</div>
+<div class="line"><span class="lineno">  291</span>                    Foreground = (Brush)FindResource(<span class="stringliteral">&quot;PrimaryText&quot;</span>),</div>
+<div class="line"><span class="lineno">  292</span>                    VerticalAlignment = VerticalAlignment.Center</div>
+<div class="line"><span class="lineno">  293</span>                };</div>
+<div class="line"><span class="lineno">  294</span> </div>
+<div class="line"><span class="lineno">  295</span>                headerContent.Children.Add(arrow);</div>
+<div class="line"><span class="lineno">  296</span>                headerContent.Children.Add(zoneName);</div>
+<div class="line"><span class="lineno">  297</span>                zoneHeader.Content = headerContent;</div>
+<div class="line"><span class="lineno">  298</span> </div>
+<div class="line"><span class="lineno">  299</span>                var tablesPanel = <span class="keyword">new</span> StackPanel {</div>
+<div class="line"><span class="lineno">  300</span>                    Margin = <span class="keyword">new</span> Thickness(18, 0, 0, 0),</div>
+<div class="line"><span class="lineno">  301</span>                    Visibility = _collapsedZones.Contains(zone.Key)</div>
+<div class="line"><span class="lineno">  302</span>                        ? Visibility.Collapsed</div>
+<div class="line"><span class="lineno">  303</span>                        : Visibility.Visible</div>
 <div class="line"><span class="lineno">  304</span>                };</div>
 <div class="line"><span class="lineno">  305</span> </div>
-<div class="line"><span class="lineno">  306</span>                zonePanel.Children.Add(zoneHeader);</div>
-<div class="line"><span class="lineno">  307</span>                zonePanel.Children.Add(tablesPanel);</div>
-<div class="line"><span class="lineno">  308</span> </div>
-<div class="line"><span class="lineno">  309</span>                ZonesPanel.Children.Add(zonePanel);</div>
-<div class="line"><span class="lineno">  310</span>            }</div>
-<div class="line"><span class="lineno">  311</span>        }</div>
+<div class="line"><span class="lineno">  306</span>                <span class="keywordflow">foreach</span> (var table <span class="keywordflow">in</span> zone) {</div>
+<div class="line"><span class="lineno">  307</span>                    tablesPanel.Children.Add(CreateTableRow(table));</div>
+<div class="line"><span class="lineno">  308</span>                }</div>
+<div class="line"><span class="lineno">  309</span> </div>
+<div class="line"><span class="lineno">  310</span>                <span class="keywordtype">string</span> zoneKey = zone.Key;</div>
+<div class="line"><span class="lineno">  311</span> </div>
+<div class="line"><span class="lineno">  312</span>                zoneHeader.Click += (_, _) =&gt; {</div>
+<div class="line"><span class="lineno">  313</span>                    <span class="keywordflow">if</span> (!_collapsedZones.Add(zoneKey)) {</div>
+<div class="line"><span class="lineno">  314</span>                        _collapsedZones.Remove(zoneKey);</div>
+<div class="line"><span class="lineno">  315</span>                    }</div>
+<div class="line"><span class="lineno">  316</span> </div>
+<div class="line"><span class="lineno">  317</span>                    RenderTables();</div>
+<div class="line"><span class="lineno">  318</span>                };</div>
+<div class="line"><span class="lineno">  319</span> </div>
+<div class="line"><span class="lineno">  320</span>                zonePanel.Children.Add(zoneHeader);</div>
+<div class="line"><span class="lineno">  321</span>                zonePanel.Children.Add(tablesPanel);</div>
+<div class="line"><span class="lineno">  322</span> </div>
+<div class="line"><span class="lineno">  323</span>                ZonesPanel.Children.Add(zonePanel);</div>
+<div class="line"><span class="lineno">  324</span>            }</div>
+<div class="line"><span class="lineno">  325</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -807,12 +857,12 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00466">466</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  467</span>        {</div>
-<div class="line"><span class="lineno">  468</span>            <span class="keywordflow">if</span> (ZonesPanel == <span class="keyword">null</span>) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><span class="lineno">  469</span> </div>
-<div class="line"><span class="lineno">  470</span>            RenderTables();</div>
-<div class="line"><span class="lineno">  471</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00476">476</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  476</span>                                                                                  {</div>
+<div class="line"><span class="lineno">  477</span>            <span class="keywordflow">if</span> (ZonesPanel == <span class="keyword">null</span>) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><span class="lineno">  478</span> </div>
+<div class="line"><span class="lineno">  479</span>            RenderTables();</div>
+<div class="line"><span class="lineno">  480</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -848,26 +898,33 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00072">72</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   73</span>        {</div>
-<div class="line"><span class="lineno">   74</span>            _guests = guests;</div>
-<div class="line"><span class="lineno">   75</span> </div>
-<div class="line"><span class="lineno">   76</span>            <span class="keywordtype">string</span> cleanDate = date.Trim();</div>
-<div class="line"><span class="lineno">   77</span>            <span class="keywordtype">string</span> cleanTime = time.Trim();</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>            <span class="keywordflow">if</span> (!<span class="keywordtype">string</span>.IsNullOrWhiteSpace(cleanDate) &amp;&amp; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(cleanTime))</div>
-<div class="line"><span class="lineno">   80</span>            {</div>
-<div class="line"><span class="lineno">   81</span>                ReservationDateText.Text = $<span class="stringliteral">&quot;{cleanDate} · {cleanTime}&quot;</span>;</div>
-<div class="line"><span class="lineno">   82</span>            }</div>
-<div class="line"><span class="lineno">   83</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   84</span>            {</div>
-<div class="line"><span class="lineno">   85</span>                ReservationDateText.Text = $<span class="stringliteral">&quot;{cleanDate}{cleanTime}&quot;</span>;</div>
-<div class="line"><span class="lineno">   86</span>            }</div>
-<div class="line"><span class="lineno">   87</span> </div>
-<div class="line"><span class="lineno">   88</span>            GuestsText.Text = $<span class="stringliteral">&quot;Guests: {guests}&quot;</span>;</div>
-<div class="line"><span class="lineno">   89</span> </div>
-<div class="line"><span class="lineno">   90</span>            UpdateSummary();</div>
-<div class="line"><span class="lineno">   91</span>        }</div>
+<p>Shows the requested date, time, and guest count and refreshes the capacity summary. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">date</td><td>The display text for the reservation date.</td></tr>
+    <tr><td class="paramname">time</td><td>The display text for the reservation time.</td></tr>
+    <tr><td class="paramname">guests</td><td>The party size used by the capacity warning.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00083">83</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   83</span>                                                                                {</div>
+<div class="line"><span class="lineno">   84</span>            _guests = guests;</div>
+<div class="line"><span class="lineno">   85</span> </div>
+<div class="line"><span class="lineno">   86</span>            <span class="keywordtype">string</span> cleanDate = date.Trim();</div>
+<div class="line"><span class="lineno">   87</span>            <span class="keywordtype">string</span> cleanTime = time.Trim();</div>
+<div class="line"><span class="lineno">   88</span> </div>
+<div class="line"><span class="lineno">   89</span>            <span class="keywordflow">if</span> (!<span class="keywordtype">string</span>.IsNullOrWhiteSpace(cleanDate) &amp;&amp; !<span class="keywordtype">string</span>.IsNullOrWhiteSpace(cleanTime)) {</div>
+<div class="line"><span class="lineno">   90</span>                ReservationDateText.Text = $<span class="stringliteral">&quot;{cleanDate} · {cleanTime}&quot;</span>;</div>
+<div class="line"><span class="lineno">   91</span>            } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">   92</span>                ReservationDateText.Text = $<span class="stringliteral">&quot;{cleanDate}{cleanTime}&quot;</span>;</div>
+<div class="line"><span class="lineno">   93</span>            }</div>
+<div class="line"><span class="lineno">   94</span> </div>
+<div class="line"><span class="lineno">   95</span>            GuestsText.Text = $<span class="stringliteral">&quot;Guests: {guests}&quot;</span>;</div>
+<div class="line"><span class="lineno">   96</span> </div>
+<div class="line"><span class="lineno">   97</span>            UpdateSummary();</div>
+<div class="line"><span class="lineno">   98</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -894,35 +951,34 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00434">434</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  435</span>        {</div>
-<div class="line"><span class="lineno">  436</span>            <span class="keywordflow">if</span> (SelectionSummaryText == <span class="keyword">null</span>) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><span class="lineno">  437</span> </div>
-<div class="line"><span class="lineno">  438</span>            SelectionSummaryText.Text = _isFilterMode</div>
-<div class="line"><span class="lineno">  439</span>                ? $<span class="stringliteral">&quot;Selected tables: {SelectedTablesCount}&quot;</span></div>
-<div class="line"><span class="lineno">  440</span>                : $<span class="stringliteral">&quot;Selected tables: {SelectedTablesCount} | Total seats: {TotalSeats}&quot;</span>;</div>
-<div class="line"><span class="lineno">  441</span> </div>
-<div class="line"><span class="lineno">  442</span>            <span class="keywordflow">if</span> (!_isFilterMode &amp;&amp; CapacityWarning != <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  443</span>            {</div>
-<div class="line"><span class="lineno">  444</span>                CapacityWarning.Visibility = SelectedTablesCount &gt; 0 &amp;&amp; _guests &gt; TotalSeats</div>
-<div class="line"><span class="lineno">  445</span>                    ? Visibility.Visible</div>
-<div class="line"><span class="lineno">  446</span>                    : Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">  447</span>            }</div>
-<div class="line"><span class="lineno">  448</span> </div>
-<div class="line"><span class="lineno">  449</span>            <span class="keywordtype">bool</span> hasConflictingSelectedTable = _tables.Any(table =&gt; table.IsSelected &amp;&amp; !table.IsAvailable);</div>
+<p>Updates the selection count and conflict warning, and disables confirmation when an unavailable table is selected. <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html" title="Represents a scheduled restaurant booking with guest details, a ReservationStatus,...">Reservation</a> mode also displays total seats and warns when the selection cannot seat the party. </p>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00448">448</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  448</span>                                     {</div>
+<div class="line"><span class="lineno">  449</span>            <span class="keywordflow">if</span> (SelectionSummaryText == <span class="keyword">null</span>) { <span class="keywordflow">return</span>; }</div>
 <div class="line"><span class="lineno">  450</span> </div>
-<div class="line"><span class="lineno">  451</span>            <span class="keywordflow">if</span> (UnavailableWarning != <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  452</span>            {</div>
-<div class="line"><span class="lineno">  453</span>                UnavailableWarning.Visibility = hasConflictingSelectedTable</div>
-<div class="line"><span class="lineno">  454</span>                    ? Visibility.Visible</div>
-<div class="line"><span class="lineno">  455</span>                    : Visibility.Collapsed;</div>
-<div class="line"><span class="lineno">  456</span>            }</div>
-<div class="line"><span class="lineno">  457</span> </div>
-<div class="line"><span class="lineno">  458</span>            <span class="keywordflow">if</span> (ConfirmButton != <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">  459</span>            {</div>
-<div class="line"><span class="lineno">  460</span>                ConfirmButton.IsEnabled = !hasConflictingSelectedTable;</div>
-<div class="line"><span class="lineno">  461</span>            }</div>
-<div class="line"><span class="lineno">  462</span>        }</div>
+<div class="line"><span class="lineno">  451</span>            SelectionSummaryText.Text = _isFilterMode</div>
+<div class="line"><span class="lineno">  452</span>                ? $<span class="stringliteral">&quot;Selected tables: {SelectedTablesCount}&quot;</span></div>
+<div class="line"><span class="lineno">  453</span>                : $<span class="stringliteral">&quot;Selected tables: {SelectedTablesCount} | Total seats: {TotalSeats}&quot;</span>;</div>
+<div class="line"><span class="lineno">  454</span> </div>
+<div class="line"><span class="lineno">  455</span>            <span class="keywordflow">if</span> (!_isFilterMode &amp;&amp; CapacityWarning != <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  456</span>                CapacityWarning.Visibility = SelectedTablesCount &gt; 0 &amp;&amp; _guests &gt; TotalSeats</div>
+<div class="line"><span class="lineno">  457</span>                    ? Visibility.Visible</div>
+<div class="line"><span class="lineno">  458</span>                    : Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">  459</span>            }</div>
+<div class="line"><span class="lineno">  460</span> </div>
+<div class="line"><span class="lineno">  461</span>            <span class="keywordtype">bool</span> hasConflictingSelectedTable = _tables.Any(table =&gt; table.IsSelected &amp;&amp; !table.IsAvailable);</div>
+<div class="line"><span class="lineno">  462</span> </div>
+<div class="line"><span class="lineno">  463</span>            <span class="keywordflow">if</span> (UnavailableWarning != <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  464</span>                UnavailableWarning.Visibility = hasConflictingSelectedTable</div>
+<div class="line"><span class="lineno">  465</span>                    ? Visibility.Visible</div>
+<div class="line"><span class="lineno">  466</span>                    : Visibility.Collapsed;</div>
+<div class="line"><span class="lineno">  467</span>            }</div>
+<div class="line"><span class="lineno">  468</span> </div>
+<div class="line"><span class="lineno">  469</span>            <span class="keywordflow">if</span> (ConfirmButton != <span class="keyword">null</span>) {</div>
+<div class="line"><span class="lineno">  470</span>                ConfirmButton.IsEnabled = !hasConflictingSelectedTable;</div>
+<div class="line"><span class="lineno">  471</span>            }</div>
+<div class="line"><span class="lineno">  472</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -949,10 +1005,19 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00210">210</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  211</span>        {</div>
-<div class="line"><span class="lineno">  212</span>            <span class="keywordflow">return</span> zoneName.Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase) ? 1 : 0;</div>
-<div class="line"><span class="lineno">  213</span>        }</div>
+<p>Ranks the <code>No zone</code> group after named zones. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">zoneName</td><td>The display name of the zone.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The sort key used before alphabetical ordering.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00232">232</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  232</span>                                                          {</div>
+<div class="line"><span class="lineno">  233</span>            <span class="keywordflow">return</span> zoneName.Equals(<span class="stringliteral">&quot;No zone&quot;</span>, StringComparison.OrdinalIgnoreCase) ? 1 : 0;</div>
+<div class="line"><span class="lineno">  234</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -977,7 +1042,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00023">23</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00025">25</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1001,7 +1066,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00026">26</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00028">28</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1025,7 +1090,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00027">27</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00029">29</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1049,7 +1114,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00024">24</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00026">26</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1073,7 +1138,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00022">22</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00024">24</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1098,7 +1163,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00031">31</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00033">33</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1122,7 +1187,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00040">40</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00042">42</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1146,7 +1211,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00034">34</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00036">36</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1170,7 +1235,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00037">37</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00039">39</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1187,7 +1252,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00017">17</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00019">19</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -1203,7 +1268,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00018">18</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html#l00020">20</a> of file <a class="el" href="SelectTablesDialog_8xaml_8cs_source.html">SelectTablesDialog.xaml.cs</a>.</p>
 
 </div>
 </div>

@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1Infrastructure_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.Infrastructure.Persistence.AppDbContextFactory Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Provides a SQLite-backed <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html" title="Manages Entity Framework Core persistence for reservations, tables, and application configuration.">AppDbContext</a> for Entity Framework <a class="el" href="namespaceRestaurantReservationSystem_1_1Core.html">Core</a> design-time tools.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.Infrastructure.Persistence.AppDbContextFactory:</div>
 <div class="dyncontent">
@@ -112,10 +115,12 @@ Inheritance diagram for RestaurantReservationSystem.Infrastructure.Persistence.A
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a3c2644b34b0af8560646e067a7f69245" id="r_a3c2644b34b0af8560646e067a7f69245"><td class="memItemLeft"><a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html">AppDbContext</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3c2644b34b0af8560646e067a7f69245">CreateDbContext</a> (string[] args)</td></tr>
+<tr class="memdesc:a3c2644b34b0af8560646e067a7f69245"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a context configured to use the current user's local SQLite database.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="AppDbContextFactory_8cs_source.html#l00005">5</a> of file <a class="el" href="AppDbContextFactory_8cs_source.html">AppDbContextFactory.cs</a>.</p>
+<div class="textblock"><p>Provides a SQLite-backed <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html" title="Manages Entity Framework Core persistence for reservations, tables, and application configuration.">AppDbContext</a> for Entity Framework <a class="el" href="namespaceRestaurantReservationSystem_1_1Core.html">Core</a> design-time tools. </p>
+
+<p class="definition">Definition at line <a class="el" href="AppDbContextFactory_8cs_source.html#l00009">9</a> of file <a class="el" href="AppDbContextFactory_8cs_source.html">AppDbContextFactory.cs</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a3c2644b34b0af8560646e067a7f69245" name="a3c2644b34b0af8560646e067a7f69245"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3c2644b34b0af8560646e067a7f69245">&#9670;&#160;</a></span>CreateDbContext()</h2>
@@ -140,13 +145,22 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AppDbContextFactory_8cs_source.html#l00006">6</a> of file <a class="el" href="AppDbContextFactory_8cs_source.html">AppDbContextFactory.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">    6</span>                                                           {</div>
-<div class="line"><span class="lineno">    7</span>            var optionsBuilder = <span class="keyword">new</span> DbContextOptionsBuilder&lt;AppDbContext&gt;();</div>
-<div class="line"><span class="lineno">    8</span>            optionsBuilder.UseSqlite(ConnectionStringProvider.GetConnectionString());</div>
-<div class="line"><span class="lineno">    9</span> </div>
-<div class="line"><span class="lineno">   10</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> AppDbContext(optionsBuilder.Options);</div>
-<div class="line"><span class="lineno">   11</span>        }</div>
+<p>Creates a context configured to use the current user's local SQLite database. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">args</td><td>The design-time tool arguments, which this factory ignores.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A new <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html" title="Manages Entity Framework Core persistence for reservations, tables, and application configuration.">AppDbContext</a> configured for SQLite.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="AppDbContextFactory_8cs_source.html#l00016">16</a> of file <a class="el" href="AppDbContextFactory_8cs_source.html">AppDbContextFactory.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   16</span>                                                           {</div>
+<div class="line"><span class="lineno">   17</span>            var optionsBuilder = <span class="keyword">new</span> DbContextOptionsBuilder&lt;AppDbContext&gt;();</div>
+<div class="line"><span class="lineno">   18</span>            optionsBuilder.UseSqlite(ConnectionStringProvider.GetConnectionString());</div>
+<div class="line"><span class="lineno">   19</span> </div>
+<div class="line"><span class="lineno">   20</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> AppDbContext(optionsBuilder.Options);</div>
+<div class="line"><span class="lineno">   21</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>

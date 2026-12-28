@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1Infrastructure_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.Infrastructure.Persistence.AppDbContext Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Manages Entity Framework <a class="el" href="namespaceRestaurantReservationSystem_1_1Core.html">Core</a> persistence for reservations, tables, and application configuration.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.Infrastructure.Persistence.AppDbContext:</div>
 <div class="dyncontent">
@@ -112,10 +115,12 @@ Inheritance diagram for RestaurantReservationSystem.Infrastructure.Persistence.A
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a59b5bbe711ad59cd7e5ebf99b66c1158" id="r_a59b5bbe711ad59cd7e5ebf99b66c1158"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a59b5bbe711ad59cd7e5ebf99b66c1158">AppDbContext</a> (DbContextOptions&lt; AppDbContext &gt; options)</td></tr>
+<tr class="memdesc:a59b5bbe711ad59cd7e5ebf99b66c1158"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes a new instance of the <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html" title="Manages Entity Framework Core persistence for reservations, tables, and application configuration.">AppDbContext</a> class.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a507e2283412b42653904e119d2c1c4b4" id="r_a507e2283412b42653904e119d2c1c4b4"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a507e2283412b42653904e119d2c1c4b4">OnModelCreating</a> (ModelBuilder modelBuilder)</td></tr>
+<tr class="memdesc:a507e2283412b42653904e119d2c1c4b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configures the many-to-many relationship between reservations and tables through the <code>ReservationTables</code> join table.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -124,8 +129,9 @@ Properties</h2></td></tr>
 <tr class="memitem:a0379399ef329a8b96175653b5dec4f84" id="r_a0379399ef329a8b96175653b5dec4f84"><td class="memItemLeft">DbSet&lt; <a class="el" href="classRestaurantReservationSystem_1_1Core_1_1Models_1_1Table.html">Table</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0379399ef329a8b96175653b5dec4f84">Tables</a><code> [get]</code></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00005">5</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
+<div class="textblock"><p>Manages Entity Framework <a class="el" href="namespaceRestaurantReservationSystem_1_1Core.html">Core</a> persistence for reservations, tables, and application configuration. </p>
+
+<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00009">9</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a59b5bbe711ad59cd7e5ebf99b66c1158" name="a59b5bbe711ad59cd7e5ebf99b66c1158"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a59b5bbe711ad59cd7e5ebf99b66c1158">&#9670;&#160;</a></span>AppDbContext()</h2>
@@ -150,8 +156,16 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00008">8</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">    8</span>: base(options) { }</div>
+<p>Initializes a new instance of the <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html" title="Manages Entity Framework Core persistence for reservations, tables, and application configuration.">AppDbContext</a> class. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">options</td><td>The Entity Framework <a class="el" href="namespaceRestaurantReservationSystem_1_1Core.html">Core</a> options for the context.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00017">17</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   17</span>: base(options) { }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -179,27 +193,36 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00018">18</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   18</span>                                                                           {</div>
-<div class="line"><span class="lineno">   19</span>            base.OnModelCreating(modelBuilder);</div>
-<div class="line"><span class="lineno">   20</span> </div>
-<div class="line"><span class="lineno">   21</span>            modelBuilder.Entity&lt;Reservation&gt;()</div>
-<div class="line"><span class="lineno">   22</span>                .HasMany(r =&gt; r.Tables)</div>
-<div class="line"><span class="lineno">   23</span>                .WithMany(t =&gt; t.Reservations)</div>
-<div class="line"><span class="lineno">   24</span>                .UsingEntity(j =&gt; j.ToTable(<span class="stringliteral">&quot;ReservationTables&quot;</span>));</div>
-<div class="line"><span class="lineno">   25</span> </div>
-<div class="line"><span class="lineno">   26</span>            modelBuilder.Entity&lt;Reservation&gt;()</div>
-<div class="line"><span class="lineno">   27</span>                .Property(r =&gt; r.Status)</div>
-<div class="line"><span class="lineno">   28</span>                .HasConversion&lt;<span class="keywordtype">string</span>&gt;();</div>
-<div class="line"><span class="lineno">   29</span> </div>
-<div class="line"><span class="lineno">   30</span>            modelBuilder.Entity&lt;InitialConfiguration&gt;()</div>
-<div class="line"><span class="lineno">   31</span>                .Property(c =&gt; c.TableIdentifierOrder)</div>
-<div class="line"><span class="lineno">   32</span>                .HasConversion&lt;<span class="keywordtype">string</span>&gt;();</div>
-<div class="line"><span class="lineno">   33</span> </div>
-<div class="line"><span class="lineno">   34</span>            modelBuilder.Entity&lt;InitialConfiguration&gt;()</div>
-<div class="line"><span class="lineno">   35</span>                .Property(c =&gt; c.Id)</div>
-<div class="line"><span class="lineno">   36</span>                .ValueGeneratedNever();</div>
-<div class="line"><span class="lineno">   37</span>        }</div>
+<p>Configures the many-to-many relationship between reservations and tables through the <code>ReservationTables</code> join table. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">modelBuilder</td><td>The builder for the Entity Framework <a class="el" href="namespaceRestaurantReservationSystem_1_1Core.html">Core</a> model.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Stores reservation statuses and table identifier orders as strings and requires an explicit key for the initial configuration entity. </p>
+
+<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00035">35</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   35</span>                                                                           {</div>
+<div class="line"><span class="lineno">   36</span>            base.OnModelCreating(modelBuilder);</div>
+<div class="line"><span class="lineno">   37</span> </div>
+<div class="line"><span class="lineno">   38</span>            modelBuilder.Entity&lt;Reservation&gt;()</div>
+<div class="line"><span class="lineno">   39</span>                .HasMany(r =&gt; r.Tables)</div>
+<div class="line"><span class="lineno">   40</span>                .WithMany(t =&gt; t.Reservations)</div>
+<div class="line"><span class="lineno">   41</span>                .UsingEntity(j =&gt; j.ToTable(<span class="stringliteral">&quot;ReservationTables&quot;</span>));</div>
+<div class="line"><span class="lineno">   42</span> </div>
+<div class="line"><span class="lineno">   43</span>            modelBuilder.Entity&lt;Reservation&gt;()</div>
+<div class="line"><span class="lineno">   44</span>                .Property(r =&gt; r.Status)</div>
+<div class="line"><span class="lineno">   45</span>                .HasConversion&lt;<span class="keywordtype">string</span>&gt;();</div>
+<div class="line"><span class="lineno">   46</span> </div>
+<div class="line"><span class="lineno">   47</span>            modelBuilder.Entity&lt;InitialConfiguration&gt;()</div>
+<div class="line"><span class="lineno">   48</span>                .Property(c =&gt; c.TableIdentifierOrder)</div>
+<div class="line"><span class="lineno">   49</span>                .HasConversion&lt;<span class="keywordtype">string</span>&gt;();</div>
+<div class="line"><span class="lineno">   50</span> </div>
+<div class="line"><span class="lineno">   51</span>            modelBuilder.Entity&lt;InitialConfiguration&gt;()</div>
+<div class="line"><span class="lineno">   52</span>                .Property(c =&gt; c.Id)</div>
+<div class="line"><span class="lineno">   53</span>                .ValueGeneratedNever();</div>
+<div class="line"><span class="lineno">   54</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -224,7 +247,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00012">12</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00021">21</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
 
 </div>
 </div>
@@ -248,7 +271,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00013">13</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00022">22</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
 
 </div>
 </div>
@@ -272,7 +295,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00014">14</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AppDbContext_8cs_source.html#l00023">23</a> of file <a class="el" href="AppDbContext_8cs_source.html">AppDbContext.cs</a>.</p>
 
 </div>
 </div>

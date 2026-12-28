@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Controls_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Controls.DataTable Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Provides a data grid with a configurable empty-state message and clipping for rounded corners.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Controls.DataTable:</div>
 <div class="dyncontent">
@@ -126,10 +129,12 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:a1ecddd24253ee4ea31ddac8f28731474" id="r_a1ecddd24253ee4ea31ddac8f28731474"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1ecddd24253ee4ea31ddac8f28731474">DataTable_Loaded</a> (object sender, RoutedEventArgs e)</td></tr>
 <tr class="memitem:acd6beaa1c580bcc6f8d11709e6aa17b5" id="r_acd6beaa1c580bcc6f8d11709e6aa17b5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acd6beaa1c580bcc6f8d11709e6aa17b5">DataTable_SizeChanged</a> (object sender, SizeChangedEventArgs e)</td></tr>
 <tr class="memitem:a32c85f572b1bc6037eeff6edabce3d34" id="r_a32c85f572b1bc6037eeff6edabce3d34"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a32c85f572b1bc6037eeff6edabce3d34">UpdateClip</a> ()</td></tr>
+<tr class="memdesc:a32c85f572b1bc6037eeff6edabce3d34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fits the rounded clip geometry to the grid's current rendered bounds after loading or resizing.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00006">6</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
+<div class="textblock"><p>Provides a data grid with a configurable empty-state message and clipping for rounded corners. </p>
+
+<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00010">10</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a9423ff4718f2eb193d6de44329957d87" name="a9423ff4718f2eb193d6de44329957d87"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9423ff4718f2eb193d6de44329957d87">&#9670;&#160;</a></span>DataTable()</h2>
@@ -154,12 +159,12 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00014">14</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   14</span>                           {</div>
-<div class="line"><span class="lineno">   15</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   16</span>            Loaded += DataTable_Loaded;</div>
-<div class="line"><span class="lineno">   17</span>            SizeChanged += DataTable_SizeChanged;</div>
-<div class="line"><span class="lineno">   18</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00018">18</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   18</span>                           {</div>
+<div class="line"><span class="lineno">   19</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   20</span>            Loaded += DataTable_Loaded;</div>
+<div class="line"><span class="lineno">   21</span>            SizeChanged += DataTable_SizeChanged;</div>
+<div class="line"><span class="lineno">   22</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -191,10 +196,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00022">22</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   22</span>                                                                        {</div>
-<div class="line"><span class="lineno">   23</span>            UpdateClip();</div>
-<div class="line"><span class="lineno">   24</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00026">26</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   26</span>                                                                        {</div>
+<div class="line"><span class="lineno">   27</span>            UpdateClip();</div>
+<div class="line"><span class="lineno">   28</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -225,10 +230,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00026">26</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   26</span>                                                                                  {</div>
-<div class="line"><span class="lineno">   27</span>            UpdateClip();</div>
-<div class="line"><span class="lineno">   28</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00030">30</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   30</span>                                                                                  {</div>
+<div class="line"><span class="lineno">   31</span>            UpdateClip();</div>
+<div class="line"><span class="lineno">   32</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -255,10 +260,12 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00030">30</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   30</span>                                  {</div>
-<div class="line"><span class="lineno">   31</span>            Clip = <span class="keyword">new</span> RectangleGeometry(<span class="keyword">new</span> Rect(0, 0, ActualWidth, ActualHeight), 6, 6);</div>
-<div class="line"><span class="lineno">   32</span>        }</div>
+<p>Fits the rounded clip geometry to the grid's current rendered bounds after loading or resizing. </p>
+
+<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00037">37</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   37</span>                                  {</div>
+<div class="line"><span class="lineno">   38</span>            Clip = <span class="keyword">new</span> RectangleGeometry(<span class="keyword">new</span> Rect(0, 0, ActualWidth, ActualHeight), 6, 6);</div>
+<div class="line"><span class="lineno">   39</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -283,7 +290,7 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00009">9</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00013">13</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -308,8 +315,8 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00010">10</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   10</span>{ <span class="keyword">get</span> =&gt; (string)GetValue(EmptyMessageProperty); <span class="keyword">set</span> =&gt; SetValue(EmptyMessageProperty, value); }</div>
+<p class="definition">Definition at line <a class="el" href="DataTable_8xaml_8cs_source.html#l00014">14</a> of file <a class="el" href="DataTable_8xaml_8cs_source.html">DataTable.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   14</span>{ <span class="keyword">get</span> =&gt; (string)GetValue(EmptyMessageProperty); <span class="keyword">set</span> =&gt; SetValue(EmptyMessageProperty, value); }</div>
 </div><!-- fragment -->
 </div>
 </div>

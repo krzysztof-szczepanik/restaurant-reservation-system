@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Features_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Features.Today.TodayView.TodayReservationRow Class Reference<span class="mlabels"><span class="mlabel sealed">sealed</span></span></div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Wraps a reservation with formatted grid values and available status actions. Cancelled and NoShow rows offer those two statuses and an unlock action.  
+ <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -130,8 +133,9 @@ Static Private Attributes</h2></td></tr>
 <tr class="memitem:a521710aa078604384a4d3093536c8bae" id="r_a521710aa078604384a4d3093536c8bae"><td class="memItemLeft">static readonly IReadOnlyList&lt; <a class="el" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem.html">StatusOptionItem</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a521710aa078604384a4d3093536c8bae">InactiveStatusOptions</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00038">38</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="textblock"><p>Wraps a reservation with formatted grid values and available status actions. Cancelled and NoShow rows offer those two statuses and an unlock action. </p>
+
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00057">57</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="ab1b1353ae171cc3891f4bba8d7b4e7f5" name="ab1b1353ae171cc3891f4bba8d7b4e7f5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab1b1353ae171cc3891f4bba8d7b4e7f5">&#9670;&#160;</a></span>ActiveStatusOptions</h2>
@@ -152,7 +156,7 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">                                              =</div>
+<b>Initial value:</b><div class="fragment"><div class="line">                                                          =</div>
 <div class="line">[</div>
 <div class="line">    <span class="keyword">new</span> <a class="code hl_class" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem.html">StatusOptionItem</a> { Label = <span class="stringliteral">&quot;Expected&quot;</span>, TargetStatus = ReservationStatus.Expected, Background = <span class="stringliteral">&quot;#EFF6FF&quot;</span>, Foreground = <span class="stringliteral">&quot;#2563EB&quot;</span> },</div>
 <div class="line">    <span class="keyword">new</span> <a class="code hl_class" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem.html">StatusOptionItem</a> { Label = <span class="stringliteral">&quot;Late&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Late, Background = <span class="stringliteral">&quot;#FFFBEB&quot;</span>, Foreground = <span class="stringliteral">&quot;#B45309&quot;</span> },</div>
@@ -160,15 +164,15 @@ Static Private Attributes</h2></td></tr>
 <div class="line">    <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;Cancelled&quot;</span>, TargetStatus = ReservationStatus.Cancelled, Background = <span class="stringliteral">&quot;#F1F5F9&quot;</span>, Foreground = <span class="stringliteral">&quot;#64748B&quot;</span> },</div>
 <div class="line">    <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;No-show&quot;</span>, TargetStatus = ReservationStatus.NoShow, Background = <span class="stringliteral">&quot;#FEF2F2&quot;</span>, Foreground = <span class="stringliteral">&quot;#B91C1C&quot;</span> }</div>
 <div class="line">]</div>
-<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem_html"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem.html">RestaurantReservationSystem.UI.Features.Today.TodayView.StatusOptionItem</a></div><div class="ttdef"><b>Definition</b> <a href="TodayView_8xaml_8cs_source.html#l00020">TodayView.xaml.cs:21</a></div></div>
-<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html_a8a93eccdd9ad3797095499c94abd639d"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">RestaurantReservationSystem.Core.Enums.ReservationStatus</a></div><div class="ttdeci">ReservationStatus</div><div class="ttdef"><b>Definition</b> <a href="ReservationStatus_8cs_source.html#l00002">ReservationStatus.cs:2</a></div></div>
+<div class="ttc" id="aclassRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem_html"><div class="ttname"><a href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem.html">RestaurantReservationSystem.UI.Features.Today.TodayView.StatusOptionItem</a></div><div class="ttdoc">Represents a status option or unlock action with display text and styling for the reservation row.</div><div class="ttdef"><b>Definition</b> <a href="TodayView_8xaml_8cs_source.html#l00026">TodayView.xaml.cs:26</a></div></div>
+<div class="ttc" id="anamespaceRestaurantReservationSystem_1_1Core_1_1Enums_html_a8a93eccdd9ad3797095499c94abd639d"><div class="ttname"><a href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">RestaurantReservationSystem.Core.Enums.ReservationStatus</a></div><div class="ttdeci">ReservationStatus</div><div class="ttdoc">Defines the statuses used to track guest arrival, cancellation, and no-shows for a reservation.</div><div class="ttdef"><b>Definition</b> <a href="ReservationStatus_8cs_source.html#l00006">ReservationStatus.cs:6</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00040">40</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   41</span>                                     { Label = <span class="stringliteral">&quot;Expected&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Expected, Background = <span class="stringliteral">&quot;#EFF6FF&quot;</span>, Foreground = <span class="stringliteral">&quot;#2563EB&quot;</span> },</div>
-<div class="line"><span class="lineno">   42</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;Late&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Late, Background = <span class="stringliteral">&quot;#FFFBEB&quot;</span>, Foreground = <span class="stringliteral">&quot;#B45309&quot;</span> },</div>
-<div class="line"><span class="lineno">   43</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;Arrived&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Arrived, Background = <span class="stringliteral">&quot;#F0FDF4&quot;</span>, Foreground = <span class="stringliteral">&quot;#15803D&quot;</span> },</div>
-<div class="line"><span class="lineno">   44</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;Cancelled&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Cancelled, Background = <span class="stringliteral">&quot;#F1F5F9&quot;</span>, Foreground = <span class="stringliteral">&quot;#64748B&quot;</span> },</div>
-<div class="line"><span class="lineno">   45</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;No-show&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.NoShow, Background = <span class="stringliteral">&quot;#FEF2F2&quot;</span>, Foreground = <span class="stringliteral">&quot;#B91C1C&quot;</span> }</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00059">59</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>                                     { Label = <span class="stringliteral">&quot;Expected&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Expected, Background = <span class="stringliteral">&quot;#EFF6FF&quot;</span>, Foreground = <span class="stringliteral">&quot;#2563EB&quot;</span> },</div>
+<div class="line"><span class="lineno">   61</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;Late&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Late, Background = <span class="stringliteral">&quot;#FFFBEB&quot;</span>, Foreground = <span class="stringliteral">&quot;#B45309&quot;</span> },</div>
+<div class="line"><span class="lineno">   62</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;Arrived&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Arrived, Background = <span class="stringliteral">&quot;#F0FDF4&quot;</span>, Foreground = <span class="stringliteral">&quot;#15803D&quot;</span> },</div>
+<div class="line"><span class="lineno">   63</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;Cancelled&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Cancelled, Background = <span class="stringliteral">&quot;#F1F5F9&quot;</span>, Foreground = <span class="stringliteral">&quot;#64748B&quot;</span> },</div>
+<div class="line"><span class="lineno">   64</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;No-show&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.NoShow, Background = <span class="stringliteral">&quot;#FEF2F2&quot;</span>, Foreground = <span class="stringliteral">&quot;#B91C1C&quot;</span> }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -191,17 +195,17 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">                                                =</div>
+<b>Initial value:</b><div class="fragment"><div class="line">                                                            =</div>
 <div class="line">[</div>
 <div class="line">    <span class="keyword">new</span> <a class="code hl_class" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem.html">StatusOptionItem</a> { Label = <span class="stringliteral">&quot;Cancelled&quot;</span>, TargetStatus = ReservationStatus.Cancelled, Background = <span class="stringliteral">&quot;#F1F5F9&quot;</span>, Foreground = <span class="stringliteral">&quot;#64748B&quot;</span> },</div>
 <div class="line">    <span class="keyword">new</span> <a class="code hl_class" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem.html">StatusOptionItem</a> { Label = <span class="stringliteral">&quot;No-show&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.NoShow, Background = <span class="stringliteral">&quot;#FEF2F2&quot;</span>, Foreground = <span class="stringliteral">&quot;#B91C1C&quot;</span> },</div>
 <div class="line">    <span class="keyword">new</span> <a class="code hl_class" href="classRestaurantReservationSystem_1_1UI_1_1Features_1_1Today_1_1TodayView_1_1StatusOptionItem.html">StatusOptionItem</a> { Label = <span class="stringliteral">&quot;Unlock&quot;</span>, TargetStatus = <span class="keyword">null</span>, IsUnlockAction = <span class="keyword">true</span>, ShowSeparatorBefore = <span class="keyword">true</span>, Background = <span class="stringliteral">&quot;Transparent&quot;</span>, Foreground = <span class="stringliteral">&quot;#0F172A&quot;</span> }</div>
 <div class="line">]</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00049">49</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   50</span>                                     { Label = <span class="stringliteral">&quot;Cancelled&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Cancelled, Background = <span class="stringliteral">&quot;#F1F5F9&quot;</span>, Foreground = <span class="stringliteral">&quot;#64748B&quot;</span> },</div>
-<div class="line"><span class="lineno">   51</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;No-show&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.NoShow, Background = <span class="stringliteral">&quot;#FEF2F2&quot;</span>, Foreground = <span class="stringliteral">&quot;#B91C1C&quot;</span> },</div>
-<div class="line"><span class="lineno">   52</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;Unlock&quot;</span>, TargetStatus = <span class="keyword">null</span>, IsUnlockAction = <span class="keyword">true</span>, ShowSeparatorBefore = <span class="keyword">true</span>, Background = <span class="stringliteral">&quot;Transparent&quot;</span>, Foreground = <span class="stringliteral">&quot;#0F172A&quot;</span> }</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00068">68</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   69</span>                                     { Label = <span class="stringliteral">&quot;Cancelled&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.Cancelled, Background = <span class="stringliteral">&quot;#F1F5F9&quot;</span>, Foreground = <span class="stringliteral">&quot;#64748B&quot;</span> },</div>
+<div class="line"><span class="lineno">   70</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;No-show&quot;</span>, TargetStatus = <a class="code hl_enumeration" href="namespaceRestaurantReservationSystem_1_1Core_1_1Enums.html#a8a93eccdd9ad3797095499c94abd639d">ReservationStatus</a>.NoShow, Background = <span class="stringliteral">&quot;#FEF2F2&quot;</span>, Foreground = <span class="stringliteral">&quot;#B91C1C&quot;</span> },</div>
+<div class="line"><span class="lineno">   71</span>                <span class="keyword">new</span> StatusOptionItem { Label = <span class="stringliteral">&quot;Unlock&quot;</span>, TargetStatus = <span class="keyword">null</span>, IsUnlockAction = <span class="keyword">true</span>, ShowSeparatorBefore = <span class="keyword">true</span>, Background = <span class="stringliteral">&quot;Transparent&quot;</span>, Foreground = <span class="stringliteral">&quot;#0F172A&quot;</span> }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -226,7 +230,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00058">58</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00077">77</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -250,7 +254,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00060">60</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00079">79</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -274,7 +278,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00063">63</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00082">82</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -298,7 +302,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00057">57</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00076">76</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -322,7 +326,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00061">61</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00080">80</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -346,8 +350,8 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00066">66</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   66</span>{ <span class="keyword">get</span>; init; } = <span class="keywordtype">string</span>.Empty;</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00085">85</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>{ <span class="keyword">get</span>; init; } = <span class="keywordtype">string</span>.Empty;</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -371,7 +375,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00067">67</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00086">86</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -395,8 +399,8 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00062">62</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   62</span>{ <span class="keyword">get</span>; init; } = <span class="keywordtype">string</span>.Empty;</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00081">81</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   81</span>{ <span class="keyword">get</span>; init; } = <span class="keywordtype">string</span>.Empty;</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -420,11 +424,11 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00075">75</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   76</span>            {</div>
-<div class="line"><span class="lineno">   77</span>                <span class="keyword">get</span> =&gt; StatusOptions.FirstOrDefault(o =&gt; !o.IsUnlockAction &amp;&amp; o.TargetStatus == Status);</div>
-<div class="line"><span class="lineno">   78</span>                <span class="keyword">set</span> { }</div>
-<div class="line"><span class="lineno">   79</span>            }</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00094">94</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   94</span>                                                    {</div>
+<div class="line"><span class="lineno">   95</span>                <span class="keyword">get</span> =&gt; StatusOptions.FirstOrDefault(o =&gt; !o.IsUnlockAction &amp;&amp; o.TargetStatus == Status);</div>
+<div class="line"><span class="lineno">   96</span>                <span class="keyword">set</span> { }</div>
+<div class="line"><span class="lineno">   97</span>            }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -448,8 +452,8 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00056">56</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   56</span>{ <span class="keyword">get</span>; init; }</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00075">75</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   75</span>{ <span class="keyword">get</span>; init; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -473,7 +477,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00068">68</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00087">87</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -497,16 +501,15 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00081">81</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   81</span>                                           =&gt; Status <span class="keywordflow">switch</span></div>
-<div class="line"><span class="lineno">   82</span>            {</div>
-<div class="line"><span class="lineno">   83</span>                ReservationStatus.Expected =&gt; <span class="stringliteral">&quot;#EFF6FF&quot;</span>,</div>
-<div class="line"><span class="lineno">   84</span>                ReservationStatus.Late =&gt; <span class="stringliteral">&quot;#FFFBEB&quot;</span>,</div>
-<div class="line"><span class="lineno">   85</span>                ReservationStatus.Arrived =&gt; <span class="stringliteral">&quot;#F0FDF4&quot;</span>,</div>
-<div class="line"><span class="lineno">   86</span>                ReservationStatus.Cancelled =&gt; <span class="stringliteral">&quot;#F1F5F9&quot;</span>,</div>
-<div class="line"><span class="lineno">   87</span>                ReservationStatus.NoShow =&gt; <span class="stringliteral">&quot;#FEF2F2&quot;</span>,</div>
-<div class="line"><span class="lineno">   88</span>                _ =&gt; <span class="stringliteral">&quot;#F1F5F9&quot;</span></div>
-<div class="line"><span class="lineno">   89</span>            };</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00099">99</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   99</span>                                           =&gt; Status <span class="keywordflow">switch</span> {</div>
+<div class="line"><span class="lineno">  100</span>                ReservationStatus.Expected =&gt; <span class="stringliteral">&quot;#EFF6FF&quot;</span>,</div>
+<div class="line"><span class="lineno">  101</span>                ReservationStatus.Late =&gt; <span class="stringliteral">&quot;#FFFBEB&quot;</span>,</div>
+<div class="line"><span class="lineno">  102</span>                ReservationStatus.Arrived =&gt; <span class="stringliteral">&quot;#F0FDF4&quot;</span>,</div>
+<div class="line"><span class="lineno">  103</span>                ReservationStatus.Cancelled =&gt; <span class="stringliteral">&quot;#F1F5F9&quot;</span>,</div>
+<div class="line"><span class="lineno">  104</span>                ReservationStatus.NoShow =&gt; <span class="stringliteral">&quot;#FEF2F2&quot;</span>,</div>
+<div class="line"><span class="lineno">  105</span>                _ =&gt; <span class="stringliteral">&quot;#F1F5F9&quot;</span></div>
+<div class="line"><span class="lineno">  106</span>            };</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -530,16 +533,15 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00091">91</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   91</span>                                       =&gt; Status <span class="keywordflow">switch</span></div>
-<div class="line"><span class="lineno">   92</span>            {</div>
-<div class="line"><span class="lineno">   93</span>                ReservationStatus.Expected =&gt; <span class="stringliteral">&quot;#BFDBFE&quot;</span>,</div>
-<div class="line"><span class="lineno">   94</span>                ReservationStatus.Late =&gt; <span class="stringliteral">&quot;#FDE68A&quot;</span>,</div>
-<div class="line"><span class="lineno">   95</span>                ReservationStatus.Arrived =&gt; <span class="stringliteral">&quot;#BBF7D0&quot;</span>,</div>
-<div class="line"><span class="lineno">   96</span>                ReservationStatus.Cancelled =&gt; <span class="stringliteral">&quot;#E2E8F0&quot;</span>,</div>
-<div class="line"><span class="lineno">   97</span>                ReservationStatus.NoShow =&gt; <span class="stringliteral">&quot;#FECACA&quot;</span>,</div>
-<div class="line"><span class="lineno">   98</span>                _ =&gt; <span class="stringliteral">&quot;#E2E8F0&quot;</span></div>
-<div class="line"><span class="lineno">   99</span>            };</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00108">108</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  108</span>                                       =&gt; Status <span class="keywordflow">switch</span> {</div>
+<div class="line"><span class="lineno">  109</span>                ReservationStatus.Expected =&gt; <span class="stringliteral">&quot;#BFDBFE&quot;</span>,</div>
+<div class="line"><span class="lineno">  110</span>                ReservationStatus.Late =&gt; <span class="stringliteral">&quot;#FDE68A&quot;</span>,</div>
+<div class="line"><span class="lineno">  111</span>                ReservationStatus.Arrived =&gt; <span class="stringliteral">&quot;#BBF7D0&quot;</span>,</div>
+<div class="line"><span class="lineno">  112</span>                ReservationStatus.Cancelled =&gt; <span class="stringliteral">&quot;#E2E8F0&quot;</span>,</div>
+<div class="line"><span class="lineno">  113</span>                ReservationStatus.NoShow =&gt; <span class="stringliteral">&quot;#FECACA&quot;</span>,</div>
+<div class="line"><span class="lineno">  114</span>                _ =&gt; <span class="stringliteral">&quot;#E2E8F0&quot;</span></div>
+<div class="line"><span class="lineno">  115</span>            };</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -563,16 +565,15 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00101">101</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  101</span>                                           =&gt; Status <span class="keywordflow">switch</span></div>
-<div class="line"><span class="lineno">  102</span>            {</div>
-<div class="line"><span class="lineno">  103</span>                ReservationStatus.Expected =&gt; <span class="stringliteral">&quot;#2563EB&quot;</span>,</div>
-<div class="line"><span class="lineno">  104</span>                ReservationStatus.Late =&gt; <span class="stringliteral">&quot;#B45309&quot;</span>,</div>
-<div class="line"><span class="lineno">  105</span>                ReservationStatus.Arrived =&gt; <span class="stringliteral">&quot;#15803D&quot;</span>,</div>
-<div class="line"><span class="lineno">  106</span>                ReservationStatus.Cancelled =&gt; <span class="stringliteral">&quot;#64748B&quot;</span>,</div>
-<div class="line"><span class="lineno">  107</span>                ReservationStatus.NoShow =&gt; <span class="stringliteral">&quot;#B91C1C&quot;</span>,</div>
-<div class="line"><span class="lineno">  108</span>                _ =&gt; <span class="stringliteral">&quot;#64748B&quot;</span></div>
-<div class="line"><span class="lineno">  109</span>            };</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00117">117</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  117</span>                                           =&gt; Status <span class="keywordflow">switch</span> {</div>
+<div class="line"><span class="lineno">  118</span>                ReservationStatus.Expected =&gt; <span class="stringliteral">&quot;#2563EB&quot;</span>,</div>
+<div class="line"><span class="lineno">  119</span>                ReservationStatus.Late =&gt; <span class="stringliteral">&quot;#B45309&quot;</span>,</div>
+<div class="line"><span class="lineno">  120</span>                ReservationStatus.Arrived =&gt; <span class="stringliteral">&quot;#15803D&quot;</span>,</div>
+<div class="line"><span class="lineno">  121</span>                ReservationStatus.Cancelled =&gt; <span class="stringliteral">&quot;#64748B&quot;</span>,</div>
+<div class="line"><span class="lineno">  122</span>                ReservationStatus.NoShow =&gt; <span class="stringliteral">&quot;#B91C1C&quot;</span>,</div>
+<div class="line"><span class="lineno">  123</span>                _ =&gt; <span class="stringliteral">&quot;#64748B&quot;</span></div>
+<div class="line"><span class="lineno">  124</span>            };</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -596,7 +597,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00070">70</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00089">89</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -620,8 +621,8 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00064">64</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   64</span>{ <span class="keyword">get</span>; init; } = <span class="keywordtype">string</span>.Empty;</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00083">83</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   83</span>{ <span class="keyword">get</span>; init; } = <span class="keywordtype">string</span>.Empty;</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -645,8 +646,8 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00065">65</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   65</span>{ <span class="keyword">get</span>; init; }</div>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00084">84</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   84</span>{ <span class="keyword">get</span>; init; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -670,7 +671,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00059">59</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TodayView_8xaml_8cs_source.html#l00078">78</a> of file <a class="el" href="TodayView_8xaml_8cs_source.html">TodayView.xaml.cs</a>.</p>
 
 </div>
 </div>

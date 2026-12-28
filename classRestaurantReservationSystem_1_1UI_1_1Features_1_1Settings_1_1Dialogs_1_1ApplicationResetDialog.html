@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1UI_1_1Features_1_1
   <div class="headertitle"><div class="title">RestaurantReservationSystem.UI.Features.Settings.Dialogs.ApplicationResetDialog Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Prompts the user to confirm or cancel the request to clear stored application data.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.UI.Features.Settings.Dialogs.ApplicationResetDialog:</div>
 <div class="dyncontent">
@@ -124,8 +127,9 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:ad5160ececaf21094dc7b95b2b1cf4dff" id="r_ad5160ececaf21094dc7b95b2b1cf4dff"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad5160ececaf21094dc7b95b2b1cf4dff">Reset_Click</a> (object sender, RoutedEventArgs e)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00005">5</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
+<div class="textblock"><p>Prompts the user to confirm or cancel the request to clear stored application data. </p>
+
+<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00009">9</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a9395a25c56278641578379ebc1554f36" name="a9395a25c56278641578379ebc1554f36"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9395a25c56278641578379ebc1554f36">&#9670;&#160;</a></span>ApplicationResetDialog()</h2>
@@ -150,10 +154,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00013">13</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   13</span>                                        {</div>
-<div class="line"><span class="lineno">   14</span>            InitializeComponent();</div>
-<div class="line"><span class="lineno">   15</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00017">17</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   17</span>                                        {</div>
+<div class="line"><span class="lineno">   18</span>            InitializeComponent();</div>
+<div class="line"><span class="lineno">   19</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -185,10 +189,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00019">19</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   19</span>                                                                    {</div>
-<div class="line"><span class="lineno">   20</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">   21</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00023">23</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   23</span>                                                                    {</div>
+<div class="line"><span class="lineno">   24</span>            CancelRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">   25</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -219,10 +223,10 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00023">23</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   23</span>                                                                   {</div>
-<div class="line"><span class="lineno">   24</span>            ResetRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
-<div class="line"><span class="lineno">   25</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00027">27</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   27</span>                                                                   {</div>
+<div class="line"><span class="lineno">   28</span>            ResetRequested?.Invoke(<span class="keyword">this</span>, EventArgs.Empty);</div>
+<div class="line"><span class="lineno">   29</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -239,7 +243,7 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00008">8</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00012">12</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
 
 </div>
 </div>
@@ -255,7 +259,7 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00009">9</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html#l00013">13</a> of file <a class="el" href="ApplicationResetDialog_8xaml_8cs_source.html">ApplicationResetDialog.xaml.cs</a>.</p>
 
 </div>
 </div>

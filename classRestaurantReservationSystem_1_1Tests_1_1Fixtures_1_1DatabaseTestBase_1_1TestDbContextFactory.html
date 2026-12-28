@@ -102,6 +102,9 @@ $(function(){initNavTree('classRestaurantReservationSystem_1_1Tests_1_1Fixtures_
   <div class="headertitle"><div class="title">RestaurantReservationSystem.Tests.Fixtures.DatabaseTestBase.TestDbContextFactory Class Reference<span class="mlabels"><span class="mlabel sealed">sealed</span></span></div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Creates separate <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html" title="Manages Entity Framework Core persistence for reservations, tables, and application configuration.">AppDbContext</a> instances that share the fixture's open SQLite connection.  
+ <a href="#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for RestaurantReservationSystem.Tests.Fixtures.DatabaseTestBase.TestDbContextFactory:</div>
 <div class="dyncontent">
@@ -112,15 +115,18 @@ Inheritance diagram for RestaurantReservationSystem.Tests.Fixtures.DatabaseTestB
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a8b74573c5d562addc4fb59ea403dcbdc" id="r_a8b74573c5d562addc4fb59ea403dcbdc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8b74573c5d562addc4fb59ea403dcbdc">TestDbContextFactory</a> (DbContextOptions&lt; <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html">AppDbContext</a> &gt; options)</td></tr>
+<tr class="memdesc:a8b74573c5d562addc4fb59ea403dcbdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores the context options for reuse across the fixture's contexts.  <br /></td></tr>
 <tr class="memitem:a3fe6589cf8c7e92e7f17b03a96cb9c05" id="r_a3fe6589cf8c7e92e7f17b03a96cb9c05"><td class="memItemLeft"><a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html">AppDbContext</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3fe6589cf8c7e92e7f17b03a96cb9c05">CreateDbContext</a> ()</td></tr>
+<tr class="memdesc:a3fe6589cf8c7e92e7f17b03a96cb9c05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a new context using the options for the shared in-memory database.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a271f06031cefa576566410da2cd497cf" id="r_a271f06031cefa576566410da2cd497cf"><td class="memItemLeft">readonly DbContextOptions&lt; <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html">AppDbContext</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a271f06031cefa576566410da2cd497cf">_options</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00039">39</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<div class="textblock"><p>Creates separate <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html" title="Manages Entity Framework Core persistence for reservations, tables, and application configuration.">AppDbContext</a> instances that share the fixture's open SQLite connection. </p>
+
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00058">58</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a8b74573c5d562addc4fb59ea403dcbdc" name="a8b74573c5d562addc4fb59ea403dcbdc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8b74573c5d562addc4fb59ea403dcbdc">&#9670;&#160;</a></span>TestDbContextFactory()</h2>
@@ -145,10 +151,18 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00043">43</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   43</span>                                                                                {</div>
-<div class="line"><span class="lineno">   44</span>                _options = options;</div>
-<div class="line"><span class="lineno">   45</span>            }</div>
+<p>Stores the context options for reuse across the fixture's contexts. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">options</td><td>The options configured with the fixture's open SQLite connection.</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00066">66</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   66</span>                                                                                {</div>
+<div class="line"><span class="lineno">   67</span>                _options = options;</div>
+<div class="line"><span class="lineno">   68</span>            }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -176,10 +190,13 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00047">47</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   47</span>                                                  {</div>
-<div class="line"><span class="lineno">   48</span>                <span class="keywordflow">return</span> <span class="keyword">new</span> AppDbContext(_options);</div>
-<div class="line"><span class="lineno">   49</span>            }</div>
+<p>Creates a new context using the options for the shared in-memory database. </p>
+<dl class="section return"><dt>Returns</dt><dd>A new <a class="el" href="classRestaurantReservationSystem_1_1Infrastructure_1_1Persistence_1_1AppDbContext.html" title="Manages Entity Framework Core persistence for reservations, tables, and application configuration.">AppDbContext</a> that the caller is responsible for disposing.</dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00074">74</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   74</span>                                                  {</div>
+<div class="line"><span class="lineno">   75</span>                <span class="keywordflow">return</span> <span class="keyword">new</span> AppDbContext(_options);</div>
+<div class="line"><span class="lineno">   76</span>            }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -204,7 +221,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00041">41</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DatabaseTestBase_8cs_source.html#l00060">60</a> of file <a class="el" href="DatabaseTestBase_8cs_source.html">DatabaseTestBase.cs</a>.</p>
 
 </div>
 </div>
