@@ -14,8 +14,8 @@ The Tests project uses xUnit to verify application services against an in-memory
 
 The suite contains 17 tests:
 
-- **ConfigurationServiceTests (6)** — configuration creation, retrieval, and validation.
-- **ReservationServiceTests (10)** — creation, conflicts, filtering, updates, deletion, status changes, and past reservation removal.
-- **ApplicationResetServiceTests (1)** — removal of application data and subsequent reconfiguration.
+- **ConfigurationServiceTests (6)** - configuration creation, retrieval, and validation.
+- **ReservationServiceTests (10)** - creation, conflicts, filtering, updates, deletion, status changes, and past reservation removal.
+- **ApplicationResetServiceTests (1)** - removal of application data and subsequent reconfiguration.
 
 There are currently no dedicated table-service or automated WPF UI tests. The suite does not cover every business-rule combination.

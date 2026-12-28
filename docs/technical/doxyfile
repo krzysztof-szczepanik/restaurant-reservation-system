@@ -1026,7 +1026,7 @@ WARN_LOGFILE           =
 # spaces. See also FILE_PATTERNS and EXTENSION_MAPPING
 # Note: If this tag is empty the current directory is searched.
 
-INPUT                  = ../../src ../../tests pages
+INPUT = ../../src ../../tests pages/en
 
 # This tag can be used to specify the character encoding of the source files
 # that Doxygen parses. Internally Doxygen uses the UTF-8 encoding. Doxygen uses
@@ -1131,7 +1131,7 @@ EXAMPLE_RECURSIVE      = NO
 # that contain images that are to be included in the documentation (see the
 # \image command).
 
-IMAGE_PATH             = assets
+IMAGE_PATH = assets/en
 
 # The INPUT_FILTER tag can be used to specify a program that Doxygen should
 # invoke to filter for each input file. Doxygen will invoke the filter program
@@ -1192,7 +1192,7 @@ FILTER_SOURCE_PATTERNS =
 # (index.html). This can be useful if you have a project on for instance GitHub
 # and want to reuse the introduction page also for the Doxygen output.
 
-USE_MDFILE_AS_MAINPAGE = pages/mainpage.md
+USE_MDFILE_AS_MAINPAGE = pages/en/mainpage.md
 
 # If the IMPLICIT_DIR_DOCS tag is set to YES, any README.md file found in sub-
 # directories of the project's root, is used as the documentation for that sub-
@@ -1458,7 +1458,8 @@ HTML_EXTRA_FILES       = doxygen-awesome/js/doxygen-awesome-darkmode-toggle.js \
                          doxygen-awesome/js/doxygen-awesome-fragment-copy-button.js \
                          doxygen-awesome/js/doxygen-awesome-interactive-toc.js \
                          doxygen-awesome/js/doxygen-awesome-paragraph-link.js \
-                         doxygen-awesome/js/doxygen-awesome-tabs.js
+                         doxygen-awesome/js/doxygen-awesome-tabs.js \
+                         doxygen-awesome/js/language-switcher.js
 
 # The HTML_COLORSTYLE tag can be used to specify if the generated HTML output
 # should be rendered with a dark or light theme.
