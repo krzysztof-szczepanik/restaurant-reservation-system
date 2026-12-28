@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="432" viewBox="0 0 960 432" role="img" aria-labelledby="title description">
+<title id="title">Reservation status transitions</title>
+<desc id="description">Expected, Late, and Arrived can transition among themselves or to Cancelled or NoShow. Locked statuses can transition to each other. Unlock and successful update returns to Expected.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#46576D"/></marker>
+  <marker id="greenarrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#047857"/></marker>
+</defs>
+<rect x="1" y="1" width="958" height="430" rx="14" fill="#F8FAFC" stroke="#B8C6D7"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#152338">
+<text x="28" y="38" font-size="22" font-weight="700" fill="#152338" text-anchor="start">Reservation state transitions</text>
+<rect x="25" y="81" width="390" height="243" rx="13" fill="#EAF2FF" stroke="#85A9E8" stroke-width="1.5"/>
+<rect x="545" y="81" width="390" height="243" rx="13" fill="#FFF5E7" stroke="#D3AB74" stroke-width="1.5"/>
+<text x="220" y="112" font-size="20" font-weight="700" fill="#1D4ED8" text-anchor="middle">Active states</text>
+<text x="740" y="112" font-size="20" font-weight="700" fill="#92400E" text-anchor="middle">Locked states</text>
+<rect x="91" y="130" width="258" height="37" rx="7" fill="#FFFFFF" stroke="#B3C9EF" stroke-width="1.5"/>
+<text x="220" y="154" font-size="17" font-weight="600" fill="#152338" text-anchor="middle">Expected</text>
+<rect x="91" y="178" width="258" height="37" rx="7" fill="#FFFFFF" stroke="#B3C9EF" stroke-width="1.5"/>
+<text x="220" y="202" font-size="17" font-weight="600" fill="#152338" text-anchor="middle">Late</text>
+<rect x="91" y="226" width="258" height="37" rx="7" fill="#FFFFFF" stroke="#B3C9EF" stroke-width="1.5"/>
+<text x="220" y="250" font-size="17" font-weight="600" fill="#152338" text-anchor="middle">Arrived</text>
+<rect x="611" y="154" width="258" height="37" rx="7" fill="#FFFFFF" stroke="#E7C99D" stroke-width="1.5"/>
+<text x="740" y="178" font-size="17" font-weight="600" fill="#152338" text-anchor="middle">Cancelled</text>
+<rect x="611" y="202" width="258" height="37" rx="7" fill="#FFFFFF" stroke="#E7C99D" stroke-width="1.5"/>
+<text x="740" y="226" font-size="17" font-weight="600" fill="#152338" text-anchor="middle">NoShow</text>
+<text x="220" y="300" font-size="14" font-weight="500" fill="#46576D" text-anchor="middle">Any active state can change to any active state.</text>
+<text x="740" y="300" font-size="14" font-weight="500" fill="#46576D" text-anchor="middle">Either locked state can change to the other.</text>
+<path d="M415 185 H537" stroke="#46576D" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="480" y="165" font-size="13" font-weight="600" fill="#46576D" text-anchor="middle">Change status</text>
+<path d="M740 324 V367 H220 V331" stroke="#047857" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#greenarrow)"/>
+<text x="480" y="357" font-size="15" font-weight="700" fill="#047857" text-anchor="middle">Unlock and successfully save</text>
+<text x="480" y="400" font-size="15" font-weight="500" fill="#46576D" text-anchor="middle">UpdateAsync with unlock flag → Expected; validation and availability are checked.</text>
+</g></svg>
