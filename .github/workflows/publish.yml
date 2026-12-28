@@ -23,9 +23,13 @@ jobs:
           tar -xzf doxygen-1.16.1.linux.bin.tar.gz
           sudo cp doxygen-1.16.1/bin/doxygen /usr/local/bin/
 
-      - name: Build documentation
+      - name: Build English documentation
         working-directory: ./docs/technical
         run: doxygen doxyfile
+
+      - name: Build Polish documentation
+        working-directory: ./docs/technical
+        run: doxygen doxyfile-pl
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4

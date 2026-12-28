@@ -1,0 +1,13 @@
+@INCLUDE = doxyfile
+
+PROJECT_BRIEF = "Dokumentacja techniczna systemu zarządzania rezerwacjami restauracji"
+
+OUTPUT_LANGUAGE = Polish
+
+INPUT = ../../src ../../tests pages/pl
+
+IMAGE_PATH = assets/pl
+
+USE_MDFILE_AS_MAINPAGE = pages/pl/mainpage.md
+
+HTML_OUTPUT = html/pl
