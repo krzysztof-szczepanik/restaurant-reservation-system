@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="546" viewBox="0 0 1000 546" role="img" aria-labelledby="title description">
+<title id="title">Relational data model</title>
+<desc id="description">Reservations and Tables both have a one-to-many relationship with ReservationTables. InitialConfigurations is independent. See database schema for all columns.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#46576D"/></marker>
+  <marker id="greenarrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#047857"/></marker>
+</defs>
+<rect x="1" y="1" width="998" height="544" rx="14" fill="#F8FAFC" stroke="#B8C6D7"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#152338">
+<text x="26" y="35" font-size="21" font-weight="700" fill="#152338" text-anchor="start">Reservation and table relationships</text>
+<rect x="25" y="65" width="278" height="247" rx="10" fill="#FFFFFF" stroke="#B8C6D7" stroke-width="1.5"/>
+<path d="M35 65 H293 Q303 65 303 75 V108 H25 V75 Q25 65 35 65Z" fill="#DBEAFE"/>
+<text x="40" y="93" font-size="18" font-weight="700" fill="#152338" text-anchor="start">Reservations</text>
+<line x1="25" y1="108" x2="303" y2="108" stroke="#B8C6D7" stroke-width="1.5"/>
+<text x="38" y="130" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="start">PK</text>
+<text x="87" y="130" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Id</text>
+<text x="40" y="157" font-size="15" font-weight="400" fill="#152338" text-anchor="start">CreatedAt</text>
+<text x="40" y="184" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Date, Time</text>
+<text x="40" y="211" font-size="15" font-weight="400" fill="#152338" text-anchor="start">FirstName, LastName</text>
+<text x="40" y="238" font-size="15" font-weight="400" fill="#152338" text-anchor="start">PhoneNumber</text>
+<text x="40" y="265" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Guests, Note</text>
+<text x="40" y="292" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Status</text>
+<rect x="377" y="112" width="246" height="112" rx="10" fill="#FFFFFF" stroke="#B8C6D7" stroke-width="1.5"/>
+<path d="M387 112 H613 Q623 112 623 122 V155 H377 V122 Q377 112 387 112Z" fill="#D1FAE5"/>
+<text x="392" y="140" font-size="18" font-weight="700" fill="#152338" text-anchor="start">ReservationTables</text>
+<line x1="377" y1="155" x2="623" y2="155" stroke="#B8C6D7" stroke-width="1.5"/>
+<text x="390" y="177" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="start">PK/FK</text>
+<text x="439" y="177" font-size="15" font-weight="400" fill="#152338" text-anchor="start">ReservationsId</text>
+<text x="390" y="204" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="start">PK/FK</text>
+<text x="439" y="204" font-size="15" font-weight="400" fill="#152338" text-anchor="start">TablesId</text>
+<rect x="697" y="65" width="278" height="193" rx="10" fill="#FFFFFF" stroke="#B8C6D7" stroke-width="1.5"/>
+<path d="M707 65 H965 Q975 65 975 75 V108 H697 V75 Q697 65 707 65Z" fill="#DBEAFE"/>
+<text x="712" y="93" font-size="18" font-weight="700" fill="#152338" text-anchor="start">Tables</text>
+<line x1="697" y1="108" x2="975" y2="108" stroke="#B8C6D7" stroke-width="1.5"/>
+<text x="710" y="130" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="start">PK</text>
+<text x="759" y="130" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Id</text>
+<text x="712" y="157" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Number</text>
+<text x="712" y="184" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Label</text>
+<text x="712" y="211" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Zone</text>
+<text x="712" y="238" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Seats</text>
+<line x1="303" y1="166" x2="377" y2="166" stroke="#46576D" stroke-width="2"/>
+<text x="314" y="155" font-size="15" font-weight="700" fill="#152338" text-anchor="start">1</text>
+<text x="365" y="155" font-size="15" font-weight="700" fill="#46576D" text-anchor="end">0..*</text>
+<line x1="623" y1="166" x2="697" y2="166" stroke="#46576D" stroke-width="2"/>
+<text x="633" y="155" font-size="15" font-weight="700" fill="#152338" text-anchor="start">0..*</text>
+<text x="686" y="155" font-size="15" font-weight="700" fill="#46576D" text-anchor="end">1</text>
+<text x="500" y="251" font-size="15" font-weight="600" fill="#46576D" text-anchor="middle">Composite key + two foreign keys</text>
+<text x="500" y="273" font-size="14" font-weight="400" fill="#46576D" text-anchor="middle">Cascade deletes association rows</text>
+<rect x="25" y="340" width="500" height="166" rx="10" fill="#FFFFFF" stroke="#B8C6D7" stroke-width="1.5"/>
+<path d="M35 340 H515 Q525 340 525 350 V383 H25 V350 Q25 340 35 340Z" fill="#E0E7FF"/>
+<text x="40" y="368" font-size="18" font-weight="700" fill="#152338" text-anchor="start">InitialConfigurations</text>
+<line x1="25" y1="383" x2="525" y2="383" stroke="#B8C6D7" stroke-width="1.5"/>
+<text x="38" y="405" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="start">PK</text>
+<text x="87" y="405" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Id (fixed to 1 by the service)</text>
+<text x="40" y="432" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Customer visibility and required flags</text>
+<text x="40" y="459" font-size="15" font-weight="400" fill="#152338" text-anchor="start">Table visibility and required flags</text>
+<text x="40" y="486" font-size="15" font-weight="400" fill="#152338" text-anchor="start">TableIdentifierOrder</text>
+<text x="554" y="382" font-size="18" font-weight="700" fill="#152338" text-anchor="start">Independent configuration</text>
+<text x="554" y="410" font-size="15" font-weight="400" fill="#46576D" text-anchor="start">No foreign-key relationships to the booking data.</text>
+<text x="554" y="436" font-size="15" font-weight="400" fill="#46576D" text-anchor="start">Field settings are applied by the services and UI.</text>
+</g></svg>

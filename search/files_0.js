@@ -9,5 +9,6 @@ var searchData=
   ['applicationresetdialog_2examl_2ecs_6',['ApplicationResetDialog.xaml.cs',['../ApplicationResetDialog_8xaml_8cs.html',1,'']]],
   ['applicationresetservice_2ecs_7',['ApplicationResetService.cs',['../ApplicationResetService_8cs.html',1,'']]],
   ['applicationresetservicetests_2ecs_8',['ApplicationResetServiceTests.cs',['../ApplicationResetServiceTests_8cs.html',1,'']]],
-  ['assemblyinfo_2ecs_9',['AssemblyInfo.cs',['../AssemblyInfo_8cs.html',1,'']]]
+  ['architecture_2emd_9',['architecture.md',['../architecture_8md.html',1,'']]],
+  ['assemblyinfo_2ecs_10',['AssemblyInfo.cs',['../AssemblyInfo_8cs.html',1,'']]]
 ];

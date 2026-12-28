@@ -1,7 +1,9 @@
 var searchData=
 [
-  ['selecttablesdialog_2examl_2ecs_0',['SelectTablesDialog.xaml.cs',['../SelectTablesDialog_8xaml_8cs.html',1,'']]],
-  ['selectzonesdialog_2examl_2ecs_1',['SelectZonesDialog.xaml.cs',['../SelectZonesDialog_8xaml_8cs.html',1,'']]],
-  ['settingsview_2examl_2ecs_2',['SettingsView.xaml.cs',['../SettingsView_8xaml_8cs.html',1,'']]],
-  ['sidebar_2examl_2ecs_3',['Sidebar.xaml.cs',['../Sidebar_8xaml_8cs.html',1,'']]]
+  ['reservation_2ecs_0',['Reservation.cs',['../Reservation_8cs.html',1,'']]],
+  ['reservationfiltercriteria_2ecs_1',['ReservationFilterCriteria.cs',['../ReservationFilterCriteria_8cs.html',1,'']]],
+  ['reservationservice_2ecs_2',['ReservationService.cs',['../ReservationService_8cs.html',1,'']]],
+  ['reservationservicetests_2ecs_3',['ReservationServiceTests.cs',['../ReservationServiceTests_8cs.html',1,'']]],
+  ['reservationstatus_2ecs_4',['ReservationStatus.cs',['../ReservationStatus_8cs.html',1,'']]],
+  ['reservationsview_2examl_2ecs_5',['ReservationsView.xaml.cs',['../ReservationsView_8xaml_8cs.html',1,'']]]
 ];

@@ -25,6 +25,36 @@
 var NAVTREE =
 [
   [ "Restaurant Reservation System", "index.html", [
+    [ "Technology stack", "index.html#autotoc_md16", null ],
+    [ "Documentation", "index.html#autotoc_md17", null ],
+    [ "Architecture", "architecture.html", [
+      [ "Project structure", "architecture.html#autotoc_md0", null ],
+      [ "Application flow", "architecture.html#autotoc_md1", null ]
+    ] ],
+    [ "Data Models", "data_models.html", [
+      [ "Entities", "data_models.html#autotoc_md9", null ],
+      [ "Relationships", "data_models.html#autotoc_md10", null ],
+      [ "Enumerations and query models", "data_models.html#autotoc_md11", null ]
+    ] ],
+    [ "Business Logic", "business_logic.html", [
+      [ "Initial configuration", "business_logic.html#autotoc_md2", null ],
+      [ "Tables", "business_logic.html#autotoc_md3", null ],
+      [ "Reservations", "business_logic.html#autotoc_md4", [
+        [ "Table availability", "business_logic.html#autotoc_md5", null ],
+        [ "Status transitions", "business_logic.html#autotoc_md6", null ]
+      ] ],
+      [ "Search and filtering", "business_logic.html#autotoc_md7", null ],
+      [ "Data removal", "business_logic.html#autotoc_md8", null ]
+    ] ],
+    [ "Database", "database.html", [
+      [ "Schema", "database.html#autotoc_md12", null ],
+      [ "Persistence", "database.html#autotoc_md13", null ],
+      [ "Database lifecycle", "database.html#autotoc_md14", null ]
+    ] ],
+    [ "Testing", "testing.html", [
+      [ "Test infrastructure", "testing.html#autotoc_md18", null ],
+      [ "Test scope", "testing.html#autotoc_md19", null ]
+    ] ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
@@ -57,11 +87,11 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "AddEditNoteDialog_8xaml_8cs.html",
-"classRestaurantReservationSystem_1_1Application_1_1Services_1_1TableService.html#a8350f588e0e0c1725b65b3d96fae98b4",
-"classRestaurantReservationSystem_1_1UI_1_1Features_1_1InitialSetup_1_1Dialogs_1_1ConfirmInitialSetupDialog.html",
-"classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1FilterReservationsDialog.html#afcc0f1d7e86e60f4c474fbfdfb4c1b91",
-"classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a9cfe60fae54e7de29535af69c4e53df3",
-"dir_0911f4419f50ec17b1bda1ce90bd7975.html"
+"classRestaurantReservationSystem_1_1Application_1_1Services_1_1ReservationService.html#af64da52a41c3a0983415ad9f18151b9d",
+"classRestaurantReservationSystem_1_1UI_1_1Controls_1_1Sidebar_1_1Sidebar.html#a5807deee9b86e62153fc162d97e028e0",
+"classRestaurantReservationSystem_1_1UI_1_1Features_1_1Reservations_1_1Dialogs_1_1FilterReservationsDialog.html#ac738272512487531af216eb9a83059fe",
+"classRestaurantReservationSystem_1_1UI_1_1Features_1_1Tables_1_1Dialogs_1_1AddEditTableDialog.html#a80dbe4f08e7a54ee27e29e301799700b",
+"classRestaurantReservationSystem_1_1UI_1_1MainWindow.html#ad0801ed72413ec8b9b7a71bbaf5d880a"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

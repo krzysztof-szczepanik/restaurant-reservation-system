@@ -1,8 +1,7 @@
 var searchData=
 [
-  ['table_2ecs_0',['Table.cs',['../Table_8cs.html',1,'']]],
-  ['tableidentifierorder_2ecs_1',['TableIdentifierOrder.cs',['../TableIdentifierOrder_8cs.html',1,'']]],
-  ['tableservice_2ecs_2',['TableService.cs',['../TableService_8cs.html',1,'']]],
-  ['tablesview_2examl_2ecs_3',['TablesView.xaml.cs',['../TablesView_8xaml_8cs.html',1,'']]],
-  ['todayview_2examl_2ecs_4',['TodayView.xaml.cs',['../TodayView_8xaml_8cs.html',1,'']]]
+  ['selecttablesdialog_2examl_2ecs_0',['SelectTablesDialog.xaml.cs',['../SelectTablesDialog_8xaml_8cs.html',1,'']]],
+  ['selectzonesdialog_2examl_2ecs_1',['SelectZonesDialog.xaml.cs',['../SelectZonesDialog_8xaml_8cs.html',1,'']]],
+  ['settingsview_2examl_2ecs_2',['SettingsView.xaml.cs',['../SettingsView_8xaml_8cs.html',1,'']]],
+  ['sidebar_2examl_2ecs_3',['Sidebar.xaml.cs',['../Sidebar_8xaml_8cs.html',1,'']]]
 ];

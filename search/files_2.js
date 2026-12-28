@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['databasetestbase_2ecs_0',['DatabaseTestBase.cs',['../DatabaseTestBase_8cs.html',1,'']]],
-  ['datatable_2examl_2ecs_1',['DataTable.xaml.cs',['../DataTable_8xaml_8cs.html',1,'']]],
-  ['deletereservationdialog_2examl_2ecs_2',['DeleteReservationDialog.xaml.cs',['../DeleteReservationDialog_8xaml_8cs.html',1,'']]],
-  ['deletetabledialog_2examl_2ecs_3',['DeleteTableDialog.xaml.cs',['../DeleteTableDialog_8xaml_8cs.html',1,'']]],
-  ['dialog_2ecs_4',['Dialog.cs',['../Dialog_8cs.html',1,'']]],
-  ['dialoghost_2examl_2ecs_5',['DialogHost.xaml.cs',['../DialogHost_8xaml_8cs.html',1,'']]]
+  ['cannotdeletetabledialog_2examl_2ecs_0',['CannotDeleteTableDialog.xaml.cs',['../CannotDeleteTableDialog_8xaml_8cs.html',1,'']]],
+  ['changestatusdialog_2examl_2ecs_1',['ChangeStatusDialog.xaml.cs',['../ChangeStatusDialog_8xaml_8cs.html',1,'']]],
+  ['configurationservice_2ecs_2',['ConfigurationService.cs',['../ConfigurationService_8cs.html',1,'']]],
+  ['configurationservicetests_2ecs_3',['ConfigurationServiceTests.cs',['../ConfigurationServiceTests_8cs.html',1,'']]],
+  ['confirminitialsetupdialog_2examl_2ecs_4',['ConfirmInitialSetupDialog.xaml.cs',['../ConfirmInitialSetupDialog_8xaml_8cs.html',1,'']]],
+  ['connectionstringprovider_2ecs_5',['ConnectionStringProvider.cs',['../ConnectionStringProvider_8cs.html',1,'']]]
 ];
