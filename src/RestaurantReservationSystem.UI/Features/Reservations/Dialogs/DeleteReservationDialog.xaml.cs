@@ -1,8 +1,11 @@
-using System;
 using System.Windows;
 using System.Windows.Controls;
 
 namespace RestaurantReservationSystem.UI.Features.Reservations.Dialogs {
+
+    /// <summary>
+    /// Prompts the user to confirm or cancel deletion of the selected reservation.
+    /// </summary>
     public partial class DeleteReservationsDialog : UserControl {
 
         // EVENTS:

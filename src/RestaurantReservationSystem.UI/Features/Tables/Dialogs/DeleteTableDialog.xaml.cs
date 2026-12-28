@@ -2,6 +2,10 @@
 using System.Windows.Controls;
 
 namespace RestaurantReservationSystem.UI.Features.Tables.Dialogs {
+
+    /// <summary>
+    /// Prompts the user to confirm or cancel deletion of the selected table.
+    /// </summary>
     public partial class DeleteTablesDialog : UserControl {
 
         // EVENTS:

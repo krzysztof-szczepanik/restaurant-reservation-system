@@ -2,6 +2,10 @@ using System.Windows;
 using System.Windows.Controls;
 
 namespace RestaurantReservationSystem.UI.Features.Reservations.Dialogs {
+
+    /// <summary>
+    /// Prompts for permission to edit a cancelled or no-show reservation before the caller opens the editor.
+    /// </summary>
     public partial class UnlockReservationDialog : UserControl {
 
         // EVENTS:

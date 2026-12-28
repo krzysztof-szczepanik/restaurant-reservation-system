@@ -6,6 +6,10 @@ using RestaurantReservationSystem.Infrastructure.Persistence;
 using System.Text.RegularExpressions;
 
 namespace RestaurantReservationSystem.Application.Services {
+
+    /// <summary>
+    /// Manages stored restaurant tables and enforces configuration-dependent validation and deletion rules.
+    /// </summary>
     public class TableService : ITableService {
 
         // FIELDS:
@@ -14,6 +18,12 @@ namespace RestaurantReservationSystem.Application.Services {
 
 
         // CONSTRUCTORS:
+
+        /// <summary>
+        /// Initializes the service with access to tables and their field configuration.
+        /// </summary>
+        /// <param name="contextFactory">The factory that creates database contexts for service operations.</param>
+        /// <param name="configurationService">The service that supplies the initial configuration.</param>
         public TableService(IDbContextFactory<AppDbContext> contextFactory, IConfigurationService configurationService) {
             _contextFactory = contextFactory;
             _configurationService = configurationService;
@@ -21,6 +31,8 @@ namespace RestaurantReservationSystem.Application.Services {
 
 
         // METHODS:
+
+        /// <inheritdoc/>
         public async Task<IReadOnlyList<Table>> GetAllAsync() {
             await using var context = await _contextFactory.CreateDbContextAsync();
 
@@ -29,6 +41,7 @@ namespace RestaurantReservationSystem.Application.Services {
                 .ToListAsync();
         }
 
+        /// <inheritdoc/>
         public async Task<Table?> GetByIdAsync(int tableId) {
             await using var context = await _contextFactory.CreateDbContextAsync();
 
@@ -37,6 +50,7 @@ namespace RestaurantReservationSystem.Application.Services {
                 .FirstOrDefaultAsync(t => t.Id == tableId);
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult<Table>> AddAsync(Table table) {
             ArgumentNullException.ThrowIfNull(table);
 
@@ -71,6 +85,7 @@ namespace RestaurantReservationSystem.Application.Services {
             return OperationResult<Table>.Success(table);
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult<Table>> UpdateAsync(Table table) {
             ArgumentNullException.ThrowIfNull(table);
 
@@ -110,6 +125,7 @@ namespace RestaurantReservationSystem.Application.Services {
             return OperationResult<Table>.Success(existingTable);
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult> DeleteAsync(int tableId) {
             await using var context = await _contextFactory.CreateDbContextAsync();
 
@@ -134,6 +150,16 @@ namespace RestaurantReservationSystem.Application.Services {
 
 
         // HELPER METHODS:
+
+        /// <summary>
+        /// Normalizes visible labels and zones in place.
+        /// </summary>
+        /// <param name="table">The table whose visible label and zone are to be normalized.</param>
+        /// <param name="config">The configuration that controls field visibility and validation.</param>
+        /// <remarks>
+        /// Trims labels and converts them to invariant uppercase. Trims zones and collapses whitespace runs to single spaces.
+        /// Blank labels and zones become <c>null</c>, as does the zone text <c>No zone</c> regardless of case.
+        /// </remarks>
         private void NormalizeTable(Table table, InitialConfiguration config) {
 
             // Label:
@@ -162,6 +188,16 @@ namespace RestaurantReservationSystem.Application.Services {
             }
         }
 
+        /// <summary>
+        /// Checks positive seating capacity, visible field requirements, and the formats of visible numbers and labels.
+        /// </summary>
+        /// <param name="table">The normalized table details to validate.</param>
+        /// <param name="config">The configuration that controls field visibility and validation.</param>
+        /// <returns>The table validation errors, or an empty list when all checks pass.</returns>
+        /// <remarks>
+        /// A supplied visible number must be positive, and a supplied visible label must consist of ASCII letters.
+        /// A visible zone is checked for presence when required.
+        /// </remarks>
         private List<ValidationError> ValidateTable(Table table, InitialConfiguration config) {
             var errors = new List<ValidationError>();
 
@@ -204,6 +240,16 @@ namespace RestaurantReservationSystem.Application.Services {
             return errors;
         }
 
+        /// <summary>
+        /// Checks whether another table shares the same combination of visible number, label, and zone.
+        /// </summary>
+        /// <param name="context">The database context used to read existing tables.</param>
+        /// <param name="table">The candidate table, whose own identifier is excluded from comparison.</param>
+        /// <param name="config">The configuration that controls field visibility and validation.</param>
+        /// <returns>A task containing <c>true</c> when no other table matches all visible identifier fields.</returns>
+        /// <remarks>
+        /// Label and zone comparisons ignore case. Hidden fields do not affect the comparison.
+        /// </remarks>
         private async Task<bool> IsTableUniqueAsync(AppDbContext context, Table table, InitialConfiguration config) {
             var otherTables = await context.Tables
                 .AsNoTracking()

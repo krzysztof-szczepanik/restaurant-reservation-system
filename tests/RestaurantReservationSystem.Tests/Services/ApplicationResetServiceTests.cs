@@ -4,6 +4,10 @@ using RestaurantReservationSystem.Core.Models;
 using RestaurantReservationSystem.Tests.Fixtures;
 
 namespace RestaurantReservationSystem.Tests.Services {
+
+    /// <summary>
+    /// Verifies that resetting the application removes stored reservations, tables, and configuration and allows setup to run again.
+    /// </summary>
     public class ApplicationResetServiceTests : DatabaseTestBase {
 
         // FIELDS:
@@ -17,6 +21,7 @@ namespace RestaurantReservationSystem.Tests.Services {
 
 
         // METHODS:
+
         [Fact]
         public async Task ResetAsync_WhenCalled_RemovesAllDataAndAllowsReconfiguration() {
             var table = new Table { Seats = 4, Number = 1 };

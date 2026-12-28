@@ -1,6 +1,11 @@
 ﻿using RestaurantReservationSystem.Core.Enums;
 
 namespace RestaurantReservationSystem.Core.Models {
+
+    /// <summary>
+    /// Stores settings that control which reservation and table fields are visible or required,
+    /// and how table identifiers are displayed.
+    /// </summary>
     public class InitialConfiguration {
 
         // PROPERTIES:

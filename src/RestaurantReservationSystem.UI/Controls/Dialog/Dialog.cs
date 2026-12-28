@@ -2,6 +2,10 @@
 using System.Windows.Controls;
 
 namespace RestaurantReservationSystem.UI.Controls {
+
+    /// <summary>
+    /// Provides a styled dialog shell with a header, a body, and separate left and right footer content areas.
+    /// </summary>
     public class Dialog : Control {
 
         // PROPERTIES:

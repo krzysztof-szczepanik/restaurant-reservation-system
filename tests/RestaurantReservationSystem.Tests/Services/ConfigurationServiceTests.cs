@@ -5,6 +5,10 @@ using RestaurantReservationSystem.Core.Models;
 using RestaurantReservationSystem.Tests.Fixtures;
 
 namespace RestaurantReservationSystem.Tests.Services {
+
+    /// <summary>
+    /// Covers saving and retrieving the initial configuration, including duplicate setup, invalid field settings, and missing configuration.
+    /// </summary>
     public class ConfigurationServiceTests : DatabaseTestBase {
 
         // FIELDS:

@@ -8,6 +8,10 @@ using RestaurantReservationSystem.Infrastructure.Persistence;
 using System.Text.RegularExpressions;
 
 namespace RestaurantReservationSystem.Application.Services {
+
+    /// <summary>
+    /// Manages reservation queries, validation, table assignment, and status changes.
+    /// </summary>
     public class ReservationService : IReservationService {
 
         // FIELDS:
@@ -16,6 +20,11 @@ namespace RestaurantReservationSystem.Application.Services {
 
 
         // CONSTRUCTORS:
+        /// <summary>
+        /// Initializes the service with access to reservations and their field configuration.
+        /// </summary>
+        /// <param name="contextFactory">The factory that creates database contexts for service operations.</param>
+        /// <param name="configurationService">The service that supplies the initial configuration.</param>
         public ReservationService(IDbContextFactory<AppDbContext> contextFactory, IConfigurationService configurationService) {
             _contextFactory = contextFactory;
             _configurationService = configurationService;
@@ -23,6 +32,7 @@ namespace RestaurantReservationSystem.Application.Services {
 
 
         // METHODS:
+        /// <inheritdoc/>
         public async Task<Reservation?> GetByIdAsync(int reservationId) {
             await using var context = await _contextFactory.CreateDbContextAsync();
 
@@ -32,6 +42,7 @@ namespace RestaurantReservationSystem.Application.Services {
                 .FirstOrDefaultAsync(r => r.Id == reservationId);
         }
 
+        /// <inheritdoc/>
         public async Task<IReadOnlyList<Reservation>> GetTodayAsync() {
             var today = DateOnly.FromDateTime(DateTime.Now);
             var config = await _configurationService.GetAsync();
@@ -47,6 +58,7 @@ namespace RestaurantReservationSystem.Application.Services {
             return SortReservations(reservations, config, true);
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult> ValidateFiltersAsync(ReservationFilterCriteria criteria) {
             ArgumentNullException.ThrowIfNull(criteria);
 
@@ -71,6 +83,7 @@ namespace RestaurantReservationSystem.Application.Services {
             return OperationResult.Success();
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult<IReadOnlyList<Reservation>>> GetFilteredAsync(ReservationFilterCriteria criteria) {
             ArgumentNullException.ThrowIfNull(criteria);
 
@@ -195,6 +208,7 @@ namespace RestaurantReservationSystem.Application.Services {
             return OperationResult<IReadOnlyList<Reservation>>.Success(sorted);
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult<Reservation>> AddAsync(Reservation reservation) {
             ArgumentNullException.ThrowIfNull(reservation);
 
@@ -239,6 +253,7 @@ namespace RestaurantReservationSystem.Application.Services {
             return OperationResult<Reservation>.Success(reservation, warnings);
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult<Reservation>> UpdateAsync(Reservation reservation, bool unlockCancelledOrNoShow = false) {
             ArgumentNullException.ThrowIfNull(reservation);
 
@@ -305,6 +320,7 @@ namespace RestaurantReservationSystem.Application.Services {
             return OperationResult<Reservation>.Success(existingReservation, warnings);
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult> DeleteAsync(int reservationId) {
             await using var context = await _contextFactory.CreateDbContextAsync();
 
@@ -320,6 +336,7 @@ namespace RestaurantReservationSystem.Application.Services {
             return OperationResult.Success();
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult> ChangeStatusAsync(int reservationId, ReservationStatus status) {
             await using var context = await _contextFactory.CreateDbContextAsync();
 
@@ -349,6 +366,7 @@ namespace RestaurantReservationSystem.Application.Services {
             return OperationResult.Success();
         }
 
+        /// <inheritdoc/>
         public async Task RemovePastReservationsAsync() {
             await using var context = await _contextFactory.CreateDbContextAsync();
 
@@ -368,6 +386,16 @@ namespace RestaurantReservationSystem.Application.Services {
 
 
         // HELPER METHODS:
+
+        /// <summary>
+        /// Normalizes customer information and the note in place before validation.
+        /// </summary>
+        /// <param name="reservation">The reservation whose customer information and note are to be normalized.</param>
+        /// <param name="config">The configuration that controls field visibility and validation.</param>
+        /// <remarks>
+        /// Clears hidden customer fields on the supplied instance. Trims visible names and the note, converts blank values to <c>null</c>,
+        /// and removes literal spaces from a nonblank visible phone number.
+        /// </remarks>
         private void NormalizeReservation(Reservation reservation, InitialConfiguration config) {
             if (config.FirstNameVisible) {
                 reservation.FirstName = NormalizeText(reservation.FirstName);
@@ -394,6 +422,11 @@ namespace RestaurantReservationSystem.Application.Services {
             return string.IsNullOrWhiteSpace(value) ? null : value.Trim();
         }
 
+        /// <summary>
+        /// Trims a zone name and collapses its whitespace runs to single spaces.
+        /// </summary>
+        /// <param name="value">The zone name to normalize, which may be absent.</param>
+        /// <returns>The normalized zone, or <c>null</c> for blank input or the normalized text <c>No zone</c> regardless of case.</returns>
         private static string? NormalizeZone(string? value) {
             if (string.IsNullOrWhiteSpace(value)) {
                 return null;
@@ -404,6 +437,17 @@ namespace RestaurantReservationSystem.Application.Services {
             return zone.Equals("No zone", StringComparison.OrdinalIgnoreCase) ? null : zone;
         }
 
+        /// <summary>
+        /// Checks the scheduled time, guest count, requested tables, and visible customer fields.
+        /// </summary>
+        /// <param name="reservation">The normalized reservation details to validate.</param>
+        /// <param name="config">The configuration that controls field visibility and validation.</param>
+        /// <returns>The reservation validation errors, or an empty list when all checks pass.</returns>
+        /// <remarks>
+        /// Requires a time at or after the start of the current local minute, a positive guest count, and at least one requested table.
+        /// Validates required visible fields, Latin name characters, and the nine-ASCII-digit phone pattern. A last name may contain
+        /// single interior hyphens.
+        /// </remarks>
         private List<ValidationError> ValidateReservationData(Reservation reservation, InitialConfiguration config) {
             var errors = new List<ValidationError>();
 
@@ -466,6 +510,12 @@ namespace RestaurantReservationSystem.Application.Services {
             return errors;
         }
 
+        /// <summary>
+        /// Checks a nonempty name for letters from Basic Latin, Latin-1 Supplement, and Latin Extended-A and Extended-B.
+        /// </summary>
+        /// <param name="value">The name to validate.</param>
+        /// <param name="allowHyphens">Whether a single hyphen may separate consecutive name parts.</param>
+        /// <returns><c>True</c> when the name contains only accepted letters and any permitted interior hyphens.</returns>
         private static bool IsValidLatinName(string value, bool allowHyphens) {
             if (string.IsNullOrEmpty(value)) {
                 return false;
@@ -496,6 +546,15 @@ namespace RestaurantReservationSystem.Application.Services {
             return true;
         }
 
+        /// <summary>
+        /// Checks range ordering, positive guest counts, positive table identifiers, and optionally past dates.
+        /// </summary>
+        /// <param name="criteria">The filter values and selections to validate.</param>
+        /// <param name="validatePastDates">Whether to reject specified dates before the current local date.</param>
+        /// <returns>The filter validation errors, or an empty list when all checks pass.</returns>
+        /// <remarks>
+        /// Range bounds are optional. Both supplied bounds must be in ascending order or equal.
+        /// </remarks>
         private List<ValidationError> ValidateFilterCriteria(ReservationFilterCriteria criteria, bool validatePastDates) {
 
             var errors = new List<ValidationError>();
@@ -554,6 +613,15 @@ namespace RestaurantReservationSystem.Application.Services {
             return errors;
         }
 
+        /// <summary>
+        /// Checks selected table identifiers and visible zone selections against stored tables.
+        /// </summary>
+        /// <param name="criteria">The table and zone selections to validate.</param>
+        /// <param name="config">The configuration that controls field visibility and validation.</param>
+        /// <returns>A task containing any selection errors.</returns>
+        /// <remarks>
+        /// Deduplicates the selections, compares normalized zone names without regard to case, and rejects nonpositive table identifiers.
+        /// </remarks>
         private async Task<List<ValidationError>> ValidateFilterSelectionsAsync(ReservationFilterCriteria criteria, InitialConfiguration config) {
 
             var errors = new List<ValidationError>();
@@ -607,6 +675,15 @@ namespace RestaurantReservationSystem.Application.Services {
             return errors;
         }
 
+        /// <summary>
+        /// Resolves requested table identifiers to tracked entities for assignment.
+        /// </summary>
+        /// <param name="context">The database context that will track the assignment.</param>
+        /// <param name="reservation">The reservation carrying the requested table identifiers.</param>
+        /// <returns>A task containing the assigned tables and any errors.</returns>
+        /// <remarks>
+        /// An empty selection or any duplicate, nonpositive, or nonexistent identifier yields errors and an empty table list.
+        /// </remarks>
         private async Task<(List<Table> Tables, List<ValidationError> Errors)> GetAssignedTablesAsync(AppDbContext context, Reservation reservation) {
 
             var errors = new List<ValidationError>();
@@ -639,6 +716,19 @@ namespace RestaurantReservationSystem.Application.Services {
             return (tables, errors);
         }
 
+        /// <summary>
+        /// Finds requested tables already assigned to an Expected, Late, or Arrived reservation on the same date
+        /// at or before the requested time.
+        /// </summary>
+        /// <param name="context">The database context used to look up reservations.</param>
+        /// <param name="date">The requested reservation date.</param>
+        /// <param name="time">The requested start time.</param>
+        /// <param name="tables">The requested tables to check.</param>
+        /// <param name="excludedReservationId">The identifier of the reservation being edited, or <c>null</c> to omit no reservation.</param>
+        /// <returns>A task containing one validation error per conflicting table.</returns>
+        /// <remarks>
+        /// Cancelled and NoShow reservations do not block availability. Reservations that start later on the same date do not block it either.
+        /// </remarks>
         private async Task<List<ValidationError>> CheckTableAvailabilityAsync(AppDbContext context, DateOnly date, TimeOnly time, IReadOnlyList<Table> tables, int? excludedReservationId = null) {
 
             var errors = new List<ValidationError>();
@@ -665,6 +755,12 @@ namespace RestaurantReservationSystem.Application.Services {
             return errors;
         }
 
+        /// <summary>
+        /// Reports a nonblocking warning when the party exceeds the assigned tables' combined seating capacity.
+        /// </summary>
+        /// <param name="guests">The requested number of guests.</param>
+        /// <param name="tables">The assigned tables whose seats contribute to capacity.</param>
+        /// <returns>A list containing one warning when capacity is exceeded, or an empty list otherwise.</returns>
         private static List<ValidationError> GetCapacityWarnings(int guests, IReadOnlyList<Table> tables) {
 
             var warnings = new List<ValidationError>();
@@ -677,6 +773,17 @@ namespace RestaurantReservationSystem.Application.Services {
             return warnings;
         }
 
+        /// <summary>
+        /// Checks one search phrase against visible customer fields using case-insensitive prefix matching.
+        /// </summary>
+        /// <param name="reservation">The reservation to search.</param>
+        /// <param name="phrase">A single nonempty search phrase.</param>
+        /// <param name="config">The configuration that controls field visibility and validation.</param>
+        /// <returns><c>True</c> if the phrase matches at least one visible field or the two-part name rule.</returns>
+        /// <remarks>
+        /// Removes literal spaces from the phrase for phone matching. When both name fields are visible, two letter-only tokens
+        /// separated by spaces may match first and last name prefixes in that order.
+        /// </remarks>
         private static bool MatchesSearch(Reservation reservation, string phrase, InitialConfiguration config) {
 
             var comparison = StringComparison.OrdinalIgnoreCase;
@@ -713,6 +820,18 @@ namespace RestaurantReservationSystem.Application.Services {
             return false;
         }
 
+        /// <summary>
+        /// Orders reservations by date and time, optionally grouping them by status first.
+        /// </summary>
+        /// <param name="reservations">The reservations to sort.</param>
+        /// <param name="config">The configuration that controls name-based tie-breaking, or <c>null</c> to skip it.</param>
+        /// <param name="includeStatus">Whether to group by status before date and time and break their ties by individual status.</param>
+        /// <returns>The sorted reservations as a materialized list.</returns>
+        /// <remarks>
+        /// Status groups are Expected or Late, Arrived, Cancelled or NoShow, then unrecognized statuses. Within a group,
+        /// equal date and time use Expected, Late, Arrived, Cancelled, then NoShow order. Further ties use visible first and last names
+        /// with case ignored and nulls last, descending guest count, creation time, and finally identifier.
+        /// </remarks>
         private static IReadOnlyList<Reservation> SortReservations(IEnumerable<Reservation> reservations, InitialConfiguration? config, bool includeStatus) {
             IOrderedEnumerable<Reservation> ordered;
 

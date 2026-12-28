@@ -2,6 +2,10 @@ using System.Windows;
 using System.Windows.Controls;
 
 namespace RestaurantReservationSystem.UI.Features.Reservations.Dialogs {
+
+    /// <summary>
+    /// Lets the user enter or edit a reservation note and reports the save or cancel request to the caller.
+    /// </summary>
     public partial class AddEditNoteDialog : UserControl {
 
         // EVENTS:
@@ -16,6 +20,12 @@ namespace RestaurantReservationSystem.UI.Features.Reservations.Dialogs {
 
 
         // CONSTRUCTORS:
+
+        /// <summary>
+        /// Opens the note editor with the heading for the requested mode and the supplied text.
+        /// </summary>
+        /// <param name="isEditMode">Whether to use edit wording in the dialog heading.</param>
+        /// <param name="note">The existing note text, if available.</param>
         public AddEditNoteDialog(bool isEditMode = false, string? note = null) {
             InitializeComponent();
 
@@ -25,6 +35,11 @@ namespace RestaurantReservationSystem.UI.Features.Reservations.Dialogs {
 
 
         // METHODS:
+
+        /// <summary>
+        /// Sets the dialog heading to distinguish adding a note from editing one.
+        /// </summary>
+        /// <param name="isEditMode">Whether the dialog is editing an existing note.</param>
         public void SetMode(bool isEditMode) {
             IsEditMode = isEditMode;
 
@@ -33,6 +48,10 @@ namespace RestaurantReservationSystem.UI.Features.Reservations.Dialogs {
                 : "Add Note";
         }
 
+        /// <summary>
+        /// Replaces the editor text with the supplied note or clears it when the note is absent.
+        /// </summary>
+        /// <param name="note">The text to put in the note editor.</param>
         public void SetNote(string? note) {
             NoteBox.Text = note ?? string.Empty;
         }

@@ -1,6 +1,11 @@
 ﻿using RestaurantReservationSystem.Core.Enums;
 
 namespace RestaurantReservationSystem.Core.Models {
+
+    /// <summary>
+    /// Represents a scheduled restaurant booking with guest details, a <see cref="ReservationStatus"/>,
+    /// and any assigned <see cref="Table"/> entities.
+    /// </summary>
     public class Reservation {
 
         // PROPERTIES:

@@ -3,6 +3,10 @@ using System.Windows.Controls;
 using System.Windows.Media;
 
 namespace RestaurantReservationSystem.UI.Controls {
+
+    /// <summary>
+    /// Provides a data grid with a configurable empty-state message and clipping for rounded corners.
+    /// </summary>
     public partial class DataTable : DataGrid {
 
         // PROPERTIES:
@@ -27,6 +31,9 @@ namespace RestaurantReservationSystem.UI.Controls {
             UpdateClip();
         }
 
+        /// <summary>
+        /// Fits the rounded clip geometry to the grid's current rendered bounds after loading or resizing.
+        /// </summary>
         private void UpdateClip() {
             Clip = new RectangleGeometry(new Rect(0, 0, ActualWidth, ActualHeight), 6, 6);
         }

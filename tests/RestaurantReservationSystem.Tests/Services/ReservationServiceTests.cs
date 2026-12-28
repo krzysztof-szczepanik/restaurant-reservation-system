@@ -7,6 +7,11 @@ using RestaurantReservationSystem.Core.Models;
 using RestaurantReservationSystem.Tests.Fixtures;
 
 namespace RestaurantReservationSystem.Tests.Services {
+
+    /// <summary>
+    /// Covers reservation creation, updates, deletion, and date filtering, including table conflicts, past-date validation,
+    /// status transitions, locked reservations, and removal of past reservations.
+    /// </summary>
     public class ReservationServiceTests : DatabaseTestBase {
 
         // FIELDS:

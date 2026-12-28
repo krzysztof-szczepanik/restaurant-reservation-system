@@ -2,6 +2,10 @@
 using System.Windows.Controls;
 
 namespace RestaurantReservationSystem.UI.Features.Settings.Dialogs {
+
+    /// <summary>
+    /// Prompts the user to confirm or cancel the request to clear stored application data.
+    /// </summary>
     public partial class ApplicationResetDialog : UserControl {
 
         // EVENTS:
