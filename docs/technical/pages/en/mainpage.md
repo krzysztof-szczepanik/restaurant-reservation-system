@@ -25,4 +25,20 @@ Restaurant Reservation System is a Windows desktop application for managing rest
 
 The generated **Namespaces**, **Classes**, and **Files** indexes provide the detailed API reference.
 
+<br>
+
+## Project team
+
+<div align="center">
+
+| Team member | Project role |
+| --- | --- |
+| Krzysztof Szczepanik | Project Manager |
+| Wiktoria Kmiecik | Frontend |
+| Mateusz Hutny | Backend |
+
+</div>
+
+<br>
+
 [GitHub repository](https://github.com/krzysztof-szczepanik/restaurant-reservation-system)
