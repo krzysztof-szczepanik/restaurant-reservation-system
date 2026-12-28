@@ -27,6 +27,7 @@ var NAVTREE =
   [ "Restaurant Reservation System", "index.html", [
     [ "Zastosowane technologie", "index.html#autotoc_md16", null ],
     [ "Dokumentacja", "index.html#autotoc_md17", null ],
+    [ "Zespół projektowy", "index.html#autotoc_md18", null ],
     [ "Architektura", "architecture.html", [
       [ "Struktura projektów", "architecture.html#autotoc_md0", null ],
       [ "Przepływ działania aplikacji", "architecture.html#autotoc_md1", null ]
@@ -52,8 +53,8 @@ var NAVTREE =
       [ "Cykl życia bazy danych", "database.html#autotoc_md14", null ]
     ] ],
     [ "Testowanie", "testing.html", [
-      [ "Infrastruktura testowa", "testing.html#autotoc_md18", null ],
-      [ "Zakres testów", "testing.html#autotoc_md19", null ]
+      [ "Infrastruktura testowa", "testing.html#autotoc_md19", null ],
+      [ "Zakres testów", "testing.html#autotoc_md20", null ]
     ] ],
     [ "Przestrzenie nazw", "namespaces.html", [
       [ "Lista przestrzeni nazw", "namespaces.html", "namespaces_dup" ],

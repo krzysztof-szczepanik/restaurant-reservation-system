@@ -8,5 +8,6 @@ var searchData=
   ['phonenumber_5',['PhoneNumber',['../classRestaurantReservationSystem_1_1Core_1_1Models_1_1Reservation.html#ae1e40529f7d22eff8542116bc3d5146d',1,'RestaurantReservationSystem::Core::Models::Reservation']]],
   ['phonenumberrequired_6',['PhoneNumberRequired',['../classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html#aaedce522252001f269d3de6159f825ca',1,'RestaurantReservationSystem::Core::Models::InitialConfiguration']]],
   ['phonenumbervisible_7',['PhoneNumberVisible',['../classRestaurantReservationSystem_1_1Core_1_1Models_1_1InitialConfiguration.html#ae5f2a9ae8c69d62ec7cc979b026c5f21',1,'RestaurantReservationSystem::Core::Models::InitialConfiguration']]],
-  ['project_20structure_8',['Project structure',['../architecture.html#autotoc_md0',1,'']]]
+  ['project_20structure_8',['Project structure',['../architecture.html#autotoc_md0',1,'']]],
+  ['project_20team_9',['Project team',['../index.html#autotoc_md18',1,'']]]
 ];
