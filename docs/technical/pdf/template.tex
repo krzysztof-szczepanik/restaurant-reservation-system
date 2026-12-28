@@ -1,0 +1,52 @@
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+
+% Document colors
+\definecolor{PrimaryColor}{HTML}{20354A}
+\definecolor{AccentColor}{HTML}{B87333}
+
+% Section headings
+\titleformat{\section}
+    {\Large\bfseries\color{PrimaryColor}}
+    {\thesection}{1em}{}
+
+\titleformat{\subsection}
+    {\large\bfseries\color{AccentColor}}
+    {\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+    {\normalsize\bfseries\color{PrimaryColor}}
+    {\thesubsubsection}{1em}{}
+
+% Header and footer
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[L]{\small\color{PrimaryColor} Restaurant Reservation System}
+\fancyhead[R]{\small\color{PrimaryColor} Dokumentacja techniczna}
+
+\fancyfoot[C]{\small\thepage}
+
+\setlength{\headheight}{16pt}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Paragraph formatting
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+% Figure placement
+\floatplacement{figure}{H}
+
+% Table of contents
+\AtBeginDocument{
+    \renewcommand{\contentsname}{Spis treści}
+}
+
+% Start the document content on a new page.
+\AddToHook{cmd/tableofcontents/after}{\clearpage}
