@@ -6,6 +6,10 @@ using RestaurantReservationSystem.Core.Models;
 using RestaurantReservationSystem.Infrastructure.Persistence;
 
 namespace RestaurantReservationSystem.Application.Services {
+
+    /// <summary>
+    /// Reads and initializes the configuration that governs reservation and table fields.
+    /// </summary>
     public class ConfigurationService : IConfigurationService {
 
         // FIELDS:
@@ -14,12 +18,19 @@ namespace RestaurantReservationSystem.Application.Services {
 
 
         // CONSTRUCTORS:
+
+        /// <summary>
+        /// Initializes the service with access to the application database.
+        /// </summary>
+        /// <param name="contextFactory">The factory that creates database contexts for service operations.</param>
         public ConfigurationService(IDbContextFactory<AppDbContext> contextFactory) {
             _contextFactory = contextFactory;
         }
 
 
         // METHODS:
+
+        /// <inheritdoc/>
         public async Task<InitialConfiguration?> GetAsync() {
             await using var context = await _contextFactory.CreateDbContextAsync();
 
@@ -32,6 +43,7 @@ namespace RestaurantReservationSystem.Application.Services {
                 .FirstOrDefaultAsync(c => c.Id == ConfigurationId);
         }
 
+        /// <inheritdoc/>
         public async Task<OperationResult<InitialConfiguration>> SaveInitialAsync(InitialConfiguration configuration) {
             ArgumentNullException.ThrowIfNull(configuration);
 
@@ -61,6 +73,13 @@ namespace RestaurantReservationSystem.Application.Services {
 
 
         // HELPER METHODS:
+
+        /// <summary>
+        /// Checks that at least one customer field and one of the table number or label fields are each visible and required.
+        /// Also checks that the table identifier order is defined.
+        /// </summary>
+        /// <param name="configuration">The initial configuration to validate.</param>
+        /// <returns>The configuration errors, or an empty list when all checks pass.</returns>
         private List<ValidationError> ValidateConfiguration(InitialConfiguration configuration) {
             var errors = new List<ValidationError>();
 

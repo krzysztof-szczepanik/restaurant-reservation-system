@@ -2,6 +2,10 @@
 using System.Windows.Controls;
 
 namespace RestaurantReservationSystem.UI.Controls.Sidebar {
+
+    /// <summary>
+    /// Provides feature navigation and sends destination requests to the containing window.
+    /// </summary>
     public partial class Sidebar : UserControl {
 
         // EVENTS:
@@ -15,6 +19,11 @@ namespace RestaurantReservationSystem.UI.Controls.Sidebar {
 
 
         // METHODS:
+
+        /// <summary>
+        /// Notifies subscribers that a feature destination was selected.
+        /// </summary>
+        /// <param name="destination">The destination identifier sent to the navigation subscribers.</param>
         private void RequestNavigation(string destination) {
             NavigationRequested?.Invoke(this, destination);
         }
@@ -36,9 +45,12 @@ namespace RestaurantReservationSystem.UI.Controls.Sidebar {
         private void Settings_Checked(object sender, RoutedEventArgs e) {
             RequestNavigation("Settings");
         }
-		public void SelectReservations()
-		{
-			ReservationsNavigationButton.IsChecked = true;
-		}
-	}
+
+        /// <summary>
+        /// Checks the Reservations navigation option programmatically.
+        /// </summary>
+        public void SelectReservations() {
+            ReservationsNavigationButton.IsChecked = true;
+        }
+    }
 }

@@ -2,6 +2,10 @@
 using System.Windows.Controls;
 
 namespace RestaurantReservationSystem.UI.Features.Tables.Dialogs {
+
+    /// <summary>
+    /// Informs the user that the requested table deletion was refused.
+    /// </summary>
     public partial class CannotDeleteTableDialog : UserControl {
 
         // EVENTS:

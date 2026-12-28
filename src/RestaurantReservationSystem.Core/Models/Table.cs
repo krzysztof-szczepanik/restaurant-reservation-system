@@ -1,4 +1,8 @@
 ﻿namespace RestaurantReservationSystem.Core.Models {
+
+    /// <summary>
+    /// Represents a reservable restaurant table with a seating capacity and optional number, label, and zone.
+    /// </summary>
     public class Table {
 
         // PROPERTIES:
