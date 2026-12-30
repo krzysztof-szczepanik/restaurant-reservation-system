@@ -79,13 +79,21 @@ The following screenshots showcase the application's main views, reservation man
 
 ## 🚀 Getting Started
 
-### Requirements
+### Download
+
+Download the latest version of **Restaurant Reservation System** from the [GitHub Releases](https://github.com/krzysztof-szczepanik/restaurant-reservation-system/releases/latest) page.
+
+The application is available as a self-contained, single-file executable for Windows x64. No installation or separate .NET runtime is required.
+
+<br>
+
+### Build Requirements
 - Windows 10 or Windows 11
 - [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 
 <br>
 
-### Setup
+### Build from Source
 1. Get the project:
    - **Option 1: Download ZIP** - click the Code → Download ZIP button on GitHub, then extract it to a folder.
 
