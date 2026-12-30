@@ -47,7 +47,7 @@
 	<DataGrid.Resources>
 		<ResourceDictionary>
 			<ResourceDictionary.MergedDictionaries>
-				<ResourceDictionary Source="/RestaurantReservationSystem.UI;component/Resources/Styles/ScrollBarStyles.xaml"/>
+				<ResourceDictionary Source="/Resources/Styles/ScrollBarStyles.xaml"/>
 			</ResourceDictionary.MergedDictionaries>
 
 			<Style x:Key="DataTableTextStyle" TargetType="{x:Type TextBlock}">
