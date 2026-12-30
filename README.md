@@ -34,6 +34,49 @@ Full documentation is available here:
 
 <br>
 
+## 🖥️ Preview
+
+The following screenshots showcase the application's main views, reservation management tools, and configuration options.
+
+<br>
+
+<table>
+    <tr>
+        <td align="center" colspan="2"><strong>Today</strong></td>
+    </tr>
+    <tr>
+        <td colspan="2"><img src="docs/assets/preview/today.png" alt="Daily reservation overview" width="100%" /></td>
+    </tr>
+    <tr>
+        <td align="center" width="50%"><strong>Reservations</strong></td>
+        <td align="center" width="50%"><strong>Tables</strong></td>
+    </tr>
+    <tr>
+        <td><img src="docs/assets/preview/reservations.png" alt="Reservation management" width="100%" /></td>
+        <td><img src="docs/assets/preview/tables.png" alt="Table management" width="100%" /></td>
+    </tr>
+    <tr>
+        <td align="center"><strong>Add Reservation</strong></td>
+        <td align="center"><strong>Select Tables</strong></td>
+    </tr>
+    <tr>
+        <td><img src="docs/assets/preview/add-reservation.png" alt="Add reservation form" width="100%" /></td>
+        <td><img src="docs/assets/preview/select-tables.png" alt="Table selection and availability" width="100%" /></td>
+    </tr>
+    <tr>
+        <td align="center"><strong>Filter Reservations</strong></td>
+        <td align="center"><strong>Initial Setup</strong></td>
+    </tr>
+    <tr>
+        <td><img src="docs/assets/preview/filter-reservations.png" alt="Reservation filtering" width="100%" /></td>
+        <td><img src="docs/assets/preview/initial-setup.png" alt="Initial application configuration" width="100%" /></td>
+    </tr>
+</table>
+
+---
+
+<br>
+
 ## 🚀 Getting Started
 
 ### Requirements
